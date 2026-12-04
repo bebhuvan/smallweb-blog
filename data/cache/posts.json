@@ -1,6 +1,238 @@
 {
-  "lastUpdated": "2026-12-04T17:45:33.724Z",
+  "lastUpdated": "2026-12-04T23:41:58.685Z",
   "posts": [
+    {
+      "id": "3ptnwt",
+      "blogId": "simonwillison",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite",
+      "date": "2026-12-04T23:34:10.000Z",
+      "excerpt": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful. Also features..."
+    },
+    {
+      "id": "7k01hj",
+      "blogId": "nicholasgruen",
+      "title": "Victoria’s fresh start ",
+      "link": "https://nicholasgruen.substack.com/p/victorias-fresh-start",
+      "date": "2026-12-04T23:00:56.000Z",
+      "excerpt": "And some other fresh alfresco highlights from this week"
+    },
+    {
+      "id": "chofl8",
+      "blogId": "overthefield",
+      "title": "Hannah Coulter: Session one",
+      "link": "https://overthefield.substack.com/p/hannah-coulter-session-one",
+      "date": "2026-12-04T22:58:39.000Z",
+      "excerpt": "Dear all,"
+    },
+    {
+      "id": "xnmwl7",
+      "blogId": "thecuttingfloor",
+      "title": "The Machine That Does Not Need to Ask",
+      "link": "https://thecuttingfloor.substack.com/p/the-machine-that-does-not-need-to",
+      "date": "2026-12-04T22:49:25.000Z",
+      "excerpt": "Ten years of reading America from Asia, and what I kept getting wrong"
+    },
+    {
+      "id": "1lolyt",
+      "blogId": "kottke",
+      "title": "Try Turning It Off and On Again. “A fun and fact-filled...",
+      "link": "https://kottke.org/26/12/0050107-try-turning-it-off-and-on",
+      "date": "2026-12-04T22:30:00.000Z",
+      "excerpt": "Try Turning It Off and On Again. “A fun and fact-filled guide for anyone who has ever wondered why a technology that runs virtually every aspect of our lives is so bafflingly weird.”"
+    },
+    {
+      "id": "kc4zc6",
+      "blogId": "honestbroker",
+      "title": "The 100 Best Recordings of 2026 (Part 2)",
+      "link": "https://www.honest-broker.com/p/the-100-best-recordings-of-2026-part-4ce",
+      "date": "2026-12-04T21:33:02.000Z",
+      "excerpt": "Music discovery without boundaries—all genres, all styles, all regions"
+    },
+    {
+      "id": "ekreph",
+      "blogId": "wealthofcommonsense",
+      "title": "Are Baby Boomers Recession-Resistant?",
+      "link": "https://awealthofcommonsense.com/2026/12/are-baby-boomers-recession-resistant",
+      "date": "2026-12-04T21:30:01.000Z",
+      "excerpt": "Making the case for a K-shaped recession. The post Are Baby Boomers Recession-Resistant? appeared first on A Wealth of Common Sense. ..."
+    },
+    {
+      "id": "j7d3oa",
+      "blogId": "kottke",
+      "title": "Rescuing an Art Restoration Fail",
+      "link": "https://kottke.org/26/12/rescuing-an-art-restoration-fail",
+      "date": "2026-12-04T21:29:00.000Z",
+      "excerpt": "Art conservator Julian Baumgartner’s remarks at the beginning of this video seemed overly harsh to me: What was once a beautiful portrait of a woman has now been rendered a comical farce. Just about every inch of this painting has been covered in overpaint — sloppily, heavily handed — and by somebod..."
+    },
+    {
+      "id": "f8mztr",
+      "blogId": "persuasion",
+      "title": "This Week at Persuasion",
+      "link": "https://www.persuasion.community/p/this-week-at-persuasion-8f5",
+      "date": "2026-12-04T21:01:19.000Z",
+      "excerpt": "Francis Fukuyama on what cultural diversity means to America. Plus, Teresa Bejan on The Good Fight."
+    },
+    {
+      "id": "tgih6e",
+      "blogId": "kottke",
+      "title": "“How many brilliant musicians have never recorded an...",
+      "link": "https://kottke.org/26/12/0050090-how-many-brilliant-musici",
+      "date": "2026-12-04T19:51:00.000Z",
+      "excerpt": "“How many brilliant musicians have never recorded an album? How many extraordinary filmmakers have never made a film? How many potentially exceptional doctors, scientists and writers have had to quietly abandon their ambitions because the economics…simply didn’t work?”"
+    },
+    {
+      "id": "6uak9v",
+      "blogId": "astralcodexten",
+      "title": "Among The Giants",
+      "link": "https://www.astralcodexten.com/p/among-the-giants",
+      "date": "2026-12-04T19:48:48.000Z",
+      "excerpt": "..."
+    },
+    {
+      "id": "ky80nc",
+      "blogId": "bignewsletter",
+      "title": "Berkshire Hathaway Busted for Gas Price Manipulation the Day Warren Buffet Died.",
+      "link": "https://www.thebignewsletter.com/p/warren-buffett-was-caught-manipulating",
+      "date": "2026-12-04T19:23:51.000Z",
+      "excerpt": "A new lawsuit by the state’s Department of Financial Protection and Innovation alleges Berkshire Hathaway and its subsidiaries manipulated gasoline commodity prices by hundreds of millions of dollars."
+    },
+    {
+      "id": "4p0yqu",
+      "blogId": "kottke",
+      "title": "The lads from the Jolly podcast surprised Colin Farrell...",
+      "link": "https://kottke.org/26/12/0050080-surprised-colin-farrell-w",
+      "date": "2026-12-04T18:55:00.000Z",
+      "excerpt": "The lads from the Jolly podcast surprised Colin Farrell with a program featuring his dad (who died in 2025) and uncle, who were both professional footballers. Time capsules are powerful things."
+    },
+    {
+      "id": "3wlcy8",
+      "blogId": "bloodinthemachine",
+      "title": "“I feel like refusal is my only option at this point.” A new report reveals the state of AI in higher ed",
+      "link": "https://www.bloodinthemachine.com/p/i-feel-like-refusal-is-my-only-option",
+      "date": "2026-12-04T18:52:26.000Z",
+      "excerpt": "A survey of hundreds of US faculty members offers one of the best portraits yet of how AI is impacting academia."
+    },
+    {
+      "id": "2a89t9",
+      "blogId": "simonwillison",
+      "title": "November sponsors-only newsletter",
+      "link": "https://simonwillison.net/2026/Dec/4/november",
+      "date": "2026-12-04T18:48:52.000Z",
+      "excerpt": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for c..."
+    },
+    {
+      "id": "b6i5kn",
+      "blogId": "abnormalreturns",
+      "title": "Friday links: a significant understatement",
+      "link": "https://abnormalreturns.com/2026/12/04/friday-links-a-significant-understatement",
+      "date": "2026-12-04T18:45:46.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "ahytk4",
+      "blogId": "aldaily",
+      "title": "To be a dissident means, quite literally, to sit apart. That distance lets them see what's wrong",
+      "link": "https://hedgehogreview.com/web-features/thr/posts/on-dissenters-and-martyrs",
+      "date": "2026-12-04T18:27:02.000Z",
+      "excerpt": "To be a dissident means, quite literally, to sit apart. That distance lets them see what's wrong"
+    },
+    {
+      "id": "6q03eq",
+      "blogId": "aldaily",
+      "title": "Who cracked the Riemann Hypothesis? A human-authored proof is incomplete; an AI proof is unintelligible",
+      "link": "https://www.bostonreview.net/articles/what-are-authors-for",
+      "date": "2026-12-04T18:26:02.000Z",
+      "excerpt": "Who cracked the Riemann Hypothesis? A human-authored proof is incomplete; an AI proof is unintelligible"
+    },
+    {
+      "id": "718slr",
+      "blogId": "aldaily",
+      "title": "A key source for training LLMs, Wikipedia has come under attack for being too globalist, academic, secular, and progressive",
+      "link": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
+      "date": "2026-12-04T18:25:02.000Z",
+      "excerpt": "A key source for training LLMs, Wikipedia has come under attack for being too globalist, academic, secular, and progressive"
+    },
+    {
+      "id": "v4ziuc",
+      "blogId": "aldaily",
+      "title": "Agatha Christie's prose could be workaday, her stories clunky and rushed. Yet she remains mercilessly compelling",
+      "link": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
+      "date": "2026-12-04T18:24:02.000Z",
+      "excerpt": "Agatha Christie's prose could be workaday, her stories clunky and rushed. Yet she remains mercilessly compelling"
+    },
+    {
+      "id": "vzw70v",
+      "blogId": "aldaily",
+      "title": "Has any American writer enjoyed as much fame off a single short story as Washington Irving did from “The Legend of Sleepy Hollow”?",
+      "link": "https://hedgehogreview.com/issues/why-america-needs-a-third-founding/articles/restless-in-sleepy-hollow",
+      "date": "2026-12-04T18:23:02.000Z",
+      "excerpt": "Has any American writer enjoyed as much fame off a single short story as Washington Irving did from “The Legend of Sleepy Hollow”?"
+    },
+    {
+      "id": "n0c3iq",
+      "blogId": "aldaily",
+      "title": "“Since to die well involves giving oneself away, love is a rehearsal for one’s end, a kind of dry run for one’s final disappearance”",
+      "link": "https://drb.ie/article/deadly-thoughts",
+      "date": "2026-12-04T18:22:02.000Z",
+      "excerpt": "“Since to die well involves giving oneself away, love is a rehearsal for one’s end, a kind of dry run for one’s final disappearance”"
+    },
+    {
+      "id": "lwwb05",
+      "blogId": "aldaily",
+      "title": "The meaning of life in one tome? That’s the goal of The Stanford Encyclopedia of Philosophy ",
+      "link": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
+      "date": "2026-12-04T18:21:02.000Z",
+      "excerpt": "The meaning of life in one tome? That’s the goal of The Stanford Encyclopedia of Philosophy"
+    },
+    {
+      "id": "t48jr0",
+      "blogId": "aldaily",
+      "title": "“By Immanuel Kant’s reckoning, reading about travel so conclusively outshines actual travel that you’d be a fool to leave home”",
+      "link": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene",
+      "date": "2026-12-04T18:20:02.000Z",
+      "excerpt": "“By Immanuel Kant’s reckoning, reading about travel so conclusively outshines actual travel that you’d be a fool to leave home”"
+    },
+    {
+      "id": "1jtvve",
+      "blogId": "aldaily",
+      "title": "Civilization rests on two chemical pillars. One is fire. The other is arguably more transformative: urine ",
+      "link": "https://www.newscientist.com/article/2601034-new-scientist-book-club-how-urine-changed-the-course-of-human-history",
+      "date": "2026-12-04T18:19:02.000Z",
+      "excerpt": "Civilization rests on two chemical pillars. One is fire. The other is arguably more transformative: urine"
+    },
+    {
+      "id": "l1w4yx",
+      "blogId": "aldaily",
+      "title": "“It’s not going to replace 20,000 laid-off journalists.” Substack promised a new model for independent writing. Has that stalled?",
+      "link": "https://nymag.com/intelligencer/article/substack-hamish-mckenzie-emily-sundberg-max-stein.html",
+      "date": "2026-12-04T18:18:02.000Z",
+      "excerpt": "“It’s not going to replace 20,000 laid-off journalists.” Substack promised a new model for independent writing. Has that stalled?"
+    },
+    {
+      "id": "tlhn83",
+      "blogId": "marginalrevolution",
+      "title": "Friday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html",
+      "date": "2026-12-04T18:14:48.000Z",
+      "excerpt": "1. Six-page version of the Riemann proof. 2. Fining Netflix for an AI reconstruction of Michelangelo’s David’s penis. 3. Things Done Well — Substack on British institutional successes. 4. Home Depot. 5. Health economist job opening at Coefficient Giving. 6. Econ department rankings by papers in the..."
+    },
+    {
+      "id": "ow90dg",
+      "blogId": "kottke",
+      "title": "Immigrant Can’t Write Poetry, by Wang Ping. “In Nature,...",
+      "link": "https://kottke.org/26/12/0050077-immigrant-cant-write-poet",
+      "date": "2026-12-04T18:11:00.000Z",
+      "excerpt": "Immigrant Can’t Write Poetry, by Wang Ping. “In Nature, no completeness / No sentence really complete thought”"
+    },
+    {
+      "id": "cxz0ql",
+      "blogId": "innerwilds",
+      "title": "How to Spiritually Bypass",
+      "link": "https://www.innerwilds.blog/p/how-to-spiritually-bypass",
+      "date": "2026-12-04T18:06:22.000Z",
+      "excerpt": "Cross-posted from InnerWilds.Garden"
+    },
     {
       "id": "pdoj1u",
       "blogId": "kottke",
@@ -112,86 +344,6 @@
       "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-remembering-warren-buffett",
       "date": "2026-12-04T13:00:20.000Z",
       "excerpt": "On today’s show, we discuss: Berkshire Hathaway Shareholder Letters Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96 Listen here: Charts: Tweets/BlueSky: In many ways, Berkshire is/was the world’s best performing private equity fund but it charged no management fees or carry. Tens, possibly hundred..."
-    },
-    {
-      "id": "ahytk4",
-      "blogId": "aldaily",
-      "title": "To be a dissident means, quite literally, to sit apart. That distance lets them see what's wrong",
-      "link": "https://hedgehogreview.com/web-features/thr/posts/on-dissenters-and-martyrs",
-      "date": "2026-12-04T12:40:35.000Z",
-      "excerpt": "To be a dissident means, quite literally, to sit apart. That distance lets them see what's wrong"
-    },
-    {
-      "id": "6q03eq",
-      "blogId": "aldaily",
-      "title": "Who cracked the Riemann Hypothesis? A human-authored proof is incomplete; an AI proof is unintelligible",
-      "link": "https://www.bostonreview.net/articles/what-are-authors-for",
-      "date": "2026-12-04T12:39:35.000Z",
-      "excerpt": "Who cracked the Riemann Hypothesis? A human-authored proof is incomplete; an AI proof is unintelligible"
-    },
-    {
-      "id": "718slr",
-      "blogId": "aldaily",
-      "title": "A key source for training LLMs, Wikipedia has come under attack for being too globalist, academic, secular, and progressive",
-      "link": "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
-      "date": "2026-12-04T12:38:35.000Z",
-      "excerpt": "A key source for training LLMs, Wikipedia has come under attack for being too globalist, academic, secular, and progressive"
-    },
-    {
-      "id": "v4ziuc",
-      "blogId": "aldaily",
-      "title": "Agatha Christie's prose could be workaday, her stories clunky and rushed. Yet she remains mercilessly compelling",
-      "link": "https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing",
-      "date": "2026-12-04T12:37:35.000Z",
-      "excerpt": "Agatha Christie's prose could be workaday, her stories clunky and rushed. Yet she remains mercilessly compelling"
-    },
-    {
-      "id": "vzw70v",
-      "blogId": "aldaily",
-      "title": "Has any American writer enjoyed as much fame off a single short story as Washington Irving did from “The Legend of Sleepy Hollow”?",
-      "link": "https://hedgehogreview.com/issues/why-america-needs-a-third-founding/articles/restless-in-sleepy-hollow",
-      "date": "2026-12-04T12:36:35.000Z",
-      "excerpt": "Has any American writer enjoyed as much fame off a single short story as Washington Irving did from “The Legend of Sleepy Hollow”?"
-    },
-    {
-      "id": "n0c3iq",
-      "blogId": "aldaily",
-      "title": "“Since to die well involves giving oneself away, love is a rehearsal for one’s end, a kind of dry run for one’s final disappearance”",
-      "link": "https://drb.ie/article/deadly-thoughts",
-      "date": "2026-12-04T12:35:35.000Z",
-      "excerpt": "“Since to die well involves giving oneself away, love is a rehearsal for one’s end, a kind of dry run for one’s final disappearance”"
-    },
-    {
-      "id": "lwwb05",
-      "blogId": "aldaily",
-      "title": "The meaning of life in one tome? That’s the goal of The Stanford Encyclopedia of Philosophy ",
-      "link": "https://www.newyorker.com/culture/annals-of-inquiry/the-monumental-achievement-of-the-stanford-encyclopedia-of-philosophy",
-      "date": "2026-12-04T12:34:35.000Z",
-      "excerpt": "The meaning of life in one tome? That’s the goal of The Stanford Encyclopedia of Philosophy"
-    },
-    {
-      "id": "t48jr0",
-      "blogId": "aldaily",
-      "title": "“By Immanuel Kant’s reckoning, reading about travel so conclusively outshines actual travel that you’d be a fool to leave home”",
-      "link": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene",
-      "date": "2026-12-04T12:33:35.000Z",
-      "excerpt": "“By Immanuel Kant’s reckoning, reading about travel so conclusively outshines actual travel that you’d be a fool to leave home”"
-    },
-    {
-      "id": "1jtvve",
-      "blogId": "aldaily",
-      "title": "Civilization rests on two chemical pillars. One is fire. The other is arguably more transformative: urine ",
-      "link": "https://www.newscientist.com/article/2601034-new-scientist-book-club-how-urine-changed-the-course-of-human-history",
-      "date": "2026-12-04T12:32:35.000Z",
-      "excerpt": "Civilization rests on two chemical pillars. One is fire. The other is arguably more transformative: urine"
-    },
-    {
-      "id": "l1w4yx",
-      "blogId": "aldaily",
-      "title": "“It’s not going to replace 20,000 laid-off journalists.” Substack promised a new model for independent writing. Has that stalled?",
-      "link": "https://nymag.com/intelligencer/article/substack-hamish-mckenzie-emily-sundberg-max-stein.html",
-      "date": "2026-12-04T12:31:35.000Z",
-      "excerpt": "“It’s not going to replace 20,000 laid-off journalists.” Substack promised a new model for independent writing. Has that stalled?"
     },
     {
       "id": "rv2nqv",
@@ -98648,6 +98800,14 @@
       "link": "https://nadh.in/blog/the-atmanirbhartha-of-open-source-software",
       "date": "2021-01-30T00:00:00.000Z",
       "excerpt": "In the Indian startup circles, Atmanirbhar (self-reliance) is the word of the year. Technology startups of all shapes and sizes, “unicorns” and non-unicorns have incorporated the tri colour and the Made in India label into their brand messaging and advertising campaigns—marketing prowess and valuati..."
+    },
+    {
+      "id": "nndh8l",
+      "blogId": "kottke",
+      "title": "The Gap Between Having Good Taste and Doing Good Work",
+      "link": "https://kottke.org/20/12/the-gap-between-having-good-taste-and-doing-good-work",
+      "date": "2020-12-24T15:28:48.000Z",
+      "excerpt": "I’ve shared this observation from Ira Glass about the gap between having good taste and doing good creative work before, but I ran across it the other day and thought it was worth highlighting again. Here’s a partial transcript (courtesy of James Clear): Nobody tells this to people who are beginners..."
     },
     {
       "id": "umpmp5",
