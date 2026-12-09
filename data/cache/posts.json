@@ -1,6 +1,158 @@
 {
-  "lastUpdated": "2026-12-08T21:11:02.121Z",
+  "lastUpdated": "2026-12-09T02:19:42.484Z",
   "posts": [
+    {
+      "id": "2jfohg",
+      "blogId": "kottke",
+      "title": "Craig Simons Is James Acaster",
+      "link": "https://kottke.org/26/12/craig-simons-is-james-acaster",
+      "date": "2026-12-09T00:48:25.000Z",
+      "excerpt": "Ok, see if you can stick with me here. Comedian James Acaster has released his new comedy special on YouTube for free. It’s called Craig Simons Is James Acaster and features Acaster as “the UK’s number one James Acaster tribute act” Craig Simons impersonating Acaster. Got that? It’s Acaster as Simon..."
+    },
+    {
+      "id": "pm163o",
+      "blogId": "noahpinion",
+      "title": "America needs safe subways",
+      "link": "https://www.noahpinion.blog/p/america-needs-safe-subways",
+      "date": "2026-12-09T00:36:57.000Z",
+      "excerpt": "It’s not about race, it’s about public spaces that work for everyone."
+    },
+    {
+      "id": "tv33jg",
+      "blogId": "simonwillison",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api",
+      "date": "2026-12-08T23:58:28.000Z",
+      "excerpt": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of..."
+    },
+    {
+      "id": "1pjkjo",
+      "blogId": "astralcodexten",
+      "title": "Paradoxes Of Prescriptivism",
+      "link": "https://www.astralcodexten.com/p/paradoxes-of-prescriptivism",
+      "date": "2026-12-08T23:45:44.000Z",
+      "excerpt": "..."
+    },
+    {
+      "id": "rkn2it",
+      "blogId": "thezvi",
+      "title": "RTFB: California Bills AB 1 and SB 27",
+      "link": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb",
+      "date": "2026-12-08T23:12:37.000Z",
+      "excerpt": "Welcome to this rare double edition of RTFB (Read the Bill)."
+    },
+    {
+      "id": "7ilmk9",
+      "blogId": "simonwillison",
+      "title": "Earshot: speech to text that stays on your device",
+      "link": "https://simonwillison.net/2026/Dec/8/earshot",
+      "date": "2026-12-08T22:38:00.000Z",
+      "excerpt": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert W..."
+    },
+    {
+      "id": "1whc46",
+      "blogId": "kottke",
+      "title": "Mistsweeper is a beautiful 3D version of Minesweeper.",
+      "link": "https://kottke.org/26/12/0050116-mistsweeper",
+      "date": "2026-12-08T22:17:00.000Z",
+      "excerpt": "Mistsweeper is a beautiful 3D version of Minesweeper."
+    },
+    {
+      "id": "ntpv1x",
+      "blogId": "kottke",
+      "title": "“Oil companies in Norway pay 78% tax on their profits....",
+      "link": "https://kottke.org/26/12/0050117-oil-companies-in-norway-p",
+      "date": "2026-12-08T21:22:00.000Z",
+      "excerpt": "“Oil companies in Norway pay 78% tax on their profits. They are not leaving. In 2025 they paid NOK 343 billion (~$34 billion) in petroleum tax. Our national resources belong to everybody. The companies simply pay the Norwegian people for the right to extract it.”"
+    },
+    {
+      "id": "riks7o",
+      "blogId": "aldaily",
+      "title": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians",
+      "link": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
+      "date": "2026-12-08T21:14:11.000Z",
+      "excerpt": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians"
+    },
+    {
+      "id": "1l1y0b",
+      "blogId": "aldaily",
+      "title": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge",
+      "link": "https://www.lrb.co.uk/the-paper/v48/n22/patricia-lockwood/diary",
+      "date": "2026-12-08T21:13:11.000Z",
+      "excerpt": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge"
+    },
+    {
+      "id": "ssg707",
+      "blogId": "aldaily",
+      "title": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age",
+      "link": "https://www.bostonreview.net/articles/inching-toward-the-abyss",
+      "date": "2026-12-08T21:12:11.000Z",
+      "excerpt": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age"
+    },
+    {
+      "id": "rpjuvr",
+      "blogId": "aldaily",
+      "title": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach",
+      "link": "https://dissentmagazine.org/article/indie-music-pitchfork-memoir-review",
+      "date": "2026-12-08T21:11:11.000Z",
+      "excerpt": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach"
+    },
+    {
+      "id": "aeupdq",
+      "blogId": "aldaily",
+      "title": "MasterClass initially took the university as an object of emulation. Now universities seem to be emulating MasterClass",
+      "link": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "date": "2026-12-08T21:10:11.000Z",
+      "excerpt": "MasterClass initially took the university as an object of emulation. Now universities seem to be emulating MasterClass"
+    },
+    {
+      "id": "t2w5ip",
+      "blogId": "aldaily",
+      "title": "Wendell Berry was not an obsolete country poet, nor was he the paragon of your grandpa’s bucolic worldview",
+      "link": "https://www.poetryfoundation.org/articles/1839472/woe-and-grace",
+      "date": "2026-12-08T21:09:11.000Z",
+      "excerpt": "Wendell Berry was not an obsolete country poet, nor was he the paragon of your grandpa’s bucolic worldview"
+    },
+    {
+      "id": "le9p0p",
+      "blogId": "aldaily",
+      "title": "Readers know Solzhenitsyn the dissident. A previously untranslated early novel introduces Solzhenitsyn the believer",
+      "link": "https://lareviewofbooks.org/article/love-revolution-unfinished-novel-aleksandr-solzhenitsyn-soviet-union",
+      "date": "2026-12-08T21:08:11.000Z",
+      "excerpt": "Readers know Solzhenitsyn the dissident. A previously untranslated early novel introduces Solzhenitsyn the believer"
+    },
+    {
+      "id": "9gd43o",
+      "blogId": "aldaily",
+      "title": "The case against Pangram, the AI detector, is debunked daily. It returns the next morning, incoherent as ever",
+      "link": "https://thepointmag.substack.com/p/sincerity-and-artificiality",
+      "date": "2026-12-08T21:07:11.000Z",
+      "excerpt": "The case against Pangram, the AI detector, is debunked daily. It returns the next morning, incoherent as ever"
+    },
+    {
+      "id": "uhqou2",
+      "blogId": "aldaily",
+      "title": "No critic did more for John Ashbery's reputation than Harold Bloom. No critic read him more narrowly",
+      "link": "https://evankindley.substack.com/p/how-harold-bloom-got-john-ashbery",
+      "date": "2026-12-08T21:06:11.000Z",
+      "excerpt": "No critic did more for John Ashbery's reputation than Harold Bloom. No critic read him more narrowly"
+    },
+    {
+      "id": "ahytk4",
+      "blogId": "aldaily",
+      "title": "To be a dissident means, quite literally, to sit apart. That distance lets them see what's wrong",
+      "link": "https://hedgehogreview.com/web-features/thr/posts/on-dissenters-and-martyrs",
+      "date": "2026-12-08T21:05:11.000Z",
+      "excerpt": "To be a dissident means, quite literally, to sit apart. That distance lets them see what's wrong"
+    },
+    {
+      "id": "hkzqoy",
+      "blogId": "wealthofcommonsense",
+      "title": "Markets Are Having a Pop Culture Moment",
+      "link": "https://awealthofcommonsense.com/2026/12/markets-are-having-a-pop-culture-moment",
+      "date": "2026-12-08T21:00:47.000Z",
+      "excerpt": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ..."
+    },
     {
       "id": "7uratm",
       "blogId": "kottke",
@@ -160,62 +312,6 @@
       "link": "https://abnormalreturns.com/2026/12/08/research-links-insider-trading-alpha",
       "date": "2026-12-08T16:05:53.000Z",
       "excerpt": "Tuesdays are all about academic (and practitioner) literature at Abnormal Returns. You can check out last week’s edition including a look at..."
-    },
-    {
-      "id": "rpjuvr",
-      "blogId": "aldaily",
-      "title": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach",
-      "link": "https://dissentmagazine.org/article/indie-music-pitchfork-memoir-review",
-      "date": "2026-12-08T15:58:31.000Z",
-      "excerpt": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach"
-    },
-    {
-      "id": "aeupdq",
-      "blogId": "aldaily",
-      "title": "MasterClass initially took the university as an object of emulation. Now universities seem to be emulating MasterClass",
-      "link": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
-      "date": "2026-12-08T15:57:31.000Z",
-      "excerpt": "MasterClass initially took the university as an object of emulation. Now universities seem to be emulating MasterClass"
-    },
-    {
-      "id": "t2w5ip",
-      "blogId": "aldaily",
-      "title": "Wendell Berry was not an obsolete country poet, nor was he the paragon of your grandpa’s bucolic worldview",
-      "link": "https://www.poetryfoundation.org/articles/1839472/woe-and-grace",
-      "date": "2026-12-08T15:56:31.000Z",
-      "excerpt": "Wendell Berry was not an obsolete country poet, nor was he the paragon of your grandpa’s bucolic worldview"
-    },
-    {
-      "id": "le9p0p",
-      "blogId": "aldaily",
-      "title": "Readers know Solzhenitsyn the dissident. A previously untranslated early novel introduces Solzhenitsyn the believer",
-      "link": "https://lareviewofbooks.org/article/love-revolution-unfinished-novel-aleksandr-solzhenitsyn-soviet-union",
-      "date": "2026-12-08T15:55:31.000Z",
-      "excerpt": "Readers know Solzhenitsyn the dissident. A previously untranslated early novel introduces Solzhenitsyn the believer"
-    },
-    {
-      "id": "9gd43o",
-      "blogId": "aldaily",
-      "title": "The case against Pangram, the AI detector, is debunked daily. It returns the next morning, incoherent as ever",
-      "link": "https://thepointmag.substack.com/p/sincerity-and-artificiality",
-      "date": "2026-12-08T15:54:31.000Z",
-      "excerpt": "The case against Pangram, the AI detector, is debunked daily. It returns the next morning, incoherent as ever"
-    },
-    {
-      "id": "uhqou2",
-      "blogId": "aldaily",
-      "title": "No critic did more for John Ashbery's reputation than Harold Bloom. No critic read him more narrowly",
-      "link": "https://evankindley.substack.com/p/how-harold-bloom-got-john-ashbery",
-      "date": "2026-12-08T15:53:31.000Z",
-      "excerpt": "No critic did more for John Ashbery's reputation than Harold Bloom. No critic read him more narrowly"
-    },
-    {
-      "id": "ahytk4",
-      "blogId": "aldaily",
-      "title": "To be a dissident means, quite literally, to sit apart. That distance lets them see what's wrong",
-      "link": "https://hedgehogreview.com/web-features/thr/posts/on-dissenters-and-martyrs",
-      "date": "2026-12-08T15:52:31.000Z",
-      "excerpt": "To be a dissident means, quite literally, to sit apart. That distance lets them see what's wrong"
     },
     {
       "id": "6q03eq",
