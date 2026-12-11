@@ -1,6 +1,342 @@
 {
-  "lastUpdated": "2026-12-10T14:57:44.191Z",
+  "lastUpdated": "2026-12-11T02:20:57.535Z",
   "posts": [
+    {
+      "id": "dor5mv",
+      "blogId": "kottke",
+      "title": "Teaser Trailer for Spaceballs: The New One",
+      "link": "https://kottke.org/26/12/teaser-trailer-for-spaceballs-the-new-one",
+      "date": "2026-12-11T01:59:00.000Z",
+      "excerpt": "This is looks fun, a proper 80s throwback. I can’t believe they got Rick Moranis out of retirement — this is the first theatrical release he’s been in since 1996.1 He was in a documentary as himself and a couple of direct-to-video movies and did voice work for a couple of films, but this is the firs..."
+    },
+    {
+      "id": "npkpwq",
+      "blogId": "platformer",
+      "title": "The first big social media ban isn't working",
+      "link": "https://www.platformer.news/australia-teen-social-media-ban-report",
+      "date": "2026-12-11T01:43:03.000Z",
+      "excerpt": "Australia's move to remove teens from platforms resulted in more of them using social media than before"
+    },
+    {
+      "id": "lytrm0",
+      "blogId": "astralcodexten",
+      "title": "The “Paradoxes Of Utilitarianism” Aren’t Uniquely Utilitarian",
+      "link": "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent",
+      "date": "2026-12-11T01:31:38.000Z",
+      "excerpt": "..."
+    },
+    {
+      "id": "rwq6xv",
+      "blogId": "kottke",
+      "title": "Well, the Roman Telescope wallpapers went a little...",
+      "link": "https://kottke.org/26/12/0050141-the-roman-telescope-wallp",
+      "date": "2026-12-11T01:23:00.000Z",
+      "excerpt": "Well, the Roman Telescope wallpapers went a little bonkers today — 12X my usual traffic and no idea where it came from. Glad people are enjoying them!"
+    },
+    {
+      "id": "z45pop",
+      "blogId": "braddelong",
+      "title": "Labeling the Dot-Plot Dots: CHART OF THE DAY",
+      "link": "https://braddelong.substack.com/p/labeling-the-dot-plot-dots-chart",
+      "date": "2026-12-11T00:39:40.000Z",
+      "excerpt": "Note to Self: Participants in the Federal Reserve's FOMC meetings estimate what they think interest rates will be in the future and these are plotted in the so called “dot plot”—but without names..."
+    },
+    {
+      "id": "qpdrc0",
+      "blogId": "kottke",
+      "title": "Boredom and decadence are under-appreciated forces in...",
+      "link": "https://kottke.org/26/12/0050119-boredom-and-decadence",
+      "date": "2026-12-11T00:33:00.000Z",
+      "excerpt": "Boredom and decadence are under-appreciated forces in modern politics."
+    },
+    {
+      "id": "9sz2cr",
+      "blogId": "seangoedecke",
+      "title": "Software factories should have a low output volume",
+      "link": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume",
+      "date": "2026-12-11T00:00:00.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "oortao",
+      "blogId": "kottke",
+      "title": "“China attempted to shoot down a missile launched from...",
+      "link": "https://kottke.org/26/12/0050124-using-a-weapon-fired-from",
+      "date": "2026-12-10T23:44:00.000Z",
+      "excerpt": "“China attempted to shoot down a missile launched from Earth using a weapon fired from an orbiting satellite in October, three people familiar with the test said, the first publicly known demonstration of a potentially transformative military capability.” Oh cool."
+    },
+    {
+      "id": "oljxki",
+      "blogId": "simonwillison",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
+      "date": "2026-12-10T23:29:13.000Z",
+      "excerpt": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows how you can use the CL..."
+    },
+    {
+      "id": "jo71r4",
+      "blogId": "simonwillison",
+      "title": "sqlite-utils 4.3",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils",
+      "date": "2026-12-10T23:17:18.000Z",
+      "excerpt": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example: sqlite-utils create-table creatures.db \\ creatures i..."
+    },
+    {
+      "id": "9r3zj5",
+      "blogId": "kottke",
+      "title": "Magnified Sand",
+      "link": "https://kottke.org/26/12/magnified-sand",
+      "date": "2026-12-10T22:58:11.000Z",
+      "excerpt": "Robert Maronpot collects sand from all over the world and photographs it under a microscope. A single grain of sand can be a perfectly translucent quartz crystal, a fragment of volcanic glass, or the intricate, swirling shell of a microscopic ocean organism that lived thousands of years ago. In addi..."
+    },
+    {
+      "id": "knk7va",
+      "blogId": "noahpinion",
+      "title": "Roundup #92: China, India, and more",
+      "link": "https://www.noahpinion.blog/p/roundup-92-china-india-and-more",
+      "date": "2026-12-10T22:43:13.000Z",
+      "excerpt": "Health costs; Chinese manufacturing; AI and hiring; Industrial-age inequality; TikTok; Indian development; Chinese taxes; College town YIMBYism"
+    },
+    {
+      "id": "6tryd9",
+      "blogId": "marginalrevolution",
+      "title": "The day the music died…Don McLean, RIP",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html",
+      "date": "2026-12-10T22:19:43.000Z",
+      "excerpt": "Here is a NYT obituary. The post The day the music died…Don McLean, RIP appeared first on Marginal REVOLUTION."
+    },
+    {
+      "id": "fljdw0",
+      "blogId": "economicforces",
+      "title": "[Re-Post] What Do Taxes on Goods Actually Tax?",
+      "link": "https://www.economicforces.xyz/p/re-post-what-do-taxes-on-goods-actually",
+      "date": "2026-12-10T21:59:02.000Z",
+      "excerpt": "Taxes require measurement and measurement is often imperfect"
+    },
+    {
+      "id": "k7ojoj",
+      "blogId": "aldaily",
+      "title": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
+      "link": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
+      "date": "2026-12-10T21:06:38.000Z",
+      "excerpt": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat"
+    },
+    {
+      "id": "it5rih",
+      "blogId": "aldaily",
+      "title": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything",
+      "link": "https://literaryreview.co.uk/tall-order",
+      "date": "2026-12-10T21:05:38.000Z",
+      "excerpt": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything"
+    },
+    {
+      "id": "nzrafj",
+      "blogId": "aldaily",
+      "title": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”",
+      "link": "https://drb.ie/article/rereading-4-rortys-bubble",
+      "date": "2026-12-10T21:04:38.000Z",
+      "excerpt": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”"
+    },
+    {
+      "id": "m6hnpk",
+      "blogId": "aldaily",
+      "title": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it",
+      "link": "https://www.commonwealmagazine.org/jensen-dwight-macdonald-review",
+      "date": "2026-12-10T21:03:38.000Z",
+      "excerpt": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it"
+    },
+    {
+      "id": "ti80gq",
+      "blogId": "aldaily",
+      "title": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\"",
+      "link": "https://www.chronicle.com/article/this-age-of-academic-conformity",
+      "date": "2026-12-10T21:02:38.000Z",
+      "excerpt": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\""
+    },
+    {
+      "id": "t48jr0",
+      "blogId": "aldaily",
+      "title": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit ",
+      "link": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene",
+      "date": "2026-12-10T21:01:38.000Z",
+      "excerpt": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit"
+    },
+    {
+      "id": "riks7o",
+      "blogId": "aldaily",
+      "title": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians",
+      "link": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
+      "date": "2026-12-10T21:00:38.000Z",
+      "excerpt": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians"
+    },
+    {
+      "id": "1l1y0b",
+      "blogId": "aldaily",
+      "title": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge",
+      "link": "https://www.lrb.co.uk/the-paper/v48/n22/patricia-lockwood/diary",
+      "date": "2026-12-10T20:59:38.000Z",
+      "excerpt": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge"
+    },
+    {
+      "id": "ssg707",
+      "blogId": "aldaily",
+      "title": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age",
+      "link": "https://www.bostonreview.net/articles/inching-toward-the-abyss",
+      "date": "2026-12-10T20:58:38.000Z",
+      "excerpt": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age"
+    },
+    {
+      "id": "rpjuvr",
+      "blogId": "aldaily",
+      "title": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach",
+      "link": "https://dissentmagazine.org/article/indie-music-pitchfork-memoir-review",
+      "date": "2026-12-10T20:57:38.000Z",
+      "excerpt": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach"
+    },
+    {
+      "id": "dk1sgb",
+      "blogId": "persuasion",
+      "title": "How the Institutions Failed Woody Brown",
+      "link": "https://www.persuasion.community/p/how-the-institutions-failed-woody",
+      "date": "2026-12-10T20:40:31.000Z",
+      "excerpt": "Seduced by a feel-good story, no one wanted to face uncomfortable facts."
+    },
+    {
+      "id": "u6orkl",
+      "blogId": "wealthofcommonsense",
+      "title": "Pretax or Roth 401k?",
+      "link": "https://awealthofcommonsense.com/2026/12/pretax-or-roth-401k",
+      "date": "2026-12-10T20:38:19.000Z",
+      "excerpt": "At what point in time does it make more sense to contribute to your 401(k) pretax versus Roth? Is there a certain tax bracket that the break even just doesn't make sense anymore to do Roth? The post Pretax or Roth 401k? appeared first on A Wealth of Common Sense. ..."
+    },
+    {
+      "id": "cgxeqd",
+      "blogId": "robinjbrooks",
+      "title": "The Fed Gets the Sell-Off It Deserves",
+      "link": "https://robinjbrooks.substack.com/p/the-fed-gets-the-sell-off-it-deserves",
+      "date": "2026-12-10T20:29:56.000Z",
+      "excerpt": "The Fed chose to ignore mounting signs of an imminent sell-off and now we’re in one"
+    },
+    {
+      "id": "j6nj4u",
+      "blogId": "kottke",
+      "title": "Rico Becker made a Bluesky reader for the Playdate...",
+      "link": "https://kottke.org/26/12/0050130-a-bluesky-reader-for-the-",
+      "date": "2026-12-10T19:33:00.000Z",
+      "excerpt": "Rico Becker made a Bluesky reader for the Playdate handheld game system (you know, the cute yellow one with the hand-crank)."
+    },
+    {
+      "id": "9nztzz",
+      "blogId": "commonreader",
+      "title": "Can there be a Smithian literary criticism?",
+      "link": "https://www.commonreader.co.uk/p/can-there-be-a-smithian-literary",
+      "date": "2026-12-10T18:48:19.000Z",
+      "excerpt": "an essay in The Colosseum"
+    },
+    {
+      "id": "u41e8i",
+      "blogId": "abnormalreturns",
+      "title": "Thursday links: establishing trust",
+      "link": "https://abnormalreturns.com/2026/12/10/thursday-links-establishing-trust",
+      "date": "2026-12-10T18:38:57.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "m33tqt",
+      "blogId": "kottke",
+      "title": "The Odyssey’s Visual Effects",
+      "link": "https://kottke.org/26/12/the-odysseys-visual-effects",
+      "date": "2026-12-10T17:55:00.000Z",
+      "excerpt": "At only three minutes long, this video is an achingly tantalizing look at some of the visual effects work in Christopher Nolan’s The Odyssey. So inventive how they used practical effects combined with CGI — so many things I would have guessed were pure CGI that were actually done mostly in camera at..."
+    },
+    {
+      "id": "ituyn9",
+      "blogId": "openquestions",
+      "title": "Think of the Children!",
+      "link": "https://openquestionsblog.substack.com/p/think-of-the-children",
+      "date": "2026-12-10T17:25:13.000Z",
+      "excerpt": "And how to get rid of them"
+    },
+    {
+      "id": "ej2t2t",
+      "blogId": "benthamsbulldog",
+      "title": "What I Really Think ",
+      "link": "https://benthams.substack.com/p/what-i-really-think",
+      "date": "2026-12-10T17:03:17.000Z",
+      "excerpt": "The reign of Sodom"
+    },
+    {
+      "id": "gaib3c",
+      "blogId": "marginalrevolution",
+      "title": "Thursday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html",
+      "date": "2026-12-10T17:00:52.000Z",
+      "excerpt": "1. Choose three articles only? 2. How well can English speakers understand West Frisian? If you wish to help out their research. 3. Yupsy-Dupsy, from Stephanie Wakefield. They are all sitting there, mesmerized. The young woman seems charmed, as if she had been taken to a very scary horror movie, cir..."
+    },
+    {
+      "id": "9y19og",
+      "blogId": "kottke",
+      "title": "“Was this person alive during the Vietnam War, or was...",
+      "link": "https://kottke.org/26/12/0050138-this-person-has-a-no-age-",
+      "date": "2026-12-10T16:33:00.000Z",
+      "excerpt": "“Was this person alive during the Vietnam War, or was that their parents? Your guess is as good as mine, and we’re both probably wrong, because this person has a No-Age Face.” And: “Last week, we had a 21-year-old asking for Botox to prevent wrinkles.” 🫨"
+    },
+    {
+      "id": "jx53zc",
+      "blogId": "curtjaimungal",
+      "title": "This Physicist Says Physics Should Start With “You.” Yes, You.",
+      "link": "https://curtjaimungal.substack.com/p/this-physicists-says-physics-should",
+      "date": "2026-12-10T16:27:26.000Z",
+      "excerpt": "Not many worlds. Not even one world. Zero worlds."
+    },
+    {
+      "id": "5xzmdd",
+      "blogId": "larryswedroe",
+      "title": "Does Trading More Help a Mutual Fund? It Depends on What the Fund Is Buying",
+      "link": "https://larryswedroe.substack.com/p/does-trading-more-help-a-mutual-fund",
+      "date": "2026-12-10T15:46:27.000Z",
+      "excerpt": "Researchers have spent decades asking whether high portfolio turnover helps or hurts active fund performance."
+    },
+    {
+      "id": "rwn2hb",
+      "blogId": "braddelong",
+      "title": "(PARTIAL-)CROSSPOST: HEATHER BOUSHEY: What We Got Right on Economic Policy During the Biden Administration & What We Got Wrong",
+      "link": "https://braddelong.substack.com/p/partial-crosspost-heather-boushey",
+      "date": "2026-12-10T15:40:19.000Z",
+      "excerpt": "“Fifteen Fateful Days”, her editors—Michael Tomasky & the team—entitle it: Two weeks in July 2022 have a lot to teach us today, they say; in the excellent “Democracy Journal”"
+    },
+    {
+      "id": "gbfmmf",
+      "blogId": "kottke",
+      "title": "For their track Idioteque on Kid A, Radiohead pulled...",
+      "link": "https://kottke.org/26/12/0050065-pulled-samples",
+      "date": "2026-12-10T15:40:00.000Z",
+      "excerpt": "For their track Idioteque on Kid A, Radiohead pulled samples from a 1976 album of the winning tracks in an electronic music competition."
+    },
+    {
+      "id": "96pk29",
+      "blogId": "robinjbrooks",
+      "title": "Hot CPI Adds Fuel to the Hawkish Fire",
+      "link": "https://robinjbrooks.substack.com/p/hot-cpi-adds-fuel-to-the-hawkish",
+      "date": "2026-12-10T15:36:54.000Z",
+      "excerpt": "I’m an inflation dove and think the Fed’s hikes are wrong, but this CPI wasn’t good"
+    },
+    {
+      "id": "ms3g02",
+      "blogId": "wollenblog",
+      "title": "Forever Fitting Feelings?",
+      "link": "https://wollenblog.substack.com/p/temporary-grief",
+      "date": "2026-12-10T15:33:18.000Z",
+      "excerpt": "..."
+    },
+    {
+      "id": "6alnqq",
+      "blogId": "paulkrugman",
+      "title": "Ask Me Anything, Saturday 11 AM ET",
+      "link": "https://paulkrugman.substack.com/p/ask-me-anything-saturday-11-am-et",
+      "date": "2026-12-10T15:00:01.000Z",
+      "excerpt": "I’m going to try something different"
+    },
     {
       "id": "c2y8qc",
       "blogId": "thezvi",
@@ -8,6 +344,14 @@
       "link": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
       "date": "2026-12-10T14:38:07.000Z",
       "excerpt": "In case you are wondering why I’m posting every day, or why I’m looking to hire a chief of staff or executive assistant or potentially both, this was a summary of the big news stories from the first nine days, which was accurate for three hours before the"
+    },
+    {
+      "id": "a3oxbc",
+      "blogId": "abnormalreturns",
+      "title": "Longform links: authenticity and sincerity",
+      "link": "https://abnormalreturns.com/2026/12/10/longform-links-authenticity-and-sincerity",
+      "date": "2026-12-10T14:35:50.000Z",
+      "excerpt": "Thursdays are all about longform links on Abnormal Returns. Wherever possible, free links for premium sites are used. You can check out..."
     },
     {
       "id": "1zg9vd",
@@ -80,62 +424,6 @@
       "link": "https://robinjbrooks.substack.com/p/markets-trade-a-fed-policy-error",
       "date": "2026-12-10T10:01:53.000Z",
       "excerpt": "Markets think the Fed’s hikes are a mistake, which is why short-term yields fell"
-    },
-    {
-      "id": "m6hnpk",
-      "blogId": "aldaily",
-      "title": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it",
-      "link": "https://www.commonwealmagazine.org/jensen-dwight-macdonald-review",
-      "date": "2026-12-10T09:50:01.000Z",
-      "excerpt": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it"
-    },
-    {
-      "id": "ti80gq",
-      "blogId": "aldaily",
-      "title": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\"",
-      "link": "https://www.chronicle.com/article/this-age-of-academic-conformity",
-      "date": "2026-12-10T09:49:01.000Z",
-      "excerpt": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\""
-    },
-    {
-      "id": "t48jr0",
-      "blogId": "aldaily",
-      "title": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit ",
-      "link": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene",
-      "date": "2026-12-10T09:48:01.000Z",
-      "excerpt": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit"
-    },
-    {
-      "id": "riks7o",
-      "blogId": "aldaily",
-      "title": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians",
-      "link": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
-      "date": "2026-12-10T09:47:01.000Z",
-      "excerpt": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians"
-    },
-    {
-      "id": "1l1y0b",
-      "blogId": "aldaily",
-      "title": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge",
-      "link": "https://www.lrb.co.uk/the-paper/v48/n22/patricia-lockwood/diary",
-      "date": "2026-12-10T09:46:01.000Z",
-      "excerpt": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge"
-    },
-    {
-      "id": "ssg707",
-      "blogId": "aldaily",
-      "title": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age",
-      "link": "https://www.bostonreview.net/articles/inching-toward-the-abyss",
-      "date": "2026-12-10T09:45:01.000Z",
-      "excerpt": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age"
-    },
-    {
-      "id": "rpjuvr",
-      "blogId": "aldaily",
-      "title": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach",
-      "link": "https://dissentmagazine.org/article/indie-music-pitchfork-memoir-review",
-      "date": "2026-12-10T09:44:01.000Z",
-      "excerpt": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach"
     },
     {
       "id": "aeupdq",
@@ -218,6 +506,14 @@
       "excerpt": "Here is the audio, video, and transcript. Here is the episode summary: Tyler and Kevin discuss who really built OpenAI, personal grudges driving the major labs, what people inside them actually find fun day to day, whether the doomers enjoy being in on a secret and whether they’ve become the field’s..."
     },
     {
+      "id": "ds9j7t",
+      "blogId": "marginalian",
+      "title": "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl",
+      "link": "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine",
+      "date": "2026-12-10T04:23:04.000Z",
+      "excerpt": "\"People who for some reason find it impossible to think about themselves, and so really be themselves, try to make up for not thinking with doing.\""
+    },
+    {
       "id": "xkf6i4",
       "blogId": "bignewsletter",
       "title": "How Congress Can Stop Trump from Dismantling the Antitrust Division",
@@ -232,6 +528,14 @@
       "link": "https://simonwillison.net/2026/Dec/10/donate",
       "date": "2026-12-10T01:39:20.000Z",
       "excerpt": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there, make your..."
+    },
+    {
+      "id": "atsp5h",
+      "blogId": "marginalian",
+      "title": "How Not to Waste Your Life",
+      "link": "https://www.themarginalian.org/2026/12/09/hawthorne-life",
+      "date": "2026-12-10T01:12:44.000Z",
+      "excerpt": "“Let me not seem to have lived in vain,” the Danish astronomer Tycho Brahe whispered on his deathbed, not realizing that the astronomical tables he was leaving behind would become the portal through which Kepler arrives at the laws of planetary motion; not realizing that the measure of an unwasted l..."
     },
     {
       "id": "h4ug23",
@@ -364,7 +668,7 @@
     {
       "id": "dl8ejf",
       "blogId": "naomiklein",
-      "title": "Reframing Musk with Naomi Klein & Alex Gibney ",
+      "title": "Musk and the Power of Wealth with Naomi Klein & Alex Gibney ",
       "link": "https://naomiklein.substack.com/p/live-with-naomi-klein-and-alex-gibney",
       "date": "2026-12-09T19:19:18.000Z",
       "excerpt": "A discussion on ur shared interest in the apocalyptic fantasies of tech billionaires/trillionaires"
@@ -392,6 +696,14 @@
       "link": "https://kottke.org/26/12/0050131-on-the-guardians-website",
       "date": "2026-12-09T18:31:00.000Z",
       "excerpt": "“NAZA is an award-winning documentary…that details the systems behind Israel’s mass killings in Gaza.” Naza can be watched for free, courtesy of the filmmakers and the Guardian, either on the Guardian’s website or on YouTube."
+    },
+    {
+      "id": "2t9j0m",
+      "blogId": "marginalian",
+      "title": "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World",
+      "link": "https://www.themarginalian.org/2026/12/09/merwin-thanks",
+      "date": "2026-12-09T18:00:15.000Z",
+      "excerpt": "It is not easy, in these lives haunted by loneliness and loss, menaced by war and heartbreak, witness to genocides and commonplace cruelties, to live in gratitude. And yet it may be the only thing that saves us from mere survival. In these blamethirsty times, to praise is an act of courage and resis..."
     },
     {
       "id": "xijw9k",
@@ -728,6 +1040,14 @@
       "link": "https://maggieappleton.com/unreasonable-times",
       "date": "2026-12-09T00:00:00.000Z",
       "excerpt": "Why every designer needs a speculative practice while AI capabilities move this fast"
+    },
+    {
+      "id": "yjb35q",
+      "blogId": "anildash",
+      "title": "AI Makes Your Job a Gacha Game",
+      "link": "https://www.anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game",
+      "date": "2026-12-09T00:00:00.000Z",
+      "excerpt": "Congratulations, your job is now a gacha game! If you're not familiar, those are the common sorts of video games that are constantly bugging you to buy in-app purchases and gamble on what the contents of the box will be. There may be no construct in gaming that's more hated by gamers than the random..."
     },
     {
       "id": "3pey2d",
@@ -1136,6 +1456,14 @@
       "link": "https://thecuttingfloor.substack.com/p/every-country-a-developing-country",
       "date": "2026-12-08T02:08:53.000Z",
       "excerpt": "I once told Dwarkesh Patel that intelligence was not enough."
+    },
+    {
+      "id": "6ogy3p",
+      "blogId": "anildash",
+      "title": "Out and About",
+      "link": "https://www.anildash.com/2026/12/08/out-and-about",
+      "date": "2026-12-08T00:00:00.000Z",
+      "excerpt": "Recently, I've decided to get back out in the world a little bit, and engage more directly about some of the bigger challenges in tech (as well as the opportunities!) by talking to a broad swath of journalists and writers. One of the things I'm most excited about is that they reach audiences that ar..."
     },
     {
       "id": "l5vs6q",
@@ -4560,6 +4888,14 @@
       "link": "https://www.noahpinion.blog/p/why-rabbits-0d2",
       "date": "2026-11-30T01:01:33.000Z",
       "excerpt": "A repost."
+    },
+    {
+      "id": "gxrnz9",
+      "blogId": "anildash",
+      "title": "Why almost every real founder is bad at promoting their product",
+      "link": "https://www.anildash.com/2026/11/30/real-founders-bad-at-promoting-their-product",
+      "date": "2026-11-30T00:00:00.000Z",
+      "excerpt": "I love working with real founders, people who make products they’re passionate about, who care about the things they create and who sweat the details. They’re not suits who are just trying to cash in on some trend. The only challenge with working with these kinds of folks? They’re usually so deeply..."
     },
     {
       "id": "ha65lw",
@@ -8680,6 +9016,14 @@
       "link": "https://braddelong.substack.com/p/live-with-brad-delong",
       "date": "2026-11-18T00:03:14.000Z",
       "excerpt": "A recording from Brad DeLong's live video"
+    },
+    {
+      "id": "ofrvj0",
+      "blogId": "anildash",
+      "title": "The new robber barons aren’t ready for the fight",
+      "link": "https://www.anildash.com/2026/11/18/tech-robber-barons-anger",
+      "date": "2026-11-18T00:00:00.000Z",
+      "excerpt": "Ten years ago, I began writing a series about how we could move toward humane tech. Over the next year, I tried to get the people who build technology to look honestly at what the industry was becoming, while there was still time to change it. As you may be aware, that didn’t quite succeed. Every on..."
     },
     {
       "id": "dz7kfh",
@@ -14850,10 +15194,10 @@
       "excerpt": "summary: At first, it’s interesting autobiographical accounts by a man in China with low-status odd jobs. You learn what it's like to be a warehouse packer or delivery guy. Then near the end of the book he gets burnt-out, takes a two year break to stay at his parents house being a full-time writer,..."
     },
     {
-      "id": "gwzxzg",
+      "id": "z0nnuz",
       "blogId": "anildash",
       "title": "NYC’s venture capitalists need to love themselves",
-      "link": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves",
+      "link": "https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves",
       "date": "2026-11-03T00:00:00.000Z",
       "excerpt": "I really want a lot of venture capital investors to work on their self-esteem. After a few decades of supporting and mentoring New York City’s tech community, I hope I’m credible when I say I care a lot about how it thrives. So one of the most disappointing—and frankly surprising—things I’ve seen la..."
     },
@@ -14864,6 +15208,14 @@
       "link": "http://zachholman.com/posts/angel-investor-death",
       "date": "2026-11-03T00:00:00.000Z",
       "excerpt": "Two things lately: For virtually every single round, from early pre-seed to Series B and beyond, I’m constantly asked “do you know any good angel investors?” I don’t know that many angel investors. I’ve informally talked a lot about this in person over the last few months, and I’ve kind of been surp..."
+    },
+    {
+      "id": "gwzxzg",
+      "blogId": "anildash",
+      "title": "NYC’s venture capitalists need to love themselves",
+      "link": "https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves",
+      "date": "2026-11-03T00:00:00.000Z",
+      "excerpt": "I really want a lot of venture capital investors to work on their self-esteem. After a few decades of supporting and mentoring New York City’s tech community, I hope I’m credible when I say I care a lot about how it thrives. So one of the most disappointing—and frankly surprising—things I’ve seen la..."
     },
     {
       "id": "9jf4f7",
@@ -20946,14 +21298,6 @@
       "excerpt": "Diversification has been called the only free lunch in investing, but many portfolios are less diversified than they appear because equity risk dominates."
     },
     {
-      "id": "vayem6",
-      "blogId": "seangoedecke",
-      "title": "What requirements don't you have?",
-      "link": "https://seangoedecke.com/what-requirements-dont-you-have",
-      "date": "2026-10-19T00:00:00.000Z",
-      "excerpt": ""
-    },
-    {
       "id": "sm40jp",
       "blogId": "scottsmitelli",
       "title": "Verify You Are Human",
@@ -20968,6 +21312,14 @@
       "link": "https://craigmod.com/ridgeline/237",
       "date": "2026-10-19T00:00:00.000Z",
       "excerpt": "Ridgeline subscribers — Oh, hello. I made a notebook: ⬤. You can buy it here. I didn’t mean to make a notebook but, you see, I had no choice. A couple of years ago the Japanese edition of Kissa by Kissa came out. While iterating over materials and size, a handful of blank so-called “dummy books” wer..."
+    },
+    {
+      "id": "vayem6",
+      "blogId": "seangoedecke",
+      "title": "What requirements don't you have?",
+      "link": "https://seangoedecke.com/what-requirements-dont-you-have",
+      "date": "2026-10-19T00:00:00.000Z",
+      "excerpt": ""
     },
     {
       "id": "r6v6lr",
@@ -25114,6 +25466,14 @@
       "excerpt": "“Margaret Hamilton, who led the 100-person team that wrote the onboard software for the Apollo missions, guiding Neil Armstrong and Buzz Aldrin to a safe landing on the moon, died Sept. 30 in Cambridge, Mass. She was 90.”"
     },
     {
+      "id": "p3wbef",
+      "blogId": "anildash",
+      "title": "How to install an app on your Commodore 64",
+      "link": "https://www.anildash.com/2026/10/08/install-an-app-commodore-64",
+      "date": "2026-10-08T00:00:00.000Z",
+      "excerpt": "It’s time to install an app! But here in 1986, we still call them “programs,” not apps. So, you’ll want to set aside some time to get started installing a program. Since you have a Commodore 64, there are really only two options for getting new programs this month: COMPUTE!’s Gazette and RUN, and yo..."
+    },
+    {
       "id": "gye1uo",
       "blogId": "anildash",
       "title": "How to install an app on your Commodore 64",
@@ -26152,6 +26512,14 @@
       "link": "https://lucumr.pocoo.org/2026/10/6/codemode",
       "date": "2026-10-06T00:00:00.000Z",
       "excerpt": "More than a year ago I wrote a few posts here that recommended people not to load custom tools into their context (or MCP servers) but to just use more scripts. Most importantly I wrote that Code Is All You Need and I wrote about that MCP needs code. With Pi 1.0 we now added MCP support via Codemode..."
+    },
+    {
+      "id": "e654g2",
+      "blogId": "anildash",
+      "title": "We are going to kill “unalive”",
+      "link": "https://www.anildash.com/2026/10/06/kill-unalive",
+      "date": "2026-10-06T00:00:00.000Z",
+      "excerpt": "I talk to a lot of old people, those who were born in the 20th century, and if I ask them what the word “unalive” means, they usually have no idea what I’m talking about, except for some of them who have kids or who study Internet culture. This will, of course, probably seem very weird to most peopl..."
     },
     {
       "id": "llbnlh",
@@ -28962,10 +29330,10 @@
       "excerpt": "Serde is an amazing serialization library for Rust and it has been a huge reason why I felt productive with it for years. However already while at Sentry I got quite frustrated with some of the limitations with it but actually replacing Serde is tricky because of the might that it has in the ecosyst..."
     },
     {
-      "id": "4hv2oi",
+      "id": "cl1yc7",
       "blogId": "anildash",
       "title": "The Facebook Fake-out",
-      "link": "https://anildash.com/2026/09/29/facebook-fake-out",
+      "link": "https://www.anildash.com/2026/09/29/facebook-fake-out",
       "date": "2026-09-29T00:00:00.000Z",
       "excerpt": "There’s a pattern that Facebook (well, Meta — you know, those folks behind Instagram and WhatsApp and the direct enabling of the Rohingya genocide) has been following for decades now that everyone in the worlds of policy and regulation and journalism seems to be constitutionally incapable of underst..."
     },
@@ -28976,6 +29344,14 @@
       "link": "https://www.jamesdrandall.com/projects/phosphor",
       "date": "2026-09-29T00:00:00.000Z",
       "excerpt": "You can play the demo and find out more at phosphor-game.com, or wishlist it on Steam. Phosphor is a real-time-with-pause tactical fleet game drawn in glowing wireframe on a CRT. You command a small convoy of named capital ships through a ten-node run across the dark, fighting to reach the end of th..."
+    },
+    {
+      "id": "4hv2oi",
+      "blogId": "anildash",
+      "title": "The Facebook Fake-out",
+      "link": "https://anildash.com/2026/09/29/facebook-fake-out",
+      "date": "2026-09-29T00:00:00.000Z",
+      "excerpt": "There’s a pattern that Facebook (well, Meta — you know, those folks behind Instagram and WhatsApp and the direct enabling of the Rohingya genocide) has been following for decades now that everyone in the worlds of policy and regulation and journalism seems to be constitutionally incapable of underst..."
     },
     {
       "id": "k6sfh5",
@@ -36538,6 +36914,14 @@
       "excerpt": "summary: Novelette about a man who dies of a heart attack but then is suddenly back in college, at it was, repeating his life, so he decides to make changes this time but still dies of a heart attack at the exact same moment, sending him back to college again, but a little later. After many repeats..."
     },
     {
+      "id": "b2gosq",
+      "blogId": "anildash",
+      "title": "At 25, we are all New Yorkers, again",
+      "link": "https://www.anildash.com/2026/09/11/25-we-are-all-new-yorkers-again",
+      "date": "2026-09-11T00:00:00.000Z",
+      "excerpt": "Every year, for 25 years, I’ve written on the observance of this anniversary. Some years, it’s been for me, some years it’s been for the people who’ve been with me along the way. Some years, I didn’t know why I was even doing it any more. But this year, for the first time in a long time, I can feel..."
+    },
+    {
       "id": "l9qzf1",
       "blogId": "anildash",
       "title": "At 25, we are all New Yorkers, again",
@@ -37464,6 +37848,14 @@
       "link": "https://ploum.net/2026-09-09-ai_policy.html",
       "date": "2026-09-09T00:00:00.000Z",
       "excerpt": "I Don’t Want to Interact With Stochastic Parrots My AI policy is \"I don’t want any kind of interaction with that thing.\" And this should be all you need to know. I don’t care if you call it AI, LLM, chatbot, or whateverGPT. I simply don’t want to interact with it in any form. If you interact with me..."
+    },
+    {
+      "id": "o80nm6",
+      "blogId": "anildash",
+      "title": "Cancer Capital: It sucks for founders, too!",
+      "link": "https://www.anildash.com/2026/09/09/cancer-capital-founders",
+      "date": "2026-09-09T00:00:00.000Z",
+      "excerpt": "So, we've been breaking down the way venture capital has evolved over the last two decades or so (spoilers: it got worse!), but a lot of that has been kind of theoretical. Now it's time for us to talk about how that impacts players in the real world, at a practical level. Let's take founders, the en..."
     },
     {
       "id": "rfbhs9",
@@ -39218,6 +39610,14 @@
       "excerpt": "A third loss in antitrust court leads to ... very little. PLUS: GPT-6 Astra and 'the AGI era'"
     },
     {
+      "id": "galit7",
+      "blogId": "anildash",
+      "title": "Cancer Capital: VC didn’t use to work like this",
+      "link": "https://www.anildash.com/2026/09/04/vc-didnt-use-to-work-like-this",
+      "date": "2026-09-04T00:00:00.000Z",
+      "excerpt": "When I talked about the rise of Cancer Capital, I mentioned that it represents a massive shift from how venture capital has worked over the years. But my conversations in recent years with people in tech, and especially with those outside the industry, reveal that most folks have no idea just how hu..."
+    },
+    {
       "id": "ejama6",
       "blogId": "anildash",
       "title": "Cancer Capital: VC didn’t use to work like this",
@@ -40136,6 +40536,14 @@
       "link": "https://sive.rs/book/Rochefoucauld",
       "date": "2026-09-02T00:00:00.000Z",
       "excerpt": "summary: Entertaining for the first few minutes, then you catch on to the formula of his little stupid sayings based on opposites. Then you notice his deeply misanthropic disgust of all people, especially women. Also this book has a weirdly verbose preface by the translator, almost as long as the co..."
+    },
+    {
+      "id": "zhpkx2",
+      "blogId": "anildash",
+      "title": "VC isn’t VC anymore — understanding the rise of Cancer Capital",
+      "link": "https://www.anildash.com/2026/09/02/cancer-capital",
+      "date": "2026-09-02T00:00:00.000Z",
+      "excerpt": "We really, really need to talk about venture capital. Because it’s not “venture capital” anymore. There’s a huge disconnect between what most people think of VC, where an investor has a big fund and cuts checks to help a founder build a company, and the current reality, where a handful of billionair..."
     },
     {
       "id": "orshsh",
