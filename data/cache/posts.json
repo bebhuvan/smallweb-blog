@@ -1,6 +1,302 @@
 {
-  "lastUpdated": "2026-12-11T15:58:00.063Z",
+  "lastUpdated": "2026-12-12T02:10:58.367Z",
   "posts": [
+    {
+      "id": "fg2m0m",
+      "blogId": "simonwillison",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "date": "2026-12-11T23:52:35.000Z",
+      "excerpt": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent, so you c..."
+    },
+    {
+      "id": "tbdmm0",
+      "blogId": "spyglass",
+      "title": "Have Your AI Agent Call My AI Agent",
+      "link": "https://spyglass.org/have-your-ai-agent-call-my-agent",
+      "date": "2026-12-11T23:45:49.000Z",
+      "excerpt": "People are getting in the way of AI planning..."
+    },
+    {
+      "id": "7dn9wy",
+      "blogId": "astralcodexten",
+      "title": "Questionable Metaphors",
+      "link": "https://www.astralcodexten.com/p/questionable-metaphors",
+      "date": "2026-12-11T23:16:06.000Z",
+      "excerpt": "..."
+    },
+    {
+      "id": "xcmcv7",
+      "blogId": "nicholasgruen",
+      "title": "Strip mining the psyche",
+      "link": "https://nicholasgruen.substack.com/p/strip-mining-the-psyche",
+      "date": "2026-12-11T23:15:29.000Z",
+      "excerpt": "And other thoughts of the week …"
+    },
+    {
+      "id": "ryvyb2",
+      "blogId": "simonwillison",
+      "title": "GPT-6.3 Astra",
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "date": "2026-12-11T22:30:41.000Z",
+      "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analys..."
+    },
+    {
+      "id": "lcp88n",
+      "blogId": "kottke",
+      "title": "Short Talk on the Sensation of Aeroplane Takeoff",
+      "link": "https://kottke.org/26/12/short-talk-on-the-sensation-of-aeroplane-takeoff",
+      "date": "2026-12-11T22:30:00.000Z",
+      "excerpt": "Ok, to close out our time here together this week, this is a delightful little speech by literature prize-winner Anne Carson at the Nobel Prize banquet yesterday: She divided the crowd in two and led everyone in the recitation of an “interactive poem” called Short Talk on the Sensation of Aeroplane..."
+    },
+    {
+      "id": "ciaogs",
+      "blogId": "kottke",
+      "title": "Ok, let’s do the “How much RAM your first computer had...",
+      "link": "https://kottke.org/26/12/0050152-how-much-ram-your-first-c",
+      "date": "2026-12-11T22:00:00.000Z",
+      "excerpt": "Ok, let’s do the “How much RAM your first computer had tells me your age” meme going around. Options for the initial version of the question started at 512 MB. 😂 (The first two computers in our households had 16 and 128 KB of RAM.)"
+    },
+    {
+      "id": "wn799m",
+      "blogId": "omarnajjarine",
+      "title": "When Gandhi masturbated",
+      "link": "https://omarnajjarine.substack.com/p/when-gandhi-masturbated",
+      "date": "2026-12-11T21:56:52.000Z",
+      "excerpt": "And catching up with an old philosophy buddy of mine"
+    },
+    {
+      "id": "td2by4",
+      "blogId": "wealthofcommonsense",
+      "title": "5 Questions About The Economy & The Fed",
+      "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed",
+      "date": "2026-12-11T21:30:14.000Z",
+      "excerpt": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ..."
+    },
+    {
+      "id": "kcbdr8",
+      "blogId": "kottke",
+      "title": "“An unpublished George Smiley novella by John le Carré...",
+      "link": "https://kottke.org/26/12/0050146-an-unpublished-george-smi",
+      "date": "2026-12-11T21:27:00.000Z",
+      "excerpt": "“An unpublished George Smiley novella by John le Carré has been found in the author’s archive at the University of Oxford’s Bodleian Libraries, almost 60 years after he wrote it.” It’ll be published late next year."
+    },
+    {
+      "id": "7wst06",
+      "blogId": "simonwillison",
+      "title": "datasette-graphql 3.2a0",
+      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+      "date": "2026-12-11T21:16:05.000Z",
+      "excerpt": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video. Tags: datasette, graphql"
+    },
+    {
+      "id": "k7ojoj",
+      "blogId": "aldaily",
+      "title": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
+      "link": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
+      "date": "2026-12-11T20:55:00.000Z",
+      "excerpt": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat"
+    },
+    {
+      "id": "it5rih",
+      "blogId": "aldaily",
+      "title": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything",
+      "link": "https://literaryreview.co.uk/tall-order",
+      "date": "2026-12-11T20:54:00.000Z",
+      "excerpt": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything"
+    },
+    {
+      "id": "nzrafj",
+      "blogId": "aldaily",
+      "title": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”",
+      "link": "https://drb.ie/article/rereading-4-rortys-bubble",
+      "date": "2026-12-11T20:53:00.000Z",
+      "excerpt": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”"
+    },
+    {
+      "id": "m6hnpk",
+      "blogId": "aldaily",
+      "title": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it",
+      "link": "https://www.commonwealmagazine.org/jensen-dwight-macdonald-review",
+      "date": "2026-12-11T20:52:00.000Z",
+      "excerpt": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it"
+    },
+    {
+      "id": "ti80gq",
+      "blogId": "aldaily",
+      "title": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\"",
+      "link": "https://www.chronicle.com/article/this-age-of-academic-conformity",
+      "date": "2026-12-11T20:51:00.000Z",
+      "excerpt": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\""
+    },
+    {
+      "id": "t48jr0",
+      "blogId": "aldaily",
+      "title": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit ",
+      "link": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene",
+      "date": "2026-12-11T20:50:00.000Z",
+      "excerpt": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit"
+    },
+    {
+      "id": "riks7o",
+      "blogId": "aldaily",
+      "title": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians",
+      "link": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
+      "date": "2026-12-11T20:49:00.000Z",
+      "excerpt": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians"
+    },
+    {
+      "id": "1l1y0b",
+      "blogId": "aldaily",
+      "title": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge",
+      "link": "https://www.lrb.co.uk/the-paper/v48/n22/patricia-lockwood/diary",
+      "date": "2026-12-11T20:48:00.000Z",
+      "excerpt": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge"
+    },
+    {
+      "id": "ssg707",
+      "blogId": "aldaily",
+      "title": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age",
+      "link": "https://www.bostonreview.net/articles/inching-toward-the-abyss",
+      "date": "2026-12-11T20:47:00.000Z",
+      "excerpt": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age"
+    },
+    {
+      "id": "rpjuvr",
+      "blogId": "aldaily",
+      "title": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach",
+      "link": "https://dissentmagazine.org/article/indie-music-pitchfork-memoir-review",
+      "date": "2026-12-11T20:46:00.000Z",
+      "excerpt": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach"
+    },
+    {
+      "id": "dor4bl",
+      "blogId": "kottke",
+      "title": "My pal Matt Haughey picked up a part-time job as a USPS...",
+      "link": "https://kottke.org/26/12/0050145-wrote-about-the-experienc",
+      "date": "2026-12-11T20:42:00.000Z",
+      "excerpt": "My pal Matt Haughey picked up a part-time job as a USPS mail carrier and wrote about the experience so far. “My brain and my body are being pushed to the max, but I help keep people connected with one another through the mail.”"
+    },
+    {
+      "id": "gzzfoa",
+      "blogId": "abnormalreturns",
+      "title": "Friday links: winnowing wheat from chaff",
+      "link": "https://abnormalreturns.com/2026/12/11/friday-links-winnowing-wheat-from-chaff",
+      "date": "2026-12-11T20:04:27.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "hpzcft",
+      "blogId": "kottke",
+      "title": "The Pudding analyzed more than 50,000 letters to Santa...",
+      "link": "https://kottke.org/26/12/0050144-the-pudding-analyzed-more",
+      "date": "2026-12-11T19:58:00.000Z",
+      "excerpt": "The Pudding analyzed more than 50,000 letters to Santa from last year. “I found 132 ways to misspell ‘Christmas.’” Like: christhmas, crismos, christmess, chreesmes, crismistmas. Adorable."
+    },
+    {
+      "id": "yr8r2f",
+      "blogId": "defaultblog",
+      "title": "Away in the Multiverse",
+      "link": "https://default.blog/p/away-in-the-multiverse",
+      "date": "2026-12-11T19:47:54.000Z",
+      "excerpt": "making sense of many worlds"
+    },
+    {
+      "id": "rs259v",
+      "blogId": "kottke",
+      "title": "“You won’t find any green mammals, even in places where...",
+      "link": "https://kottke.org/26/12/0050095-why-dont-mammals-come-in-",
+      "date": "2026-12-11T19:20:00.000Z",
+      "excerpt": "“You won’t find any green mammals, even in places where it seems like being green would be really handy. Why don’t mammals come in green?”"
+    },
+    {
+      "id": "aosoc8",
+      "blogId": "flowingdata",
+      "title": "Mapping pollution from high-risk oil wells",
+      "link": "https://flowingdata.com/2026/12/11/mapping-pollution-from-high-risk-oil-wells",
+      "date": "2026-12-11T19:07:06.000Z",
+      "excerpt": "Al Shaw for ProPublica and Nick Bowlin for the Frontier estimated and mapped… Tags: Frontier, oil, Oklahoma, pollution, ProPublica"
+    },
+    {
+      "id": "346z9d",
+      "blogId": "persuasion",
+      "title": "Gadi’s Gamble",
+      "link": "https://www.persuasion.community/p/gadis-gamble",
+      "date": "2026-12-11T18:45:32.000Z",
+      "excerpt": "Netanyahu is out… again. But behind the positive change is a delicate balancing act."
+    },
+    {
+      "id": "nzs5sq",
+      "blogId": "freddiedeboer",
+      "title": "With Witch Week, Diana Wynne Jones Cracked the Unsympathetic Protagonist",
+      "link": "https://freddiedeboer.substack.com/p/with-witch-week-diana-wynne-jones",
+      "date": "2026-12-11T18:31:55.000Z",
+      "excerpt": "this is a classic in the genre “this is my newsletter and I’ll do with it what I please”"
+    },
+    {
+      "id": "nqvs0t",
+      "blogId": "marginalrevolution",
+      "title": "AI review of local laws (from my email)",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html",
+      "date": "2026-12-11T18:24:05.000Z",
+      "excerpt": "Saw your post on Lexifina formalizing federal law. I did something similar with local law over Thanksgiving break that I thought might be of interest to you. Basically, I had AI review the local codes of about 12% of US cities, towns and counties for civil rights issues. It focused on facial problem..."
+    },
+    {
+      "id": "zg7d3q",
+      "blogId": "kottke",
+      "title": "Teaser Trailer for Neuromancer",
+      "link": "https://kottke.org/26/12/teaser-trailer-for-neuromancer",
+      "date": "2026-12-11T18:21:53.000Z",
+      "excerpt": "Apple TV seems to have found its niche: science fiction: Silo, Severance, Pluribus, For All Mankind, Dark Matter, Foundation, Murderbot, and several others. Add to that list an adaptation of William Gibson’s pioneering Neuromancer, a series scheduled to begin streaming January 22. The teaser trailer..."
+    },
+    {
+      "id": "o63dd4",
+      "blogId": "thezvi",
+      "title": "Pivots, Warnings and Revealed Preferences",
+      "link": "https://thezvi.substack.com/p/pivots-warnings-and-revealed-preferences",
+      "date": "2026-12-11T17:23:03.000Z",
+      "excerpt": "The warnings are not getting less ominous, or less timely."
+    },
+    {
+      "id": "x5emye",
+      "blogId": "benthamsbulldog",
+      "title": "Beliefs About Animals Aren't Consistent",
+      "link": "https://benthams.substack.com/p/most-people-are-inconsistent-on-animals",
+      "date": "2026-12-11T17:15:58.000Z",
+      "excerpt": "Any consistent view will have to revise the verdicts most people accept"
+    },
+    {
+      "id": "cxugym",
+      "blogId": "kottke",
+      "title": "Many typefaces don’t have a custom symbol for Bitcoin (₿)...",
+      "link": "https://kottke.org/26/12/0050054-jasper-van-de-ree-drew-on",
+      "date": "2026-12-11T17:15:00.000Z",
+      "excerpt": "Many typefaces don’t have a custom symbol for Bitcoin (₿) so Jasper van de Ree drew one for dozens of familiar typefaces."
+    },
+    {
+      "id": "u2j9ma",
+      "blogId": "marginalrevolution",
+      "title": "Friday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html",
+      "date": "2026-12-11T16:35:27.000Z",
+      "excerpt": "1. Race and gender swapping in the movies. 2. Kevin Kelly China notes. 3. New Yorker on La Monte Young. 4. LDS Apostle says don’t let AI pick your spouse. 5. Can we automate everything? 6. Proxima Centauri b might have some forms of life? (NYT) 7. Michael Woodford Nobel lecture. 8. New Chad Jones […..."
+    },
+    {
+      "id": "jn770i",
+      "blogId": "critiqueanddigest",
+      "title": "The Fantastical World of Edward Said",
+      "link": "https://critiqueanddigest.substack.com/p/the-fantastical-world-of-edward-said",
+      "date": "2026-12-11T16:26:25.000Z",
+      "excerpt": "An Evening with the Devotees of the Last Jewish Intellectual"
+    },
+    {
+      "id": "2w4qo5",
+      "blogId": "kottke",
+      "title": "You know what would sell like absolute gangbusters? An...",
+      "link": "https://kottke.org/26/12/0050136-a-japanese-kei-truck",
+      "date": "2026-12-11T16:20:39.000Z",
+      "excerpt": "You know what would sell like absolute gangbusters? An official Lego set of a Japanese kei truck."
+    },
     {
       "id": "p9hdsb",
       "blogId": "braddelong",
@@ -98,86 +394,6 @@
       "excerpt": "For The Athletic, Emily Giambalvo and K.K. Rebecca Lai analyzed marathon times over… Tags: Athletic, marathon, running, speed"
     },
     {
-      "id": "k7ojoj",
-      "blogId": "aldaily",
-      "title": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
-      "link": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
-      "date": "2026-12-11T10:53:33.000Z",
-      "excerpt": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat"
-    },
-    {
-      "id": "it5rih",
-      "blogId": "aldaily",
-      "title": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything",
-      "link": "https://literaryreview.co.uk/tall-order",
-      "date": "2026-12-11T10:52:33.000Z",
-      "excerpt": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything"
-    },
-    {
-      "id": "nzrafj",
-      "blogId": "aldaily",
-      "title": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”",
-      "link": "https://drb.ie/article/rereading-4-rortys-bubble",
-      "date": "2026-12-11T10:51:33.000Z",
-      "excerpt": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”"
-    },
-    {
-      "id": "m6hnpk",
-      "blogId": "aldaily",
-      "title": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it",
-      "link": "https://www.commonwealmagazine.org/jensen-dwight-macdonald-review",
-      "date": "2026-12-11T10:50:33.000Z",
-      "excerpt": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it"
-    },
-    {
-      "id": "ti80gq",
-      "blogId": "aldaily",
-      "title": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\"",
-      "link": "https://www.chronicle.com/article/this-age-of-academic-conformity",
-      "date": "2026-12-11T10:49:33.000Z",
-      "excerpt": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\""
-    },
-    {
-      "id": "t48jr0",
-      "blogId": "aldaily",
-      "title": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit ",
-      "link": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene",
-      "date": "2026-12-11T10:48:33.000Z",
-      "excerpt": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit"
-    },
-    {
-      "id": "riks7o",
-      "blogId": "aldaily",
-      "title": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians",
-      "link": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
-      "date": "2026-12-11T10:47:33.000Z",
-      "excerpt": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians"
-    },
-    {
-      "id": "1l1y0b",
-      "blogId": "aldaily",
-      "title": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge",
-      "link": "https://www.lrb.co.uk/the-paper/v48/n22/patricia-lockwood/diary",
-      "date": "2026-12-11T10:46:33.000Z",
-      "excerpt": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge"
-    },
-    {
-      "id": "ssg707",
-      "blogId": "aldaily",
-      "title": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age",
-      "link": "https://www.bostonreview.net/articles/inching-toward-the-abyss",
-      "date": "2026-12-11T10:45:33.000Z",
-      "excerpt": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age"
-    },
-    {
-      "id": "rpjuvr",
-      "blogId": "aldaily",
-      "title": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach",
-      "link": "https://dissentmagazine.org/article/indie-music-pitchfork-memoir-review",
-      "date": "2026-12-11T10:44:33.000Z",
-      "excerpt": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach"
-    },
-    {
       "id": "nmcw6n",
       "blogId": "pertinentobservations",
       "title": "Situationship can be preordered",
@@ -240,6 +456,14 @@
       "link": "https://thetwocents.substack.com/p/my-favorite-bob-hall-paper",
       "date": "2026-12-11T02:29:17.000Z",
       "excerpt": "My favorite Bob Hall paper."
+    },
+    {
+      "id": "mvu010",
+      "blogId": "marginalian",
+      "title": "The Myth of Closure",
+      "link": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea",
+      "date": "2026-12-11T02:02:06.000Z",
+      "excerpt": "\"Judgements on people are never final, they emerge from summings up which at once suggest the need of a reconsideration. Human arrangements are nothing but loose ends and hazy reckoning.\""
     },
     {
       "id": "dor5mv",
@@ -2888,6 +3112,14 @@
       "link": "https://aswathdamodaran.blogspot.com/2026/12/teaching-in-ai-age-my-spring-2027.html",
       "date": "2026-12-04T17:22:25.000Z",
       "excerpt": "As we approach the end of a tumultuous year, it is time for me to turn my attention to the rituals that have operated as markers for much of my working life. One of those is an invitation that I have extended at the start of every school year, for the last few decades, to anyone interested, to sit i..."
+    },
+    {
+      "id": "txksue",
+      "blogId": "spyglass",
+      "title": "Third Time's a Muse Charm",
+      "link": "https://spyglass.org/third-times-a-muse-charm",
+      "date": "2026-12-04T17:05:46.000Z",
+      "excerpt": "Has Meta finally figured out a way to disrupt the iPhone?"
     },
     {
       "id": "eb7hsf",
@@ -70924,7 +71156,7 @@
     {
       "id": "afapd3",
       "blogId": "speakandregret",
-      "title": "AI's Fiercest Critics Are Opting Out of the Conversations That Matters Most",
+      "title": "AI's Fiercest Critics Are Opting Out of the Conversations That Matter Most",
       "link": "https://www.speakandregret.michaelinzlicht.com/p/ai-is-a-moral-issue-now-thats-a-problem",
       "date": "2026-06-10T11:01:17.000Z",
       "excerpt": "This week I’m publishing a guest post by my PhD student, Victória Oldemburgo de Mello."
@@ -102160,14 +102392,6 @@
       "link": "https://paulgraham.com/javacover.html",
       "date": "2001-04-01T00:00:00.000Z",
       "excerpt": ""
-    },
-    {
-      "id": "txksue",
-      "blogId": "spyglass",
-      "title": "Third Time's a Muse Charm",
-      "link": "https://spyglass.org/third-times-a-muse-charm",
-      "date": "1899-03-26T00:00:00.000Z",
-      "excerpt": "Has Meta finally figured out a way to disrupt the iPhone?"
     },
     {
       "id": "m7vyxk",
