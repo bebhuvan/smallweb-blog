@@ -1,6 +1,214 @@
 {
-  "lastUpdated": "2026-12-12T15:12:48.306Z",
+  "lastUpdated": "2026-12-13T00:54:39.131Z",
   "posts": [
+    {
+      "id": "8fymak",
+      "blogId": "seangoedecke",
+      "title": "Software bugs are socially constructed",
+      "link": "https://seangoedecke.com/software-bugs-are-socially-constructed",
+      "date": "2026-12-13T00:00:00.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "445oa",
+      "blogId": "simonwillison",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "date": "2026-12-12T23:54:53.000Z",
+      "excerpt": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike d..."
+    },
+    {
+      "id": "24g682",
+      "blogId": "simonwillison",
+      "title": "datasette-auth-atproto 0.1",
+      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
+      "date": "2026-12-12T23:35:39.000Z",
+      "excerpt": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using..."
+    },
+    {
+      "id": "6owszv",
+      "blogId": "marginalrevolution",
+      "title": "Glumlot is really pretty good",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html",
+      "date": "2026-12-12T22:36:43.000Z",
+      "excerpt": "And Dean Ball points us to this Bach-style fugue, courtesy of Astra 6.3, not yet there but pretty impressive nonetheless. So AI-generated culture is (finally) making some real progress. The post Glumlot is really pretty good appeared first on Marginal REVOLUTION."
+    },
+    {
+      "id": "s6z9z7",
+      "blogId": "paulkrugman",
+      "title": "Live with Paul Krugman: Reposted with transcript",
+      "link": "https://paulkrugman.substack.com/p/live-with-paul-krugman",
+      "date": "2026-12-12T21:16:46.000Z",
+      "excerpt": "For those who missed it"
+    },
+    {
+      "id": "pce3ht",
+      "blogId": "matt",
+      "title": "Tyler Advice",
+      "link": "https://ma.tt/2026/12/tyler-advice",
+      "date": "2026-12-12T20:16:26.000Z",
+      "excerpt": "Alexey’s summary of Tyler Cowen’s most frequent advice."
+    },
+    {
+      "id": "k7ojoj",
+      "blogId": "aldaily",
+      "title": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
+      "link": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
+      "date": "2026-12-12T19:43:07.000Z",
+      "excerpt": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat"
+    },
+    {
+      "id": "it5rih",
+      "blogId": "aldaily",
+      "title": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything",
+      "link": "https://literaryreview.co.uk/tall-order",
+      "date": "2026-12-12T19:42:07.000Z",
+      "excerpt": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything"
+    },
+    {
+      "id": "nzrafj",
+      "blogId": "aldaily",
+      "title": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”",
+      "link": "https://drb.ie/article/rereading-4-rortys-bubble",
+      "date": "2026-12-12T19:41:07.000Z",
+      "excerpt": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”"
+    },
+    {
+      "id": "m6hnpk",
+      "blogId": "aldaily",
+      "title": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it",
+      "link": "https://www.commonwealmagazine.org/jensen-dwight-macdonald-review",
+      "date": "2026-12-12T19:40:07.000Z",
+      "excerpt": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it"
+    },
+    {
+      "id": "ti80gq",
+      "blogId": "aldaily",
+      "title": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\"",
+      "link": "https://www.chronicle.com/article/this-age-of-academic-conformity",
+      "date": "2026-12-12T19:39:07.000Z",
+      "excerpt": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\""
+    },
+    {
+      "id": "t48jr0",
+      "blogId": "aldaily",
+      "title": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit ",
+      "link": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene",
+      "date": "2026-12-12T19:38:07.000Z",
+      "excerpt": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit"
+    },
+    {
+      "id": "riks7o",
+      "blogId": "aldaily",
+      "title": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians",
+      "link": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
+      "date": "2026-12-12T19:37:07.000Z",
+      "excerpt": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians"
+    },
+    {
+      "id": "1l1y0b",
+      "blogId": "aldaily",
+      "title": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge",
+      "link": "https://www.lrb.co.uk/the-paper/v48/n22/patricia-lockwood/diary",
+      "date": "2026-12-12T19:36:07.000Z",
+      "excerpt": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge"
+    },
+    {
+      "id": "ssg707",
+      "blogId": "aldaily",
+      "title": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age",
+      "link": "https://www.bostonreview.net/articles/inching-toward-the-abyss",
+      "date": "2026-12-12T19:35:07.000Z",
+      "excerpt": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age"
+    },
+    {
+      "id": "rpjuvr",
+      "blogId": "aldaily",
+      "title": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach",
+      "link": "https://dissentmagazine.org/article/indie-music-pitchfork-memoir-review",
+      "date": "2026-12-12T19:34:07.000Z",
+      "excerpt": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach"
+    },
+    {
+      "id": "vdqg1g",
+      "blogId": "mrzepczynski",
+      "title": "What is ahead for the dollar?",
+      "link": "https://mrzepczynski.blogspot.com/2026/12/what-is-ahead-for-dollar.html",
+      "date": "2026-12-12T19:29:13.000Z",
+      "excerpt": "It is important to look beyond nominal rates when thinking about dollar moves. If the real yield curve flattens, short-term borrowing costs rise, and demand for dollars will also decline. This is a repeatable pattern, so the current shift in direction should be watched closely."
+    },
+    {
+      "id": "41fm00",
+      "blogId": "mrzepczynski",
+      "title": "Excess liqudity and curve dynamics ",
+      "link": "https://mrzepczynski.blogspot.com/2026/12/excess-liqudity-and-curve-dynamics.html",
+      "date": "2026-12-12T19:23:19.000Z",
+      "excerpt": "If excess liquidity falls, the yield curve as measured by the difference between long and short rates usually declines. Excess liquidity keeps short rates low relative to long rates, given policies that add more money to the economy, so if liquidity tightens and prices rise due to hawkish policies,..."
+    },
+    {
+      "id": "kilqay",
+      "blogId": "mrzepczynski",
+      "title": "What are inflation breakevens telling us? ",
+      "link": "https://mrzepczynski.blogspot.com/2026/12/what-are-inflation-breakevens-telling-us.html",
+      "date": "2026-12-12T19:11:16.000Z",
+      "excerpt": "While inflation remains clearly above the 2% target, 5-year breakevens are trending lower and right on top of the 2% target. These expectations are well-behaved with values between 2 and 3 percent for the last four years, and suggest that the Fed does not have to raise rates. However, CPI is moving..."
+    },
+    {
+      "id": "5suqa6",
+      "blogId": "pluralistic",
+      "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
+      "link": "https://pluralistic.net/2026/12/12/vaderism",
+      "date": "2026-12-12T19:01:54.000Z",
+      "excerpt": "Today's links The Darth Vader MBA enshittified Windows Solitaire: Benevolent dictators don't exist. Hey look at this: Delights to delectate. Object permanence: Cnet serves adware; HP calls cat hair a warranty-voiding \"biological hazard\"; SCOTUS on patents for practicing medicine; Google Groups rescu..."
+    },
+    {
+      "id": "78t3v4",
+      "blogId": "marginalian",
+      "title": "5 Uncommon Gifts to Bring Unabashed Delight",
+      "link": "https://www.themarginalian.org/2026/12/12/uncommon-gifts",
+      "date": "2026-12-12T18:59:31.000Z",
+      "excerpt": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose. It was not a means to an end. It achieved nothing. It was done purely..."
+    },
+    {
+      "id": "v6uwow",
+      "blogId": "thezvi",
+      "title": "Alignment: Fake It Until You Make It",
+      "link": "https://thezvi.substack.com/p/alignment-fake-it-until-you-make",
+      "date": "2026-12-12T17:30:39.000Z",
+      "excerpt": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors."
+    },
+    {
+      "id": "d3d6bm",
+      "blogId": "benthamsbulldog",
+      "title": "Obviously You Shouldn’t Press the Button",
+      "link": "https://benthams.substack.com/p/obviously-you-shouldnt-press-the",
+      "date": "2026-12-12T16:55:31.000Z",
+      "excerpt": "Hell vs. extinction"
+    },
+    {
+      "id": "8irelt",
+      "blogId": "stockviz",
+      "title": "Stop-losses are Stop-profits",
+      "link": "https://stockviz.substack.com/p/stop-losses-are-stop-profits",
+      "date": "2026-12-12T16:44:49.000Z",
+      "excerpt": "psychological crutches are what they are"
+    },
+    {
+      "id": "6etyfe",
+      "blogId": "robinjbrooks",
+      "title": "How close are we to a dovish Fed pivot?",
+      "link": "https://robinjbrooks.substack.com/p/how-close-are-we-to-a-dovish-fed",
+      "date": "2026-12-12T16:29:37.000Z",
+      "excerpt": "A recording from Robin J Brooks's live video"
+    },
+    {
+      "id": "syhwih",
+      "blogId": "marginalrevolution",
+      "title": "Saturday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html",
+      "date": "2026-12-12T16:10:00.000Z",
+      "excerpt": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability accommodations in higher ed. 5. Weird Guitar Guy? You have to wonder which songs he did..."
+    },
     {
       "id": "koc1s0",
       "blogId": "persuasion",
@@ -8,6 +216,14 @@
       "link": "https://www.persuasion.community/p/america-could-still-lose-a-race-its",
       "date": "2026-12-12T15:02:04.000Z",
       "excerpt": "A bubble, a strained grid, and voter backlash threaten the U.S. lead more than Beijing does."
+    },
+    {
+      "id": "gtu7k2",
+      "blogId": "abnormalreturns",
+      "title": "Saturday links: avoiding engagement",
+      "link": "https://abnormalreturns.com/2026/12/12/saturday-links-avoiding-engagement",
+      "date": "2026-12-12T14:32:06.000Z",
+      "excerpt": "On Saturdays we catch up with the non-finance related items that we didn’t get to earlier in the week. You can check..."
     },
     {
       "id": "dkhitv",
@@ -106,86 +322,6 @@
       "excerpt": "The S&P 500 has to fall at least ten percent from current levels for a dovish pivot"
     },
     {
-      "id": "k7ojoj",
-      "blogId": "aldaily",
-      "title": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
-      "link": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
-      "date": "2026-12-12T09:56:47.000Z",
-      "excerpt": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat"
-    },
-    {
-      "id": "it5rih",
-      "blogId": "aldaily",
-      "title": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything",
-      "link": "https://literaryreview.co.uk/tall-order",
-      "date": "2026-12-12T09:55:47.000Z",
-      "excerpt": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything"
-    },
-    {
-      "id": "nzrafj",
-      "blogId": "aldaily",
-      "title": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”",
-      "link": "https://drb.ie/article/rereading-4-rortys-bubble",
-      "date": "2026-12-12T09:54:47.000Z",
-      "excerpt": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”"
-    },
-    {
-      "id": "m6hnpk",
-      "blogId": "aldaily",
-      "title": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it",
-      "link": "https://www.commonwealmagazine.org/jensen-dwight-macdonald-review",
-      "date": "2026-12-12T09:53:47.000Z",
-      "excerpt": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it"
-    },
-    {
-      "id": "ti80gq",
-      "blogId": "aldaily",
-      "title": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\"",
-      "link": "https://www.chronicle.com/article/this-age-of-academic-conformity",
-      "date": "2026-12-12T09:52:47.000Z",
-      "excerpt": "David Bromwich: \"What do you do when you have a generation of people who agree on too many things?\""
-    },
-    {
-      "id": "t48jr0",
-      "blogId": "aldaily",
-      "title": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit ",
-      "link": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene",
-      "date": "2026-12-12T09:51:47.000Z",
-      "excerpt": "Kant judged real travel inferior to reading about it. Modern travelers split the difference: they read in transit"
-    },
-    {
-      "id": "riks7o",
-      "blogId": "aldaily",
-      "title": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians",
-      "link": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
-      "date": "2026-12-12T09:50:47.000Z",
-      "excerpt": "Who put the bee in the bonnet? When did curiosity kill the cat? Blame the Victorians"
-    },
-    {
-      "id": "1l1y0b",
-      "blogId": "aldaily",
-      "title": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge",
-      "link": "https://www.lrb.co.uk/the-paper/v48/n22/patricia-lockwood/diary",
-      "date": "2026-12-12T09:49:47.000Z",
-      "excerpt": "Hallucinations, nightly tears, and Jarvis Cocker. Patricia Lockwood dishes on a year spent as a Booker Prize judge"
-    },
-    {
-      "id": "ssg707",
-      "blogId": "aldaily",
-      "title": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age",
-      "link": "https://www.bostonreview.net/articles/inching-toward-the-abyss",
-      "date": "2026-12-12T09:48:47.000Z",
-      "excerpt": "The age of AI combines the worst features of the age of imperialism and the dawn of the nuclear age"
-    },
-    {
-      "id": "rpjuvr",
-      "blogId": "aldaily",
-      "title": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach",
-      "link": "https://dissentmagazine.org/article/indie-music-pitchfork-memoir-review",
-      "date": "2026-12-12T09:47:47.000Z",
-      "excerpt": "What happened to indie rock? Its arc matched that of Pitchfork, which once held a magic combination of subcultural credibility and mainstream reach"
-    },
-    {
       "id": "fnwy4c",
       "blogId": "marginalrevolution",
       "title": "The internal OpenAI model has studied economics",
@@ -210,12 +346,44 @@
       "excerpt": "The tiger in culture, from the Arthashastra to the hunt for T37"
     },
     {
+      "id": "1k26ue",
+      "blogId": "marginalian",
+      "title": "The Science of Immortality and the Fundamental Law of Finding Meaning in Our Mortal Lives",
+      "link": "https://www.themarginalian.org/2026/12/11/alan-lightman-preparing-for-nothingness-immortality",
+      "date": "2026-12-12T03:14:28.000Z",
+      "excerpt": "We are proteins lit up with purpose that live suspended between the improbable and the inconsequential — here we are, the wildest bet that won against the cosmic odds of otherwise, perishable miracles of chemistry and chance only here for a little while: We live and die and the universe goes on. The..."
+    },
+    {
       "id": "7i98wv",
       "blogId": "hollisrobbins",
       "title": "In Debt for Playing the Field",
       "link": "https://hollisrobbinsanecdotal.substack.com/p/in-debt-for-playing-the-field",
       "date": "2026-12-12T03:07:31.000Z",
       "excerpt": "The case for letting students elope"
+    },
+    {
+      "id": "2eo1ol",
+      "blogId": "marginalian",
+      "title": "Darwin on the Power of Delight",
+      "link": "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight",
+      "date": "2026-12-12T02:57:13.000Z",
+      "excerpt": "\"No one can stand in these solitudes unmoved, and not feel that there is more in man than the mere breath of his body.\""
+    },
+    {
+      "id": "rp9ye4",
+      "blogId": "marginalian",
+      "title": "Kierkegaard on Boredom, Why Clickbait Fails to Answer the Soul’s Cry, and the Only True Cure for Existential Emptiness",
+      "link": "https://www.themarginalian.org/2026/12/11/kierkegaard-boredom-idleness-either-or",
+      "date": "2026-12-12T00:17:22.000Z",
+      "excerpt": "\"The more a person limits himself, the more resourceful he becomes.\""
+    },
+    {
+      "id": "rsl5gb",
+      "blogId": "lucumr",
+      "title": "Debugging Routers",
+      "link": "https://lucumr.pocoo.org/2026/12/12/debugging-routers",
+      "date": "2026-12-12T00:00:00.000Z",
+      "excerpt": "I have been using Pi quite excessively for things that are not coding. In particular, troubleshooting. Because it runs in a terminal, you can have it running on remote servers trivially and even in recovery consoles. Models for a while have also been really quite good at debugging networking equipme..."
     },
     {
       "id": "fg2m0m",
@@ -21386,20 +21554,20 @@
       "excerpt": "Here's what I've been watching lately."
     },
     {
-      "id": "pxa1oo",
-      "blogId": "seangoedecke",
-      "title": "Laypeople support technical fields for technology, not art",
-      "link": "https://seangoedecke.com/laypeople-support-technical-fields-for-technology-not-art",
-      "date": "2026-10-20T00:00:00.000Z",
-      "excerpt": ""
-    },
-    {
       "id": "sst2jh",
       "blogId": "jamesdrandall",
       "title": "Acorn Playground",
       "link": "https://www.jamesdrandall.com/projects/acorn-playground",
       "date": "2026-10-20T00:00:00.000Z",
       "excerpt": "Acorn Playground has its own site, where both emulators run in your browser. The source for all of it is on GitHub. It started as MacBeeb, a BBC Micro emulator for the Mac. I’ve spent a lot of time in the BBC Micro’s internals through my Thrust and Exile projects, and I wanted an emulator that felt..."
+    },
+    {
+      "id": "pxa1oo",
+      "blogId": "seangoedecke",
+      "title": "Laypeople support technical fields for technology, not art",
+      "link": "https://seangoedecke.com/laypeople-support-technical-fields-for-technology-not-art",
+      "date": "2026-10-20T00:00:00.000Z",
+      "excerpt": ""
     },
     {
       "id": "o58tbj",
