@@ -1,6 +1,238 @@
 {
-  "lastUpdated": "2026-12-14T17:11:33.825Z",
+  "lastUpdated": "2026-12-15T01:10:48.082Z",
   "posts": [
+    {
+      "id": "e7kgyq",
+      "blogId": "braddelong",
+      "title": "The Price-Level Shock “Vibes Gap”: CHART OF THE DAY",
+      "link": "https://braddelong.substack.com/p/the-price-level-shock-vibes-gap-chart",
+      "date": "2026-12-15T00:55:47.000Z",
+      "excerpt": "Bernstein & Posthumus’s model of consumer sentiment worked fine until 2021. Add the jump in the price level and the post-plague consumer-confidence anomaly disappears..."
+    },
+    {
+      "id": "3q0haq",
+      "blogId": "kottke",
+      "title": "I added some new stuff to my holiday gift guide,...",
+      "link": "https://kottke.org/26/12/0050166-i-added-some-new-stuff-to",
+      "date": "2026-12-15T00:39:41.000Z",
+      "excerpt": "I added some new stuff to my holiday gift guide, including some great deals on Apple products (AirPods Pro 3 for only $149)."
+    },
+    {
+      "id": "eavhcx",
+      "blogId": "kottke",
+      "title": "Teaser trailer for The Lord of the Rings: The Hunt for...",
+      "link": "https://kottke.org/26/12/0050164-teaser-trailer-for-the-lo",
+      "date": "2026-12-14T23:53:00.000Z",
+      "excerpt": "Teaser trailer for The Lord of the Rings: The Hunt for Gollum. Ana Taylor-Joy was born to play an elf."
+    },
+    {
+      "id": "k8r3tu",
+      "blogId": "simonwillison",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+      "date": "2026-12-14T23:52:55.000Z",
+      "excerpt": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" (PR here), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns in..."
+    },
+    {
+      "id": "296sa5",
+      "blogId": "simonwillison",
+      "title": "Quoting Sarah Drasner",
+      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+      "date": "2026-12-14T23:01:10.000Z",
+      "excerpt": "AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compu..."
+    },
+    {
+      "id": "drsgdg",
+      "blogId": "simonwillison",
+      "title": "sqlite-utils 4.4",
+      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "date": "2026-12-14T22:41:58.000Z",
+      "excerpt": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. (#1064) That feature was suggested by GPT-6.3 Astra to help r..."
+    },
+    {
+      "id": "voe3d5",
+      "blogId": "kottke",
+      "title": "An AI “Earned” a College Degree. Now What?",
+      "link": "https://kottke.org/26/12/an-ai-earned-a-college-degree-now-what",
+      "date": "2026-12-14T22:41:00.000Z",
+      "excerpt": "Riley Walz enrolled in an online college course but set up an AI agent to do all of the work. And it was able to graduate. My jaw hit the floor like 5 times reading this. Amiee Flynn-Curran, an anthropology professor, passed my essay, but her feedback noted that I should avoid terms like “straight-u..."
+    },
+    {
+      "id": "8sm0ph",
+      "blogId": "marginalian",
+      "title": "How Should You Live Your Life",
+      "link": "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples",
+      "date": "2026-12-14T22:05:26.000Z",
+      "excerpt": "“Judging whether life is or is not worth living amounts to answering the fundamental question of philosophy,” Albert Camus wrote in one of the most sobering opening pages in literature. So here you are, having answered affirmatively, consciously or not, now facing the second fundamental question tha..."
+    },
+    {
+      "id": "rzsv6k",
+      "blogId": "marginalian",
+      "title": "The Bird in the Heart: Terry Tempest Williams on the Paradox of Transformation and How to Live with Uncertainty",
+      "link": "https://www.themarginalian.org/2026/12/14/when-women-were-birds",
+      "date": "2026-12-14T22:03:16.000Z",
+      "excerpt": "\"We can change, evolve, and transform our own conditioning. We can choose to move like water rather than be molded like clay.\""
+    },
+    {
+      "id": "m04ul3",
+      "blogId": "hyperdimensional",
+      "title": "Is Insurance the Answer?",
+      "link": "https://www.hyperdimensional.co/p/is-insurance-the-answer",
+      "date": "2026-12-14T21:30:44.000Z",
+      "excerpt": "An old idea for a new problem"
+    },
+    {
+      "id": "vnenvh",
+      "blogId": "kottke",
+      "title": "Wow, this is such a cool interface for flipping through a...",
+      "link": "https://kottke.org/26/12/0050159-this-is-such-a-cool-inter",
+      "date": "2026-12-14T20:37:00.000Z",
+      "excerpt": "Wow, this is such a cool interface for flipping through a comics collection. Crate-digging vibes."
+    },
+    {
+      "id": "htwh",
+      "blogId": "aldaily",
+      "title": "In an era of Netflix and Spotify, “platform fatigue” has taken hold. Is a return to physical media — CDs, DVDs, etc. — the answer?",
+      "link": "https://www.commonwealmagazine.org/stern-alex-physical-media-critic-at-large",
+      "date": "2026-12-14T20:05:32.000Z",
+      "excerpt": "In an era of Netflix and Spotify, “platform fatigue” has taken hold. Is a return to physical media — CDs, DVDs, etc. — the answer?"
+    },
+    {
+      "id": "qcbzav",
+      "blogId": "aldaily",
+      "title": "Capitalism was supposed to thrive best under liberal democracy. It has done just as well under autocrats",
+      "link": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "date": "2026-12-14T20:04:32.000Z",
+      "excerpt": "Capitalism was supposed to thrive best under liberal democracy. It has done just as well under autocrats"
+    },
+    {
+      "id": "r2tn4w",
+      "blogId": "aldaily",
+      "title": "M.F.K. Fisher was an admitted misanthrope: cruel, dismissive, and snobby — though she was almost never snobby about food itself",
+      "link": "https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html?unlocked_article_code=1.X1E.CBda.kvJqQ3QolDih&smid=url-share",
+      "date": "2026-12-14T20:03:32.000Z",
+      "excerpt": "M.F.K. Fisher was an admitted misanthrope: cruel, dismissive, and snobby — though she was almost never snobby about food itself"
+    },
+    {
+      "id": "lq0yzr",
+      "blogId": "aldaily",
+      "title": "James McNeill Whistler had a gift for making enemies. The most memorable was his onetime disciple Oscar Wilde",
+      "link": "https://www.wsj.com/arts-culture/books/the-performance-of-art-review-a-clash-of-art-and-life-38d2f50e?st=vEbu89&reflink=desktopwebshare_permalink",
+      "date": "2026-12-14T20:02:32.000Z",
+      "excerpt": "James McNeill Whistler had a gift for making enemies. The most memorable was his onetime disciple Oscar Wilde"
+    },
+    {
+      "id": "sm8xcm",
+      "blogId": "aldaily",
+      "title": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”",
+      "link": "https://chronicleofhighereducation.substack.com/p/michael-clune-i-was-wrong-about-ai",
+      "date": "2026-12-14T20:01:32.000Z",
+      "excerpt": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”"
+    },
+    {
+      "id": "joru8z",
+      "blogId": "aldaily",
+      "title": "“If we don’t make it, someone else will.” That argument, in full effect with AI, conceals some of the deepest convictions in Western culture",
+      "link": "https://lareviewofbooks.org/article/humanitys-final-age-the-religion-of-technology-in-the-age-of-ai",
+      "date": "2026-12-14T20:00:32.000Z",
+      "excerpt": "“If we don’t make it, someone else will.” That argument, in full effect with AI, conceals some of the deepest convictions in Western culture"
+    },
+    {
+      "id": "k7ojoj",
+      "blogId": "aldaily",
+      "title": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
+      "link": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
+      "date": "2026-12-14T19:59:32.000Z",
+      "excerpt": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat"
+    },
+    {
+      "id": "it5rih",
+      "blogId": "aldaily",
+      "title": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything",
+      "link": "https://literaryreview.co.uk/tall-order",
+      "date": "2026-12-14T19:58:32.000Z",
+      "excerpt": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything"
+    },
+    {
+      "id": "nzrafj",
+      "blogId": "aldaily",
+      "title": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”",
+      "link": "https://drb.ie/article/rereading-4-rortys-bubble",
+      "date": "2026-12-14T19:57:32.000Z",
+      "excerpt": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”"
+    },
+    {
+      "id": "m6hnpk",
+      "blogId": "aldaily",
+      "title": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it",
+      "link": "https://www.commonwealmagazine.org/jensen-dwight-macdonald-review",
+      "date": "2026-12-14T19:56:32.000Z",
+      "excerpt": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it"
+    },
+    {
+      "id": "q8tvhe",
+      "blogId": "kottke",
+      "title": "The Incredible Mystery Behind The “House Number Font”....",
+      "link": "https://kottke.org/26/12/0050096-the-incredible-mystery-be",
+      "date": "2026-12-14T19:31:00.000Z",
+      "excerpt": "The Incredible Mystery Behind The “House Number Font”. “You’ve seen this house number font many many times throughout your life. But what do you actually know about it?”"
+    },
+    {
+      "id": "jumnt2",
+      "blogId": "marginalrevolution",
+      "title": "Incentives matter",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html",
+      "date": "2026-12-14T19:25:57.000Z",
+      "excerpt": "People think of cattle rustling as a relic of the Wild West. With the U.S. herd down to 86.2 million head, the fewest since 1951, and beef prices at a record, it’s flourishing. Ground beef hit $6.92 a pound in August, making a pasture full of bred cows a pasture full of money. Last year […] The post..."
+    },
+    {
+      "id": "5oh1iv",
+      "blogId": "kottke",
+      "title": "Love this idea for an EGOT replacement: SCHT (SNL,...",
+      "link": "https://kottke.org/26/12/0050160-this-idea",
+      "date": "2026-12-14T18:48:00.000Z",
+      "excerpt": "Love this idea for an EGOT replacement: SCHT (SNL, Criterion Closet, Hot Ones, Tiny Desk). Other suggestions from the comments: Z (Ziwe), D (Dancing With the Stars), G (Good Hang), A (Architectural Digest house tour), and S (Subway Takes)."
+    },
+    {
+      "id": "ttnjxi",
+      "blogId": "danq",
+      "title": "[Note] H/hobs",
+      "link": "https://danq.me/2026/12/14/hhobs",
+      "date": "2026-12-14T18:35:34.000Z",
+      "excerpt": "The hobs at the Chicory House each display a letter when they're turned off but still hot, as a safety feature. One uses a lowercase 'h' and one an uppercase 'H'. I have no idea why."
+    },
+    {
+      "id": "g0j5n2",
+      "blogId": "abnormalreturns",
+      "title": "Monday links: agents talking to agents",
+      "link": "https://abnormalreturns.com/2026/12/14/monday-links-agents-talking-to-agents",
+      "date": "2026-12-14T18:14:45.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "xvxk38",
+      "blogId": "kottke",
+      "title": "The Best Aurora Photos of 2026",
+      "link": "https://kottke.org/26/12/the-best-aurora-photos-of-2026",
+      "date": "2026-12-14T17:48:56.000Z",
+      "excerpt": "It’s that time of year again: Capture the Atlas has named the winners of the 2026 Northern Lights Photographer of the Year awards. I’ve shared a couple of my favorites above — the first one is by Tom Rae in New Zealand and the second is by Jim Tang in Kansas of all places. Tags: astronomy · best of..."
+    },
+    {
+      "id": "4jhnz3",
+      "blogId": "thezvi",
+      "title": "Astra 6.3: The System Card",
+      "link": "https://thezvi.substack.com/p/astra-63-the-system-card",
+      "date": "2026-12-14T17:39:31.000Z",
+      "excerpt": "OpenAI has dropped yet another upgrade, so it’s time to read another system card."
+    },
+    {
+      "id": "v45o83",
+      "blogId": "flowingdata",
+      "title": "Letting an AI agent earn a college degree",
+      "link": "https://flowingdata.com/2026/12/14/letting-an-ai-agent-earn-a-college-degree",
+      "date": "2026-12-14T17:36:46.000Z",
+      "excerpt": "Riley Walz, who likes to explore the space where real life and fake… Tags: education, ethics, New York Times, Riley Walz"
+    },
     {
       "id": "8q5ed9",
       "blogId": "flowingdata",
@@ -144,62 +376,6 @@
       "link": "https://curtjaimungal.substack.com/p/markus-muller-this-physicists-crazy-5c35df25",
       "date": "2026-12-14T13:00:00.000Z",
       "excerpt": "This episode is about algorithmic idealism, a theory that starts from the observer instead of the world."
-    },
-    {
-      "id": "lq0yzr",
-      "blogId": "aldaily",
-      "title": "James McNeill Whistler had a gift for making enemies. The most memorable was his onetime disciple Oscar Wilde",
-      "link": "https://www.wsj.com/arts-culture/books/the-performance-of-art-review-a-clash-of-art-and-life-38d2f50e?st=vEbu89&reflink=desktopwebshare_permalink",
-      "date": "2026-12-14T12:04:19.000Z",
-      "excerpt": "James McNeill Whistler had a gift for making enemies. The most memorable was his onetime disciple Oscar Wilde"
-    },
-    {
-      "id": "sm8xcm",
-      "blogId": "aldaily",
-      "title": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”",
-      "link": "https://chronicleofhighereducation.substack.com/p/michael-clune-i-was-wrong-about-ai",
-      "date": "2026-12-14T12:03:19.000Z",
-      "excerpt": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”"
-    },
-    {
-      "id": "joru8z",
-      "blogId": "aldaily",
-      "title": "“If we don’t make it, someone else will.” That argument, in full effect with AI, conceals some of the deepest convictions in Western culture",
-      "link": "https://lareviewofbooks.org/article/humanitys-final-age-the-religion-of-technology-in-the-age-of-ai",
-      "date": "2026-12-14T12:02:19.000Z",
-      "excerpt": "“If we don’t make it, someone else will.” That argument, in full effect with AI, conceals some of the deepest convictions in Western culture"
-    },
-    {
-      "id": "k7ojoj",
-      "blogId": "aldaily",
-      "title": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
-      "link": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
-      "date": "2026-12-14T12:01:19.000Z",
-      "excerpt": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat"
-    },
-    {
-      "id": "it5rih",
-      "blogId": "aldaily",
-      "title": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything",
-      "link": "https://literaryreview.co.uk/tall-order",
-      "date": "2026-12-14T12:00:19.000Z",
-      "excerpt": "The Illuminati began as a Bavarian campus feud. Two centuries on, it is the conspiracy that explains everything"
-    },
-    {
-      "id": "nzrafj",
-      "blogId": "aldaily",
-      "title": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”",
-      "link": "https://drb.ie/article/rereading-4-rortys-bubble",
-      "date": "2026-12-14T11:59:19.000Z",
-      "excerpt": "Raymond Geuss: Richard Rorty should have “taken more positive inspiration from his own Trotskyist father”"
-    },
-    {
-      "id": "m6hnpk",
-      "blogId": "aldaily",
-      "title": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it",
-      "link": "https://www.commonwealmagazine.org/jensen-dwight-macdonald-review",
-      "date": "2026-12-14T11:58:19.000Z",
-      "excerpt": "If Dwight Macdonald can be said to have remained consistent about anything, “negativism” — a stance of radical dissent — was it"
     },
     {
       "id": "ti80gq",
