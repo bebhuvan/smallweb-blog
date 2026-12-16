@@ -1,6 +1,254 @@
 {
-  "lastUpdated": "2026-12-15T17:09:51.491Z",
+  "lastUpdated": "2026-12-16T01:05:42.911Z",
   "posts": [
+    {
+      "id": "ll0h7n",
+      "blogId": "simonwillison",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "date": "2026-12-15T23:54:07.000Z",
+      "excerpt": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January. I've been looking for ways to add sandboxed code execution to Datas..."
+    },
+    {
+      "id": "yazotl",
+      "blogId": "kottke",
+      "title": "Rogue Waves Are Real and They’re Spectacular",
+      "link": "https://kottke.org/26/12/rogue-waves-are-real-and-theyre-spectacular",
+      "date": "2026-12-15T23:30:00.000Z",
+      "excerpt": "The history of boating and shipping is teeming with reports of singularly giant waves. Until more recently, these massive waves were not taken seriously by scientists. Veritasium visited a hydrodynamics lab to show us exactly how scientists figured out how rogue waves can form. Tags: science · verit..."
+    },
+    {
+      "id": "whhqk1",
+      "blogId": "simonwillison",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "date": "2026-12-15T22:58:14.000Z",
+      "excerpt": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0. See today's video demo for details. Tags: datasette-agent, datasette, fly, sandboxing"
+    },
+    {
+      "id": "gdytow",
+      "blogId": "simonwillison",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "date": "2026-12-15T22:50:58.000Z",
+      "excerpt": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites. Tags: datasette-agent, sandboxing, datasette"
+    },
+    {
+      "id": "k0811o",
+      "blogId": "simonwillison",
+      "title": "datasette-secrets 0.3a1",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets",
+      "date": "2026-12-15T22:27:05.000Z",
+      "excerpt": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette"
+    },
+    {
+      "id": "ig9c8b",
+      "blogId": "danq",
+      "title": "[Article] An Aerogramme from Australia",
+      "link": "https://danq.me/2026/12/15/aerogramme-from-australia",
+      "date": "2026-12-15T22:03:01.000Z",
+      "excerpt": "I was today years old when I received my first aerogramme. If you've never heard of an aerogramme before, it's probably because they're no longer available in your country... but my sender still had access to them and sent one from the other side of the world..."
+    },
+    {
+      "id": "6ux1rp",
+      "blogId": "kottke",
+      "title": "Middle school teacher Jay Wamsted solved the problem of...",
+      "link": "https://kottke.org/26/12/0050173-solved-the-problem-of-cel",
+      "date": "2026-12-15T21:48:00.000Z",
+      "excerpt": "Middle school teacher Jay Wamsted solved the problem of cell phones in the classroom. “‘Our brains work best when our phones are away from our bodies!’ I say, loudly, and then I drop my phone into the hotel. ‘I invite you to take advantage of this opportunity.’”"
+    },
+    {
+      "id": "pk2axy",
+      "blogId": "wealthofcommonsense",
+      "title": "Questions to Ask Your Financial Advisor",
+      "link": "https://awealthofcommonsense.com/2026/12/questions-to-ask-your-financial-advisor",
+      "date": "2026-12-15T21:40:23.000Z",
+      "excerpt": "A list of questions you should ask your wealth manager. The post Questions to Ask Your Financial Advisor appeared first on A Wealth of Common Sense. ..."
+    },
+    {
+      "id": "7umr4c",
+      "blogId": "pluralistic",
+      "title": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+      "link": "https://pluralistic.net/2026/12/15/hoa",
+      "date": "2026-12-15T21:31:16.000Z",
+      "excerpt": "Today's links Fixing the world without being a buzzkill: If I can't dance… Hey look at this: Delights to delectate. Object permanence: \"Geek syndrome\"; Sarkozy is a pirate; Get your SOPA on; Everybody hates SOPA: Universal uses copyfraud to censor copyfraud accusations; Spider Robinson reads \"Chroni..."
+    },
+    {
+      "id": "t4fqyz",
+      "blogId": "kottke",
+      "title": "Lost Footage From Star Wars: The Empire Strikes Back",
+      "link": "https://kottke.org/26/12/lost-footage-from-star-wars-the-empire-strikes-back",
+      "date": "2026-12-15T20:58:00.000Z",
+      "excerpt": "This video clip shows about 14 minutes of lost footage from Star Wars: The Empire Strikes Back, some of which hasn’t been seen publicly before. Here’s the story of how it found its way onto the internet: 46 years ago, during the editing of The Empire Strikes Back, a large number of editing tests wer..."
+    },
+    {
+      "id": "3iq70x",
+      "blogId": "marginalrevolution",
+      "title": "Why Chicago was beautiful? (from my email)",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html",
+      "date": "2026-12-15T19:59:46.000Z",
+      "excerpt": "In 1894, the builders of the Chicago Stock Exchange spent as much on ornamental iron as they did on plumbing, gas, and sewers combined. From Adler & Sullivan’s original construction cost breakdown: Construction category Approximate original cost Structural iron $134,050 Ornamental iron $70,000 Plumb..."
+    },
+    {
+      "id": "hx4rwp",
+      "blogId": "kottke",
+      "title": "Remember this ridiculously hard matching game from last...",
+      "link": "https://kottke.org/26/12/0050171-this-ridiculously-hard-ma",
+      "date": "2026-12-15T19:58:00.000Z",
+      "excerpt": "Remember this ridiculously hard matching game from last December? Well, the same creator is back with a new version. Enjoy?"
+    },
+    {
+      "id": "7sfw53",
+      "blogId": "aldaily",
+      "title": "What do creativity and innovation really mean? Thomas Frank's best guesses: complexity and bullshit",
+      "link": "https://www.loureedsnephew.com/p/what-was-the-baffler",
+      "date": "2026-12-15T19:53:56.000Z",
+      "excerpt": "What do creativity and innovation really mean? Thomas Frank's best guesses: complexity and bullshit"
+    },
+    {
+      "id": "sclams",
+      "blogId": "aldaily",
+      "title": "Libraries close and young people stop reading books… and yet America’s Shakespeare obsession rages on. How come?",
+      "link": "https://www.thebeliever.net/what-it-means-to-be-shakespearean-american",
+      "date": "2026-12-15T19:52:56.000Z",
+      "excerpt": "Libraries close and young people stop reading books… and yet America’s Shakespeare obsession rages on. How come?"
+    },
+    {
+      "id": "cwpmxt",
+      "blogId": "aldaily",
+      "title": "For W.G. Sebald, there is no human horizon of redemption; misfortune is inherent to humanity",
+      "link": "https://thelampmagazine.com/issues/issue-38/only-a-god-can-save-us",
+      "date": "2026-12-15T19:51:56.000Z",
+      "excerpt": "For W.G. Sebald, there is no human horizon of redemption; misfortune is inherent to humanity"
+    },
+    {
+      "id": "htwh",
+      "blogId": "aldaily",
+      "title": "In an era of Netflix and Spotify, “platform fatigue” has taken hold. Is a return to physical media — CDs, DVDs — the answer?",
+      "link": "https://www.commonwealmagazine.org/stern-alex-physical-media-critic-at-large",
+      "date": "2026-12-15T19:50:56.000Z",
+      "excerpt": "In an era of Netflix and Spotify, “platform fatigue” has taken hold. Is a return to physical media — CDs, DVDs — the answer?"
+    },
+    {
+      "id": "qcbzav",
+      "blogId": "aldaily",
+      "title": "Capitalism was supposed to thrive best under liberal democracy. It has done just as well under autocrats",
+      "link": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+      "date": "2026-12-15T19:49:56.000Z",
+      "excerpt": "Capitalism was supposed to thrive best under liberal democracy. It has done just as well under autocrats"
+    },
+    {
+      "id": "r2tn4w",
+      "blogId": "aldaily",
+      "title": "M.F.K. Fisher was an admitted misanthrope: cruel, dismissive, snobby — though she was almost never snobby about food itself",
+      "link": "https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html?unlocked_article_code=1.X1E.CBda.kvJqQ3QolDih&smid=url-share",
+      "date": "2026-12-15T19:48:56.000Z",
+      "excerpt": "M.F.K. Fisher was an admitted misanthrope: cruel, dismissive, snobby — though she was almost never snobby about food itself"
+    },
+    {
+      "id": "lq0yzr",
+      "blogId": "aldaily",
+      "title": "James McNeill Whistler had a gift for making enemies. The most memorable was his onetime disciple Oscar Wilde",
+      "link": "https://www.wsj.com/arts-culture/books/the-performance-of-art-review-a-clash-of-art-and-life-38d2f50e?st=vEbu89&reflink=desktopwebshare_permalink",
+      "date": "2026-12-15T19:47:56.000Z",
+      "excerpt": "James McNeill Whistler had a gift for making enemies. The most memorable was his onetime disciple Oscar Wilde"
+    },
+    {
+      "id": "sm8xcm",
+      "blogId": "aldaily",
+      "title": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”",
+      "link": "https://chronicleofhighereducation.substack.com/p/michael-clune-i-was-wrong-about-ai",
+      "date": "2026-12-15T19:46:56.000Z",
+      "excerpt": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”"
+    },
+    {
+      "id": "joru8z",
+      "blogId": "aldaily",
+      "title": "“If we don’t make it, someone else will.” That argument, in full effect with AI, conceals some of the deepest convictions in Western culture",
+      "link": "https://lareviewofbooks.org/article/humanitys-final-age-the-religion-of-technology-in-the-age-of-ai",
+      "date": "2026-12-15T19:45:56.000Z",
+      "excerpt": "“If we don’t make it, someone else will.” That argument, in full effect with AI, conceals some of the deepest convictions in Western culture"
+    },
+    {
+      "id": "k7ojoj",
+      "blogId": "aldaily",
+      "title": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
+      "link": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
+      "date": "2026-12-15T19:44:56.000Z",
+      "excerpt": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat"
+    },
+    {
+      "id": "qkn1ex",
+      "blogId": "defaultblog",
+      "title": "I Am Begging Psychs to Ask About Their Patients’ Internet History ",
+      "link": "https://default.blog/p/i-am-begging-psychs-to-ask-about",
+      "date": "2026-12-15T19:40:50.000Z",
+      "excerpt": "an outtake from my Spectator column"
+    },
+    {
+      "id": "78wxny",
+      "blogId": "kottke",
+      "title": "SNL: Medieval Art Class. All the paintings they presented...",
+      "link": "https://kottke.org/26/12/0050169-medieval-art-class",
+      "date": "2026-12-15T19:11:00.000Z",
+      "excerpt": "SNL: Medieval Art Class. All the paintings they presented were based on actual works of art."
+    },
+    {
+      "id": "cqcpoc",
+      "blogId": "robinjbrooks",
+      "title": "Yield Curve Inversion and Recession",
+      "link": "https://robinjbrooks.substack.com/p/yield-curve-inversion-and-recession",
+      "date": "2026-12-15T18:48:13.000Z",
+      "excerpt": "The yield curve is moving towards recession and it’s more often right than wrong"
+    },
+    {
+      "id": "aeej9c",
+      "blogId": "abnormalreturns",
+      "title": "Tuesday links: equitizing the AI boom",
+      "link": "https://abnormalreturns.com/2026/12/15/tuesday-links-equitizing-the-ai-boom",
+      "date": "2026-12-15T18:43:09.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "5edc",
+      "blogId": "kottke",
+      "title": "Kendra Stanton Lee is a female Uber driver who says that...",
+      "link": "https://kottke.org/26/12/0050167-has-been-absolutely-life-",
+      "date": "2026-12-15T18:22:00.000Z",
+      "excerpt": "Kendra Stanton Lee is a female Uber driver who says that the company’s Women Preferences feature has been “absolutely life-changing” for her. Both she and her female passengers experience less male harassment."
+    },
+    {
+      "id": "6d21w5",
+      "blogId": "theclimatebrink",
+      "title": "My end of year temperature prediction for 2027",
+      "link": "https://www.theclimatebrink.com/p/my-end-of-year-temperature-prediction",
+      "date": "2026-12-15T17:41:35.000Z",
+      "excerpt": "A record-strength El Niño on top of 1.4C of human-caused warming points to a year around 1.7C"
+    },
+    {
+      "id": "xmxqaw",
+      "blogId": "marginalrevolution",
+      "title": "Tuesday assorted links",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html",
+      "date": "2026-12-15T17:30:03.000Z",
+      "excerpt": "1. AI agent gets an online college degree (NYT). 2. Indonesia uh oh. 3. “The charter cities moment is here.” 4. “Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four years, with little recovery thereafter.” (Sweden) 5. Non-fiction recommended on MR..."
+    },
+    {
+      "id": "d5ygyf",
+      "blogId": "braddelong",
+      "title": "(PARTIAL-)CROSSPOST: RAFAEL DIX-CARNEIRO & BRIAN K. KOVAK: Labor Market Responses to Tariffs: Frictions, Dynamics, & Policy Responses",
+      "link": "https://braddelong.substack.com/p/partial-crosspost-rafael-dix-carneiro",
+      "date": "2026-12-15T17:18:08.000Z",
+      "excerpt": "Trade is a positive technological shock: it raises the net production possibilities of the domestic economy as it transforms cheap exports into valuable imports, no?..."
+    },
+    {
+      "id": "w365w9",
+      "blogId": "kottke",
+      "title": "The Best Movie Posters of 2026",
+      "link": "https://kottke.org/26/12/the-best-movie-posters-of-2026",
+      "date": "2026-12-15T17:13:00.000Z",
+      "excerpt": "One of my most-looked-forward-to end-of-year lists is Daniel Benneworth-Gray’s selection of the year’s best movie posters. I also looked at this list from I Choose to Stand, a Reddit thread of best posters, and these two Insta posts — here are some of my favorites. Tags: best of · best of 2026 · Dan..."
+    },
     {
       "id": "79lmq4",
       "blogId": "benthamsbulldog",
@@ -24,6 +272,14 @@
       "link": "https://kottke.org/26/12/0050163-the-aids-stack",
       "date": "2026-12-15T16:20:00.000Z",
       "excerpt": "The AIDS Stack is a HyperCard program created in 1987 by activist Michael Tidmus. “The project grew out of an urgent need to distribute information about AIDS as widely as possible, during a time when the Reagan administration was actively neglecting the epidemic.”"
+    },
+    {
+      "id": "xoj6vh",
+      "blogId": "simonwillison",
+      "title": "Ask HN: How do I stop getting dumber",
+      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511",
+      "date": "2026-12-15T15:58:40.000Z",
+      "excerpt": "My comment on Ask HN: How do I stop getting dumber — Hacker News.Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) t..."
     },
     {
       "id": "azksku",
@@ -68,7 +324,7 @@
     {
       "id": "iyvcn3",
       "blogId": "collabfund",
-      "title": "Sing Second: Zero transfers, one commitment, and why valuable things still compound",
+      "title": "Sing Second: Zero transfers, one commitment, and why the most valuable things still compound",
       "link": "https://collabfund.com/blog/valuable-things-compound",
       "date": "2026-12-15T14:55:00.000Z",
       "excerpt": "As the 127th Army-Navy game ended December 12, CBS announcer Brad Nessler closed with this line: “You never want to be second in a sporting event, unless you’re in the Army-Navy game and you’re singing second.” For those who don’t know what this means, at the conclusion of this game each year, both..."
@@ -128,62 +384,6 @@
       "link": "https://www.afterbabel.com/p/how-social-media-harms-society",
       "date": "2026-12-15T12:02:49.000Z",
       "excerpt": "Algorithmic feedback loops magnify small biases in our attention to polarize and distress us"
-    },
-    {
-      "id": "htwh",
-      "blogId": "aldaily",
-      "title": "In an era of Netflix and Spotify, “platform fatigue” has taken hold. Is a return to physical media — CDs, DVDs — the answer?",
-      "link": "https://www.commonwealmagazine.org/stern-alex-physical-media-critic-at-large",
-      "date": "2026-12-15T11:52:48.000Z",
-      "excerpt": "In an era of Netflix and Spotify, “platform fatigue” has taken hold. Is a return to physical media — CDs, DVDs — the answer?"
-    },
-    {
-      "id": "qcbzav",
-      "blogId": "aldaily",
-      "title": "Capitalism was supposed to thrive best under liberal democracy. It has done just as well under autocrats",
-      "link": "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
-      "date": "2026-12-15T11:51:48.000Z",
-      "excerpt": "Capitalism was supposed to thrive best under liberal democracy. It has done just as well under autocrats"
-    },
-    {
-      "id": "r2tn4w",
-      "blogId": "aldaily",
-      "title": "M.F.K. Fisher was an admitted misanthrope: cruel, dismissive, snobby — though she was almost never snobby about food itself",
-      "link": "https://www.nytimes.com/2026/12/14/dining/mfk-fisher-books-food-writing.html?unlocked_article_code=1.X1E.CBda.kvJqQ3QolDih&smid=url-share",
-      "date": "2026-12-15T11:50:48.000Z",
-      "excerpt": "M.F.K. Fisher was an admitted misanthrope: cruel, dismissive, snobby — though she was almost never snobby about food itself"
-    },
-    {
-      "id": "lq0yzr",
-      "blogId": "aldaily",
-      "title": "James McNeill Whistler had a gift for making enemies. The most memorable was his onetime disciple Oscar Wilde",
-      "link": "https://www.wsj.com/arts-culture/books/the-performance-of-art-review-a-clash-of-art-and-life-38d2f50e?st=vEbu89&reflink=desktopwebshare_permalink",
-      "date": "2026-12-15T11:49:48.000Z",
-      "excerpt": "James McNeill Whistler had a gift for making enemies. The most memorable was his onetime disciple Oscar Wilde"
-    },
-    {
-      "id": "sm8xcm",
-      "blogId": "aldaily",
-      "title": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”",
-      "link": "https://chronicleofhighereducation.substack.com/p/michael-clune-i-was-wrong-about-ai",
-      "date": "2026-12-15T11:48:48.000Z",
-      "excerpt": "“A future where no one knows the difference between AI literature and human literature is not a brave new literary world. It is a world without literature at all”"
-    },
-    {
-      "id": "joru8z",
-      "blogId": "aldaily",
-      "title": "“If we don’t make it, someone else will.” That argument, in full effect with AI, conceals some of the deepest convictions in Western culture",
-      "link": "https://lareviewofbooks.org/article/humanitys-final-age-the-religion-of-technology-in-the-age-of-ai",
-      "date": "2026-12-15T11:47:48.000Z",
-      "excerpt": "“If we don’t make it, someone else will.” That argument, in full effect with AI, conceals some of the deepest convictions in Western culture"
-    },
-    {
-      "id": "k7ojoj",
-      "blogId": "aldaily",
-      "title": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat",
-      "link": "https://asteriskmag.substack.com/p/the-rise-and-fall-of-victorian-poetry",
-      "date": "2026-12-15T11:46:48.000Z",
-      "excerpt": "Victorian intellectuals feared the march of science would kill poetry. Mass democracy was the greater threat"
     },
     {
       "id": "it5rih",
@@ -344,6 +544,14 @@
       "link": "https://mrkaran.dev/posts/self-hosted-opentofu-control-plane",
       "date": "2026-12-15T00:00:00.000Z",
       "excerpt": "For the past few months I’ve been building Writ, a self-hosted control plane for OpenTofu. It sits between Git, CI, and your cloud account. CI asks it for plans, people review and apply them in a web UI or CLI, and Writ keeps the state and an audit log of every change. It’s a single Go binary backed..."
+    },
+    {
+      "id": "r32ojh",
+      "blogId": "anildash",
+      "title": "You can have power over AI’s presence in your life",
+      "link": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life",
+      "date": "2026-12-15T00:00:00.000Z",
+      "excerpt": "One of the most insidious, and effective, tactics that the Big AI companies have used in the last several years while advancing their dangerous and destructive vision of technology is to present their relentless intrusions into everyday life as inevitable. It’s a tactic that Big Tech learned to use..."
     },
     {
       "id": "eavhcx",
