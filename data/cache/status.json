@@ -1,1396 +1,1396 @@
 {
-  "lastUpdated": "2026-12-18T09:08:53.066Z",
+  "lastUpdated": "2026-12-18T17:08:37.224Z",
   "feeds": [
     {
       "blogId": "fromjason",
       "status": "error",
       "postCount": 0,
-      "lastFetched": "2026-12-18T09:06:50.818Z",
-      "latencyMs": 530,
+      "lastFetched": "2026-12-18T17:06:31.697Z",
+      "latencyMs": 806,
       "error": "Proxy returned 530: Fetch failed"
     },
     {
       "blogId": "susam",
       "status": "ok",
       "postCount": 11,
-      "lastFetched": "2026-12-18T09:06:51.037Z",
-      "latencyMs": 739,
+      "lastFetched": "2026-12-18T17:06:31.713Z",
+      "latencyMs": 810,
       "error": null
     },
     {
       "blogId": "seangoedecke",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:50.615Z",
-      "latencyMs": 316,
+      "lastFetched": "2026-12-18T17:06:31.350Z",
+      "latencyMs": 446,
       "error": null
     },
     {
       "blogId": "ploum",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:51.398Z",
-      "latencyMs": 1098,
+      "lastFetched": "2026-12-18T17:06:32.107Z",
+      "latencyMs": 1203,
       "error": null
     },
     {
       "blogId": "simonwillison",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:50.520Z",
-      "latencyMs": 220,
+      "lastFetched": "2026-12-18T17:06:31.261Z",
+      "latencyMs": 355,
       "error": null
     },
     {
       "blogId": "entropicthoughts",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:51.265Z",
-      "latencyMs": 964,
+      "lastFetched": "2026-12-18T17:06:31.875Z",
+      "latencyMs": 969,
       "error": null
     },
     {
       "blogId": "ntietz",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:50.946Z",
-      "latencyMs": 642,
+      "lastFetched": "2026-12-18T17:06:31.614Z",
+      "latencyMs": 706,
       "error": null
     },
     {
       "blogId": "stephango",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:50.786Z",
-      "latencyMs": 483,
+      "lastFetched": "2026-12-18T17:06:31.504Z",
+      "latencyMs": 596,
       "error": null
     },
     {
       "blogId": "emilburzo",
       "status": "ok",
       "postCount": 11,
-      "lastFetched": "2026-12-18T09:06:51.266Z",
-      "latencyMs": 962,
+      "lastFetched": "2026-12-18T17:06:31.920Z",
+      "latencyMs": 1011,
       "error": null
     },
     {
       "blogId": "alanwsmith",
       "status": "ok",
       "postCount": 9,
-      "lastFetched": "2026-12-18T09:06:50.998Z",
-      "latencyMs": 693,
+      "lastFetched": "2026-12-18T17:06:31.693Z",
+      "latencyMs": 782,
       "error": null
     },
     {
       "blogId": "kudmitry",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:52.204Z",
-      "latencyMs": 1684,
+      "lastFetched": "2026-12-18T17:06:32.980Z",
+      "latencyMs": 1719,
       "error": null
     },
     {
       "blogId": "seanheelan",
       "status": "error",
       "postCount": 0,
-      "lastFetched": "2026-12-18T09:07:06.438Z",
-      "latencyMs": 15823,
+      "lastFetched": "2026-12-18T17:06:47.122Z",
+      "latencyMs": 15771,
       "error": "Proxy returned 403: Fetch failed"
     },
     {
       "blogId": "gamesbymason",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:51.271Z",
-      "latencyMs": 485,
+      "lastFetched": "2026-12-18T17:06:32.018Z",
+      "latencyMs": 514,
       "error": null
     },
     {
       "blogId": "overreacted",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:51.004Z",
-      "latencyMs": 186,
+      "lastFetched": "2026-12-18T17:06:31.822Z",
+      "latencyMs": 208,
       "error": null
     },
     {
       "blogId": "wealthofcommonsense",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:51.140Z",
-      "latencyMs": 194,
+      "lastFetched": "2026-12-18T17:06:31.881Z",
+      "latencyMs": 188,
       "error": null
     },
     {
       "blogId": "abnormalreturns",
       "status": "ok",
       "postCount": 14,
-      "lastFetched": "2026-12-18T09:06:51.284Z",
-      "latencyMs": 286,
+      "lastFetched": "2026-12-18T17:06:31.944Z",
+      "latencyMs": 246,
       "error": null
     },
     {
       "blogId": "mrkaran",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:51.260Z",
-      "latencyMs": 256,
+      "lastFetched": "2026-12-18T17:06:32.097Z",
+      "latencyMs": 384,
       "error": null
     },
     {
       "blogId": "pieterlevels",
       "status": "ok",
       "postCount": 1,
-      "lastFetched": "2026-12-18T09:06:51.263Z",
-      "latencyMs": 226,
+      "lastFetched": "2026-12-18T17:06:32.103Z",
+      "latencyMs": 281,
       "error": null
     },
     {
       "blogId": "pluralistic",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:52.489Z",
-      "latencyMs": 1349,
+      "lastFetched": "2026-12-18T17:06:32.228Z",
+      "latencyMs": 353,
       "error": null
     },
     {
       "blogId": "sivers",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:52.067Z",
-      "latencyMs": 807,
+      "lastFetched": "2026-12-18T17:06:32.993Z",
+      "latencyMs": 1112,
       "error": null
     },
     {
       "blogId": "maggieappleton",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:51.402Z",
-      "latencyMs": 139,
+      "lastFetched": "2026-12-18T17:06:32.170Z",
+      "latencyMs": 250,
       "error": null
     },
     {
       "blogId": "marginalian",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:51.835Z",
-      "latencyMs": 570,
+      "lastFetched": "2026-12-18T17:06:32.384Z",
+      "latencyMs": 440,
       "error": null
     },
     {
       "blogId": "paulgraham",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:51.360Z",
-      "latencyMs": 94,
+      "lastFetched": "2026-12-18T17:06:32.239Z",
+      "latencyMs": 220,
       "error": null
     },
     {
       "blogId": "aldaily",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:51.551Z",
-      "latencyMs": 280,
+      "lastFetched": "2026-12-18T17:06:32.372Z",
+      "latencyMs": 275,
       "error": null
     },
     {
       "blogId": "sentiers",
       "status": "ok",
       "postCount": 15,
-      "lastFetched": "2026-12-18T09:06:51.428Z",
-      "latencyMs": 144,
+      "lastFetched": "2026-12-18T17:06:32.349Z",
+      "latencyMs": 246,
       "error": null
     },
     {
       "blogId": "benedictevans",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:51.962Z",
-      "latencyMs": 602,
+      "lastFetched": "2026-12-18T17:06:32.583Z",
+      "latencyMs": 476,
       "error": null
     },
     {
       "blogId": "nesslabs",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:51.908Z",
-      "latencyMs": 510,
+      "lastFetched": "2026-12-18T17:06:32.617Z",
+      "latencyMs": 447,
       "error": null
     },
     {
       "blogId": "slackwire",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:52.074Z",
-      "latencyMs": 672,
+      "lastFetched": "2026-12-18T17:06:32.985Z",
+      "latencyMs": 757,
       "error": null
     },
     {
       "blogId": "marginalrevolution",
       "status": "ok",
       "postCount": 15,
-      "lastFetched": "2026-12-18T09:06:51.613Z",
-      "latencyMs": 185,
+      "lastFetched": "2026-12-18T17:06:32.634Z",
+      "latencyMs": 394,
       "error": null
     },
     {
       "blogId": "interconnects",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:51.744Z",
-      "latencyMs": 192,
+      "lastFetched": "2026-12-18T17:06:32.597Z",
+      "latencyMs": 248,
       "error": null
     },
     {
       "blogId": "markcarrigan",
       "status": "error",
       "postCount": 0,
-      "lastFetched": "2026-12-18T09:07:06.874Z",
-      "latencyMs": 15261,
+      "lastFetched": "2026-12-18T17:06:47.910Z",
+      "latencyMs": 15538,
       "error": "Proxy returned 403: Fetch failed"
     },
     {
       "blogId": "lucumr",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:51.978Z",
-      "latencyMs": 234,
+      "lastFetched": "2026-12-18T17:06:32.776Z",
+      "latencyMs": 392,
       "error": null
     },
     {
       "blogId": "kottke",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:52.071Z",
-      "latencyMs": 236,
+      "lastFetched": "2026-12-18T17:06:32.799Z",
+      "latencyMs": 216,
       "error": null
     },
     {
       "blogId": "shreevatsa",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:52.257Z",
-      "latencyMs": 349,
+      "lastFetched": "2026-12-18T17:06:33.021Z",
+      "latencyMs": 424,
       "error": null
     },
     {
       "blogId": "lukeburgis",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.086Z",
-      "latencyMs": 124,
+      "lastFetched": "2026-12-18T17:06:32.902Z",
+      "latencyMs": 285,
       "error": null
     },
     {
       "blogId": "commonreader",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.136Z",
-      "latencyMs": 158,
+      "lastFetched": "2026-12-18T17:06:32.929Z",
+      "latencyMs": 295,
       "error": null
     },
     {
       "blogId": "programmablemutter",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.244Z",
-      "latencyMs": 177,
+      "lastFetched": "2026-12-18T17:06:33.057Z",
+      "latencyMs": 280,
       "error": null
     },
     {
       "blogId": "venkateshrao",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.252Z",
-      "latencyMs": 181,
+      "lastFetched": "2026-12-18T17:06:33.029Z",
+      "latencyMs": 230,
       "error": null
     },
     {
       "blogId": "millersbookreview",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.322Z",
-      "latencyMs": 248,
+      "lastFetched": "2026-12-18T17:06:33.190Z",
+      "latencyMs": 288,
       "error": null
     },
     {
       "blogId": "strangeloopcanon",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.273Z",
-      "latencyMs": 187,
+      "lastFetched": "2026-12-18T17:06:33.097Z",
+      "latencyMs": 168,
       "error": null
     },
     {
       "blogId": "collabfund",
       "status": "ok",
       "postCount": 18,
-      "lastFetched": "2026-12-18T09:06:52.367Z",
-      "latencyMs": 231,
+      "lastFetched": "2026-12-18T17:06:33.302Z",
+      "latencyMs": 322,
       "error": null
     },
     {
       "blogId": "astralcodexten",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.358Z",
-      "latencyMs": 154,
+      "lastFetched": "2026-12-18T17:06:33.150Z",
+      "latencyMs": 165,
       "error": null
     },
     {
       "blogId": "plainenglish",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.345Z",
-      "latencyMs": 101,
+      "lastFetched": "2026-12-18T17:06:33.288Z",
+      "latencyMs": 295,
       "error": null
     },
     {
       "blogId": "noahpinion",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.558Z",
-      "latencyMs": 306,
+      "lastFetched": "2026-12-18T17:06:33.465Z",
+      "latencyMs": 444,
       "error": null
     },
     {
       "blogId": "understandingai",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.401Z",
-      "latencyMs": 144,
+      "lastFetched": "2026-12-18T17:06:33.335Z",
+      "latencyMs": 306,
       "error": null
     },
     {
       "blogId": "highcapacity",
       "status": "error",
       "postCount": 0,
-      "lastFetched": "2026-12-18T09:06:53.069Z",
-      "latencyMs": 796,
+      "lastFetched": "2026-12-18T17:06:34.108Z",
+      "latencyMs": 1051,
       "error": "Attribute without value\nLine: 186\nColumn: 37\nChar: >"
     },
     {
       "blogId": "grumpyeconomist",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.607Z",
-      "latencyMs": 285,
+      "lastFetched": "2026-12-18T17:06:33.497Z",
+      "latencyMs": 400,
       "error": null
     },
     {
       "blogId": "oneusefulthing",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.729Z",
-      "latencyMs": 384,
+      "lastFetched": "2026-12-18T17:06:33.533Z",
+      "latencyMs": 383,
       "error": null
     },
     {
       "blogId": "defaultblog",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.644Z",
-      "latencyMs": 286,
+      "lastFetched": "2026-12-18T17:06:33.888Z",
+      "latencyMs": 698,
       "error": null
     },
     {
       "blogId": "onmyom",
       "status": "error",
       "postCount": 0,
-      "lastFetched": "2026-12-18T09:07:07.946Z",
-      "latencyMs": 15579,
+      "lastFetched": "2026-12-18T17:06:48.975Z",
+      "latencyMs": 15687,
       "error": "Proxy returned 403: Fetch failed"
     },
     {
       "blogId": "ofdollarsanddata",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:52.924Z",
-      "latencyMs": 523,
+      "lastFetched": "2026-12-18T17:06:34.849Z",
+      "latencyMs": 1547,
       "error": null
     },
     {
       "blogId": "flowingdata",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:52.779Z",
-      "latencyMs": 290,
+      "lastFetched": "2026-12-18T17:06:33.864Z",
+      "latencyMs": 529,
       "error": null
     },
     {
       "blogId": "anildash",
       "status": "ok",
       "postCount": 12,
-      "lastFetched": "2026-12-18T09:06:52.911Z",
-      "latencyMs": 353,
+      "lastFetched": "2026-12-18T17:06:33.979Z",
+      "latencyMs": 514,
       "error": null
     },
     {
       "blogId": "spyglass",
       "status": "ok",
       "postCount": 15,
-      "lastFetched": "2026-12-18T09:06:53.029Z",
-      "latencyMs": 422,
+      "lastFetched": "2026-12-18T17:06:34.302Z",
+      "latencyMs": 805,
       "error": null
     },
     {
       "blogId": "honestbroker",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.888Z",
-      "latencyMs": 244,
+      "lastFetched": "2026-12-18T17:06:34.033Z",
+      "latencyMs": 500,
       "error": null
     },
     {
       "blogId": "wisdomofcrowds",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.971Z",
-      "latencyMs": 242,
+      "lastFetched": "2026-12-18T17:06:34.131Z",
+      "latencyMs": 267,
       "error": null
     },
     {
       "blogId": "bloodinthemachine",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:52.986Z",
-      "latencyMs": 207,
+      "lastFetched": "2026-12-18T17:06:34.127Z",
+      "latencyMs": 239,
       "error": null
     },
     {
       "blogId": "smallpotatoes",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:53.063Z",
-      "latencyMs": 175,
+      "lastFetched": "2026-12-18T17:06:34.199Z",
+      "latencyMs": 219,
       "error": null
     },
     {
       "blogId": "ageofinvention",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:53.091Z",
-      "latencyMs": 180,
+      "lastFetched": "2026-12-18T17:06:34.219Z",
+      "latencyMs": 186,
       "error": null
     },
     {
       "blogId": "optimallyirrational",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:53.123Z",
-      "latencyMs": 199,
+      "lastFetched": "2026-12-18T17:06:34.270Z",
+      "latencyMs": 162,
       "error": null
     },
     {
       "blogId": "conspicuouscognition",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:53.144Z",
-      "latencyMs": 173,
+      "lastFetched": "2026-12-18T17:06:34.354Z",
+      "latencyMs": 227,
       "error": null
     },
     {
       "blogId": "speakandregret",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:53.213Z",
-      "latencyMs": 226,
+      "lastFetched": "2026-12-18T17:06:34.364Z",
+      "latencyMs": 233,
       "error": null
     },
     {
       "blogId": "intrinsicperspective",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:53.270Z",
-      "latencyMs": 241,
+      "lastFetched": "2026-12-18T17:06:34.431Z",
+      "latencyMs": 232,
       "error": null
     },
     {
       "blogId": "everythingisbullshit",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:53.417Z",
-      "latencyMs": 354,
+      "lastFetched": "2026-12-18T17:06:34.447Z",
+      "latencyMs": 228,
       "error": null
     },
     {
       "blogId": "henrikkarlsson",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:53.308Z",
-      "latencyMs": 239,
+      "lastFetched": "2026-12-18T17:06:34.439Z",
+      "latencyMs": 169,
       "error": null
     },
     {
       "blogId": "aiascendant",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:53.386Z",
-      "latencyMs": 295,
+      "lastFetched": "2026-12-18T17:06:34.508Z",
+      "latencyMs": 206,
       "error": null
     },
     {
       "blogId": "danq",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:55.444Z",
-      "latencyMs": 2321,
+      "lastFetched": "2026-12-18T17:06:36.164Z",
+      "latencyMs": 1810,
       "error": null
     },
     {
       "blogId": "mertbulan",
       "status": "ok",
       "postCount": 15,
-      "lastFetched": "2026-12-18T09:06:54.011Z",
-      "latencyMs": 867,
+      "lastFetched": "2026-12-18T17:06:35.143Z",
+      "latencyMs": 779,
       "error": null
     },
     {
       "blogId": "tautvilas",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:53.610Z",
-      "latencyMs": 397,
+      "lastFetched": "2026-12-18T17:06:34.727Z",
+      "latencyMs": 296,
       "error": null
     },
     {
       "blogId": "oliverhartwich",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:53.363Z",
-      "latencyMs": 93,
+      "lastFetched": "2026-12-18T17:06:34.530Z",
+      "latencyMs": 91,
       "error": null
     },
     {
       "blogId": "miketech",
       "status": "ok",
       "postCount": 1,
-      "lastFetched": "2026-12-18T09:06:53.529Z",
-      "latencyMs": 221,
+      "lastFetched": "2026-12-18T17:06:34.601Z",
+      "latencyMs": 154,
       "error": null
     },
     {
       "blogId": "platformer",
       "status": "ok",
       "postCount": 15,
-      "lastFetched": "2026-12-18T09:06:53.721Z",
-      "latencyMs": 358,
+      "lastFetched": "2026-12-18T17:06:34.780Z",
+      "latencyMs": 272,
       "error": null
     },
     {
       "blogId": "scattershot",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:53.698Z",
-      "latencyMs": 312,
+      "lastFetched": "2026-12-18T17:06:34.920Z",
+      "latencyMs": 390,
       "error": null
     },
     {
       "blogId": "nadh",
       "status": "ok",
       "postCount": 18,
-      "lastFetched": "2026-12-18T09:06:54.001Z",
-      "latencyMs": 584,
+      "lastFetched": "2026-12-18T17:06:35.285Z",
+      "latencyMs": 684,
       "error": null
     },
     {
       "blogId": "tessellatum",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:54.274Z",
-      "latencyMs": 745,
+      "lastFetched": "2026-12-18T17:06:35.139Z",
+      "latencyMs": 412,
       "error": null
     },
     {
       "blogId": "mostlyeconomics",
       "status": "error",
       "postCount": 0,
-      "lastFetched": "2026-12-18T09:07:08.753Z",
-      "latencyMs": 15143,
+      "lastFetched": "2026-12-18T17:06:50.299Z",
+      "latencyMs": 15519,
       "error": "Proxy returned 403: Fetch failed"
     },
     {
       "blogId": "matt",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:53.929Z",
-      "latencyMs": 230,
+      "lastFetched": "2026-12-18T17:06:35.310Z",
+      "latencyMs": 461,
       "error": null
     },
     {
       "blogId": "mrzepczynski",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:53.890Z",
-      "latencyMs": 169,
+      "lastFetched": "2026-12-18T17:06:35.248Z",
+      "latencyMs": 328,
       "error": null
     },
     {
       "blogId": "damodaran",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:54.120Z",
-      "latencyMs": 230,
+      "lastFetched": "2026-12-18T17:06:35.581Z",
+      "latencyMs": 441,
       "error": null
     },
     {
       "blogId": "ritholtz",
       "status": "error",
       "postCount": 0,
-      "lastFetched": "2026-12-18T09:07:09.090Z",
-      "latencyMs": 15161,
+      "lastFetched": "2026-12-18T17:06:50.560Z",
+      "latencyMs": 15417,
       "error": "Proxy returned 403: Fetch failed"
     },
     {
       "blogId": "danshapiro",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:54.525Z",
-      "latencyMs": 524,
+      "lastFetched": "2026-12-18T17:06:35.912Z",
+      "latencyMs": 663,
       "error": null
     },
     {
       "blogId": "surfingcomplexity",
       "status": "error",
       "postCount": 0,
-      "lastFetched": "2026-12-18T09:07:09.658Z",
-      "latencyMs": 15647,
+      "lastFetched": "2026-12-18T17:06:50.687Z",
+      "latencyMs": 15402,
       "error": "Proxy returned 403: Fetch failed"
     },
     {
       "blogId": "jamesdrandall",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:54.624Z",
-      "latencyMs": 504,
+      "lastFetched": "2026-12-18T17:06:36.025Z",
+      "latencyMs": 715,
       "error": null
     },
     {
       "blogId": "scottsmitelli",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:54.528Z",
-      "latencyMs": 254,
+      "lastFetched": "2026-12-18T17:06:35.915Z",
+      "latencyMs": 334,
       "error": null
     },
     {
       "blogId": "karpathy",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:54.658Z",
-      "latencyMs": 133,
+      "lastFetched": "2026-12-18T17:06:36.116Z",
+      "latencyMs": 204,
       "error": null
     },
     {
       "blogId": "ivanturkovic",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:55.209Z",
-      "latencyMs": 681,
+      "lastFetched": "2026-12-18T17:06:36.716Z",
+      "latencyMs": 801,
       "error": null
     },
     {
       "blogId": "craigmod",
       "status": "ok",
       "postCount": 25,
-      "lastFetched": "2026-12-18T09:06:54.735Z",
-      "latencyMs": 111,
+      "lastFetched": "2026-12-18T17:06:36.280Z",
+      "latencyMs": 255,
       "error": null
     },
     {
       "blogId": "dataforindia",
       "status": "ok",
       "postCount": 15,
-      "lastFetched": "2026-12-18T09:06:56.221Z",
-      "latencyMs": 1563,
+      "lastFetched": "2026-12-18T17:06:37.577Z",
+      "latencyMs": 1461,
       "error": null
     },
     {
       "blogId": "frantic",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:54.960Z",
-      "latencyMs": 224,
+      "lastFetched": "2026-12-18T17:06:36.347Z",
+      "latencyMs": 183,
       "error": null
     },
     {
       "blogId": "zachholman",
       "status": "ok",
       "postCount": 10,
-      "lastFetched": "2026-12-18T09:06:55.168Z",
-      "latencyMs": 208,
+      "lastFetched": "2026-12-18T17:06:36.601Z",
+      "latencyMs": 321,
       "error": null
     },
     {
       "blogId": "lcamtuf",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:06:55.682Z",
-      "latencyMs": 514,
+      "lastFetched": "2026-12-18T17:06:36.942Z",
+      "latencyMs": 595,
       "error": null
     },
     {
       "blogId": "teendifferent",
       "status": "ok",
       "postCount": 13,
-      "lastFetched": "2026-12-18T09:07:09.828Z",
-      "latencyMs": 170,
+      "lastFetched": "2026-12-18T17:06:50.871Z",
+      "latencyMs": 184,
       "error": null
     },
     {
       "blogId": "thezvi",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:09.811Z",
-      "latencyMs": 151,
+      "lastFetched": "2026-12-18T17:06:51.005Z",
+      "latencyMs": 317,
       "error": null
     },
     {
       "blogId": "hollisrobbins",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:09.764Z",
-      "latencyMs": 104,
+      "lastFetched": "2026-12-18T17:06:50.900Z",
+      "latencyMs": 211,
       "error": null
     },
     {
       "blogId": "freddiedeboer",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:09.756Z",
-      "latencyMs": 96,
+      "lastFetched": "2026-12-18T17:06:50.843Z",
+      "latencyMs": 154,
       "error": null
     },
     {
       "blogId": "onepercentrule",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:14.915Z",
-      "latencyMs": 87,
+      "lastFetched": "2026-12-18T17:06:56.174Z",
+      "latencyMs": 168,
       "error": null
     },
     {
       "blogId": "maxread",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:14.894Z",
-      "latencyMs": 64,
+      "lastFetched": "2026-12-18T17:06:56.145Z",
+      "latencyMs": 138,
       "error": null
     },
     {
       "blogId": "summerlightning",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:14.921Z",
-      "latencyMs": 91,
+      "lastFetched": "2026-12-18T17:06:56.216Z",
+      "latencyMs": 208,
       "error": null
     },
     {
       "blogId": "ghostsofelectricity",
       "status": "ok",
       "postCount": 17,
-      "lastFetched": "2026-12-18T09:07:14.938Z",
-      "latencyMs": 107,
+      "lastFetched": "2026-12-18T17:06:56.209Z",
+      "latencyMs": 201,
       "error": null
     },
     {
       "blogId": "hyperdimensional",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:20.067Z",
-      "latencyMs": 128,
+      "lastFetched": "2026-12-18T17:07:01.430Z",
+      "latencyMs": 214,
       "error": null
     },
     {
       "blogId": "kneelingbus",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:20.009Z",
-      "latencyMs": 69,
+      "lastFetched": "2026-12-18T17:07:01.411Z",
+      "latencyMs": 194,
       "error": null
     },
     {
       "blogId": "thecuttingfloor",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:20.134Z",
-      "latencyMs": 194,
+      "lastFetched": "2026-12-18T17:07:01.418Z",
+      "latencyMs": 200,
       "error": null
     },
     {
       "blogId": "paulkrugman",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:20.023Z",
-      "latencyMs": 82,
+      "lastFetched": "2026-12-18T17:07:01.338Z",
+      "latencyMs": 119,
       "error": null
     },
     {
       "blogId": "arpitrage",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:25.232Z",
-      "latencyMs": 96,
+      "lastFetched": "2026-12-18T17:07:06.948Z",
+      "latencyMs": 516,
       "error": null
     },
     {
       "blogId": "kyla",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:25.251Z",
-      "latencyMs": 115,
+      "lastFetched": "2026-12-18T17:07:06.664Z",
+      "latencyMs": 231,
       "error": null
     },
     {
       "blogId": "larryswedroe",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:25.236Z",
-      "latencyMs": 99,
+      "lastFetched": "2026-12-18T17:07:06.557Z",
+      "latencyMs": 123,
       "error": null
     },
     {
       "blogId": "klementoninvesting",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:25.218Z",
-      "latencyMs": 81,
+      "lastFetched": "2026-12-18T17:07:06.614Z",
+      "latencyMs": 180,
       "error": null
     },
     {
       "blogId": "downtownjoshbrown",
       "status": "error",
       "postCount": 0,
-      "lastFetched": "2026-12-18T09:07:30.353Z",
-      "latencyMs": 101,
+      "lastFetched": "2026-12-18T17:07:12.146Z",
+      "latencyMs": 197,
       "error": "Proxy returned 429: Fetch failed"
     },
     {
       "blogId": "betterletter",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:30.352Z",
-      "latencyMs": 99,
+      "lastFetched": "2026-12-18T17:07:12.158Z",
+      "latencyMs": 208,
       "error": null
     },
     {
       "blogId": "overthefield",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:30.361Z",
-      "latencyMs": 107,
+      "lastFetched": "2026-12-18T17:07:12.098Z",
+      "latencyMs": 148,
       "error": null
     },
     {
       "blogId": "pilgrimsinthemachine",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:30.368Z",
-      "latencyMs": 114,
+      "lastFetched": "2026-12-18T17:07:12.145Z",
+      "latencyMs": 194,
       "error": null
     },
     {
       "blogId": "convivialsociety",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:35.449Z",
-      "latencyMs": 79,
+      "lastFetched": "2026-12-18T17:07:17.247Z",
+      "latencyMs": 88,
       "error": null
     },
     {
       "blogId": "stockviz",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:35.461Z",
-      "latencyMs": 91,
+      "lastFetched": "2026-12-18T17:07:17.306Z",
+      "latencyMs": 146,
       "error": null
     },
     {
       "blogId": "openquestions",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:35.430Z",
-      "latencyMs": 59,
+      "lastFetched": "2026-12-18T17:07:17.333Z",
+      "latencyMs": 172,
       "error": null
     },
     {
       "blogId": "wollenblog",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:35.506Z",
-      "latencyMs": 135,
+      "lastFetched": "2026-12-18T17:07:17.325Z",
+      "latencyMs": 164,
       "error": null
     },
     {
       "blogId": "koenfucius",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:40.611Z",
-      "latencyMs": 104,
+      "lastFetched": "2026-12-18T17:07:22.519Z",
+      "latencyMs": 184,
       "error": null
     },
     {
       "blogId": "experimentalhistory",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:40.632Z",
-      "latencyMs": 124,
+      "lastFetched": "2026-12-18T17:07:22.559Z",
+      "latencyMs": 223,
       "error": null
     },
     {
       "blogId": "benthamsbulldog",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:40.581Z",
-      "latencyMs": 72,
+      "lastFetched": "2026-12-18T17:07:22.491Z",
+      "latencyMs": 155,
       "error": null
     },
     {
       "blogId": "curtjaimungal",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:40.576Z",
-      "latencyMs": 67,
+      "lastFetched": "2026-12-18T17:07:22.505Z",
+      "latencyMs": 168,
       "error": null
     },
     {
       "blogId": "nicholasgruen",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:45.887Z",
-      "latencyMs": 254,
+      "lastFetched": "2026-12-18T17:07:27.968Z",
+      "latencyMs": 409,
       "error": null
     },
     {
       "blogId": "atmoio",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:45.725Z",
-      "latencyMs": 91,
+      "lastFetched": "2026-12-18T17:07:27.704Z",
+      "latencyMs": 143,
       "error": null
     },
     {
       "blogId": "pertinentobservations",
-      "status": "error",
-      "postCount": 0,
-      "lastFetched": "2026-12-18T09:07:45.726Z",
-      "latencyMs": 92,
-      "error": "Proxy returned 429: Fetch failed"
+      "status": "ok",
+      "postCount": 20,
+      "lastFetched": "2026-12-18T17:07:27.731Z",
+      "latencyMs": 170,
+      "error": null
     },
     {
       "blogId": "nevermetascience",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:45.721Z",
-      "latencyMs": 86,
+      "lastFetched": "2026-12-18T17:07:27.715Z",
+      "latencyMs": 153,
       "error": null
     },
     {
       "blogId": "personalcanon",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:51.087Z",
-      "latencyMs": 198,
+      "lastFetched": "2026-12-18T17:07:33.469Z",
+      "latencyMs": 499,
       "error": null
     },
     {
       "blogId": "cosmographia",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:50.966Z",
-      "latencyMs": 76,
+      "lastFetched": "2026-12-18T17:07:33.168Z",
+      "latencyMs": 198,
       "error": null
     },
     {
       "blogId": "nadig",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:51.003Z",
-      "latencyMs": 113,
+      "lastFetched": "2026-12-18T17:07:33.236Z",
+      "latencyMs": 265,
       "error": null
     },
     {
       "blogId": "thechoiceengine",
-      "status": "error",
-      "postCount": 0,
-      "lastFetched": "2026-12-18T09:07:50.969Z",
-      "latencyMs": 78,
-      "error": "Proxy returned 429: Fetch failed"
+      "status": "ok",
+      "postCount": 10,
+      "lastFetched": "2026-12-18T17:07:33.260Z",
+      "latencyMs": 289,
+      "error": null
     },
     {
       "blogId": "braddelong",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:56.166Z",
-      "latencyMs": 78,
+      "lastFetched": "2026-12-18T17:07:38.578Z",
+      "latencyMs": 109,
       "error": null
     },
     {
       "blogId": "branko",
-      "status": "ok",
-      "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:56.156Z",
-      "latencyMs": 67,
-      "error": null
+      "status": "error",
+      "postCount": 0,
+      "lastFetched": "2026-12-18T17:07:38.626Z",
+      "latencyMs": 156,
+      "error": "Proxy returned 429: Fetch failed"
     },
     {
       "blogId": "bignewsletter",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:56.181Z",
-      "latencyMs": 91,
+      "lastFetched": "2026-12-18T17:07:38.718Z",
+      "latencyMs": 247,
       "error": null
     },
     {
       "blogId": "economicforces",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:07:56.235Z",
-      "latencyMs": 145,
+      "lastFetched": "2026-12-18T17:07:38.746Z",
+      "latencyMs": 275,
       "error": null
     },
     {
       "blogId": "thebasecamp",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:01.410Z",
-      "latencyMs": 173,
+      "lastFetched": "2026-12-18T17:07:43.915Z",
+      "latencyMs": 167,
       "error": null
     },
     {
       "blogId": "worksonmymachine",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:01.467Z",
-      "latencyMs": 229,
+      "lastFetched": "2026-12-18T17:07:43.928Z",
+      "latencyMs": 179,
       "error": null
     },
     {
       "blogId": "cleareyedai",
-      "status": "ok",
-      "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:01.562Z",
-      "latencyMs": 324,
-      "error": null
+      "status": "error",
+      "postCount": 0,
+      "lastFetched": "2026-12-18T17:07:43.892Z",
+      "latencyMs": 143,
+      "error": "Proxy returned 429: Fetch failed"
     },
     {
       "blogId": "davidoks",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:01.367Z",
-      "latencyMs": 128,
+      "lastFetched": "2026-12-18T17:07:44.008Z",
+      "latencyMs": 258,
       "error": null
     },
     {
       "blogId": "robhenderson",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:06.644Z",
-      "latencyMs": 81,
+      "lastFetched": "2026-12-18T17:07:49.205Z",
+      "latencyMs": 196,
       "error": null
     },
     {
       "blogId": "andymasley",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:06.773Z",
-      "latencyMs": 209,
+      "lastFetched": "2026-12-18T17:07:50.044Z",
+      "latencyMs": 1033,
       "error": null
     },
     {
       "blogId": "helentoner",
       "status": "ok",
       "postCount": 11,
-      "lastFetched": "2026-12-18T09:08:06.633Z",
-      "latencyMs": 68,
+      "lastFetched": "2026-12-18T17:07:49.156Z",
+      "latencyMs": 146,
       "error": null
     },
     {
       "blogId": "persuasion",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:06.791Z",
-      "latencyMs": 225,
+      "lastFetched": "2026-12-18T17:07:49.264Z",
+      "latencyMs": 253,
       "error": null
     },
     {
       "blogId": "afterbabel",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:11.921Z",
-      "latencyMs": 130,
+      "lastFetched": "2026-12-18T17:07:55.421Z",
+      "latencyMs": 377,
       "error": null
     },
     {
       "blogId": "importai",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:11.904Z",
-      "latencyMs": 112,
+      "lastFetched": "2026-12-18T17:07:55.268Z",
+      "latencyMs": 223,
       "error": null
     },
     {
       "blogId": "byfire",
       "status": "ok",
       "postCount": 12,
-      "lastFetched": "2026-12-18T09:08:11.909Z",
-      "latencyMs": 116,
+      "lastFetched": "2026-12-18T17:07:55.254Z",
+      "latencyMs": 208,
       "error": null
     },
     {
       "blogId": "investmentecosystem",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:11.894Z",
-      "latencyMs": 101,
+      "lastFetched": "2026-12-18T17:07:55.244Z",
+      "latencyMs": 198,
       "error": null
     },
     {
       "blogId": "weltinnenpolitik",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:17.061Z",
-      "latencyMs": 140,
+      "lastFetched": "2026-12-18T17:08:00.624Z",
+      "latencyMs": 202,
       "error": null
     },
     {
       "blogId": "protocolized",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:17.054Z",
-      "latencyMs": 132,
+      "lastFetched": "2026-12-18T17:08:00.650Z",
+      "latencyMs": 227,
       "error": null
     },
     {
       "blogId": "minutes",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:17.035Z",
-      "latencyMs": 112,
+      "lastFetched": "2026-12-18T17:08:00.604Z",
+      "latencyMs": 180,
       "error": null
     },
     {
       "blogId": "anticipatingtheunintended",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:17.012Z",
-      "latencyMs": 89,
+      "lastFetched": "2026-12-18T17:08:00.632Z",
+      "latencyMs": 208,
       "error": null
     },
     {
       "blogId": "samkriss",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:22.145Z",
-      "latencyMs": 83,
+      "lastFetched": "2026-12-18T17:08:05.779Z",
+      "latencyMs": 128,
       "error": null
     },
     {
       "blogId": "anastasiagamick",
       "status": "error",
       "postCount": 0,
-      "lastFetched": "2026-12-18T09:08:22.166Z",
-      "latencyMs": 103,
+      "lastFetched": "2026-12-18T17:08:05.795Z",
+      "latencyMs": 143,
       "error": "Proxy returned 429: Fetch failed"
     },
     {
       "blogId": "jasmine",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:22.212Z",
-      "latencyMs": 149,
+      "lastFetched": "2026-12-18T17:08:05.991Z",
+      "latencyMs": 338,
       "error": null
     },
     {
       "blogId": "artificialbureaucracy",
       "status": "ok",
       "postCount": 11,
-      "lastFetched": "2026-12-18T09:08:22.151Z",
-      "latencyMs": 87,
+      "lastFetched": "2026-12-18T17:08:05.766Z",
+      "latencyMs": 113,
       "error": null
     },
     {
       "blogId": "evernotquite",
-      "status": "error",
-      "postCount": 0,
-      "lastFetched": "2026-12-18T09:08:27.312Z",
-      "latencyMs": 99,
-      "error": "Proxy returned 429: Fetch failed"
+      "status": "ok",
+      "postCount": 20,
+      "lastFetched": "2026-12-18T17:08:11.221Z",
+      "latencyMs": 229,
+      "error": null
     },
     {
       "blogId": "casssunstein",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:27.286Z",
-      "latencyMs": 71,
+      "lastFetched": "2026-12-18T17:08:11.171Z",
+      "latencyMs": 177,
       "error": null
     },
     {
       "blogId": "critiqueanddigest",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:27.277Z",
-      "latencyMs": 62,
+      "lastFetched": "2026-12-18T17:08:11.121Z",
+      "latencyMs": 127,
       "error": null
     },
     {
       "blogId": "mosaics",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:27.334Z",
-      "latencyMs": 119,
+      "lastFetched": "2026-12-18T17:08:11.194Z",
+      "latencyMs": 199,
       "error": null
     },
     {
       "blogId": "pointingatthings",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:32.420Z",
-      "latencyMs": 85,
+      "lastFetched": "2026-12-18T17:08:16.345Z",
+      "latencyMs": 123,
       "error": null
     },
     {
       "blogId": "technologik",
       "status": "ok",
       "postCount": 1,
-      "lastFetched": "2026-12-18T09:08:32.427Z",
-      "latencyMs": 91,
+      "lastFetched": "2026-12-18T17:08:16.349Z",
+      "latencyMs": 126,
       "error": null
     },
     {
       "blogId": "figsinwintertime",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:32.401Z",
-      "latencyMs": 64,
+      "lastFetched": "2026-12-18T17:08:16.357Z",
+      "latencyMs": 132,
       "error": null
     },
     {
       "blogId": "sceneswithsimon",
-      "status": "ok",
-      "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:32.466Z",
-      "latencyMs": 129,
-      "error": null
+      "status": "error",
+      "postCount": 0,
+      "lastFetched": "2026-12-18T17:08:16.392Z",
+      "latencyMs": 168,
+      "error": "Proxy returned 429: Fetch failed"
     },
     {
       "blogId": "innerwilds",
-      "status": "error",
-      "postCount": 0,
-      "lastFetched": "2026-12-18T09:08:37.550Z",
-      "latencyMs": 83,
-      "error": "Proxy returned 429: Fetch failed"
+      "status": "ok",
+      "postCount": 20,
+      "lastFetched": "2026-12-18T17:08:21.622Z",
+      "latencyMs": 228,
+      "error": null
     },
     {
       "blogId": "rushkoff",
-      "status": "error",
-      "postCount": 0,
-      "lastFetched": "2026-12-18T09:08:37.570Z",
-      "latencyMs": 102,
-      "error": "Proxy returned 429: Fetch failed"
+      "status": "ok",
+      "postCount": 20,
+      "lastFetched": "2026-12-18T17:08:21.500Z",
+      "latencyMs": 105,
+      "error": null
     },
     {
       "blogId": "constructionphysics",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:37.547Z",
-      "latencyMs": 79,
+      "lastFetched": "2026-12-18T17:08:21.562Z",
+      "latencyMs": 167,
       "error": null
     },
     {
       "blogId": "omarnajjarine",
-      "status": "ok",
-      "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:37.597Z",
-      "latencyMs": 128,
-      "error": null
+      "status": "error",
+      "postCount": 0,
+      "lastFetched": "2026-12-18T17:08:21.540Z",
+      "latencyMs": 144,
+      "error": "Proxy returned 429: Fetch failed"
     },
     {
       "blogId": "robinjbrooks",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:42.671Z",
-      "latencyMs": 73,
+      "lastFetched": "2026-12-18T17:08:26.753Z",
+      "latencyMs": 130,
       "error": null
     },
     {
       "blogId": "mariakonnikova",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:42.681Z",
-      "latencyMs": 82,
+      "lastFetched": "2026-12-18T17:08:26.736Z",
+      "latencyMs": 112,
       "error": null
     },
     {
       "blogId": "rbaldwin",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:42.728Z",
-      "latencyMs": 129,
+      "lastFetched": "2026-12-18T17:08:26.795Z",
+      "latencyMs": 170,
       "error": null
     },
     {
       "blogId": "thetwocents",
-      "status": "ok",
-      "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:42.767Z",
-      "latencyMs": 167,
-      "error": null
+      "status": "error",
+      "postCount": 0,
+      "lastFetched": "2026-12-18T17:08:26.743Z",
+      "latencyMs": 118,
+      "error": "Proxy returned 429: Fetch failed"
     },
     {
       "blogId": "naomiklein",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:47.875Z",
-      "latencyMs": 108,
+      "lastFetched": "2026-12-18T17:08:31.931Z",
+      "latencyMs": 135,
       "error": null
     },
     {
       "blogId": "pathlesspath",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:47.863Z",
-      "latencyMs": 95,
+      "lastFetched": "2026-12-18T17:08:31.977Z",
+      "latencyMs": 180,
       "error": null
     },
     {
       "blogId": "africanistperspective",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:47.813Z",
-      "latencyMs": 45,
+      "lastFetched": "2026-12-18T17:08:31.988Z",
+      "latencyMs": 190,
       "error": null
     },
     {
       "blogId": "xkdr",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:47.850Z",
-      "latencyMs": 81,
+      "lastFetched": "2026-12-18T17:08:31.935Z",
+      "latencyMs": 137,
       "error": null
     },
     {
       "blogId": "theclimatebrink",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:53.017Z",
-      "latencyMs": 140,
+      "lastFetched": "2026-12-18T17:08:37.174Z",
+      "latencyMs": 185,
       "error": null
     },
     {
       "blogId": "listeningtothesirens",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:53.001Z",
-      "latencyMs": 123,
+      "lastFetched": "2026-12-18T17:08:37.152Z",
+      "latencyMs": 162,
       "error": null
     },
     {
       "blogId": "nicholasdecker",
       "status": "ok",
       "postCount": 20,
-      "lastFetched": "2026-12-18T09:08:52.954Z",
-      "latencyMs": 76,
+      "lastFetched": "2026-12-18T17:08:37.137Z",
+      "latencyMs": 146,
       "error": null
     }
   ],
