@@ -1,6 +1,262 @@
 {
-  "lastUpdated": "2026-12-22T17:09:28.408Z",
+  "lastUpdated": "2026-12-23T01:06:04.556Z",
   "posts": [
+    {
+      "id": "grxgrz",
+      "blogId": "larryswedroe",
+      "title": "The Hidden Cost of Single-Stock Leveraged ETFs",
+      "link": "https://larryswedroe.substack.com/p/the-hidden-cost-of-single-stock-leveraged",
+      "date": "2026-12-23T00:53:21.000Z",
+      "excerpt": "Single-stock leveraged Exchange Traded Funds (ETFs) offer an enticing proposition: Get twice the daily exposure to a stock without the inconvenience of opening a margin account or arranging your own derivatives trades."
+    },
+    {
+      "id": "5yowan",
+      "blogId": "simonwillison",
+      "title": "datasette-export-database 0.3a3",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "date": "2026-12-22T23:57:20.000Z",
+      "excerpt": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project."
+    },
+    {
+      "id": "hcnx36",
+      "blogId": "braddelong",
+      "title": "CROSSPOST: BORIS CHERNY: We Are Entering the Software Singularity",
+      "link": "https://braddelong.substack.com/p/crosspost-boris-cherny-we-are-entering",
+      "date": "2026-12-22T23:55:11.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "3xw9a5",
+      "blogId": "simonwillison",
+      "title": "llm-anthropic 0.32",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "date": "2026-12-22T23:53:09.000Z",
+      "excerpt": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude"
+    },
+    {
+      "id": "y3kyzg",
+      "blogId": "simonwillison",
+      "title": "asgi-gzip 0.4",
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+      "date": "2026-12-22T23:49:26.000Z",
+      "excerpt": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation, including running compression tasks for large responses in a thread (exce..."
+    },
+    {
+      "id": "mxi7l7",
+      "blogId": "branko",
+      "title": "Serbia between Gramscian direct democracy and representative parliamentary system",
+      "link": "https://branko2f7.substack.com/p/serbia-between-gramscian-direct-democracy",
+      "date": "2026-12-22T23:30:42.000Z",
+      "excerpt": "Writing an assessment of difficult political developments in countries with whose political systems and social structure one is unfamiliar is a difficult task for even the top political scientists."
+    },
+    {
+      "id": "arqm06",
+      "blogId": "astralcodexten",
+      "title": "The Terrible Two",
+      "link": "https://www.astralcodexten.com/p/the-terrible-two",
+      "date": "2026-12-22T21:45:26.000Z",
+      "excerpt": "..."
+    },
+    {
+      "id": "3bliz",
+      "blogId": "thezvi",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "link": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "date": "2026-12-22T21:29:01.000Z",
+      "excerpt": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6."
+    },
+    {
+      "id": "dpoa9o",
+      "blogId": "kottke",
+      "title": "Techno Firma is an interactive immersive sculpture that...",
+      "link": "https://kottke.org/26/12/0050207-techno-firma",
+      "date": "2026-12-22T21:20:00.000Z",
+      "excerpt": "Techno Firma is an interactive immersive sculpture that reimagines Godfrey Reggio’s 1982 film Koyaanisqatsi; it was created by an AI model trained on Reggio’s work. “We must use the fire of the medium of technology in order to question it.”"
+    },
+    {
+      "id": "lisxis",
+      "blogId": "commonreader",
+      "title": "An Iris Murdoch renaissance?",
+      "link": "https://www.commonreader.co.uk/p/an-iris-murdoch-renaissance",
+      "date": "2026-12-22T21:08:08.000Z",
+      "excerpt": "Let’s hope so..."
+    },
+    {
+      "id": "gpnqa4",
+      "blogId": "pathlesspath",
+      "title": "5 Years Of The Pathless Path | #334",
+      "link": "https://newsletter.pathlesspath.com/p/5-years-of-the-pathless-path-334",
+      "date": "2026-12-22T20:53:37.000Z",
+      "excerpt": "I could use your help so please open the email :-)"
+    },
+    {
+      "id": "gzsd7g",
+      "blogId": "curtjaimungal",
+      "title": "What is a Tensor?",
+      "link": "https://curtjaimungal.substack.com/p/what-is-a-tensor",
+      "date": "2026-12-22T20:52:53.000Z",
+      "excerpt": "Lecture 5 of Frederic Schuller’s Theoretical Mechanics, translated from the German"
+    },
+    {
+      "id": "v095x2",
+      "blogId": "kottke",
+      "title": "Vince Guaraldi, The Man Behind the Music of Peanuts",
+      "link": "https://kottke.org/26/12/vince-guaraldi-the-man-behind-the-music-of-peanuts",
+      "date": "2026-12-22T20:10:00.000Z",
+      "excerpt": "YouTuber Matt Draper made a nice 10-minute video profile of Vince Guaraldi, the jazz man who gave musical life to the Peanuts gang in the 60s, most notably for A Charlie Brown Christmas (IMO, some of the best holiday music ever). Jazz is meant to embrace improvisation, and Guaraldi reportedly allowe..."
+    },
+    {
+      "id": "ksxuet",
+      "blogId": "aldaily",
+      "title": "Bronislaw Malinowski the scholar was cool, empathetic, methodical. Malinowski the diarist was all daydreams and drugs",
+      "link": "https://thereader.mitpress.mit.edu/the-anthropologist-who-unraveled-in-melanesia",
+      "date": "2026-12-22T19:56:41.000Z",
+      "excerpt": "Bronislaw Malinowski the scholar was cool, empathetic, methodical. Malinowski the diarist was all daydreams and drugs"
+    },
+    {
+      "id": "4hgean",
+      "blogId": "aldaily",
+      "title": "After a devastating earthquake, an Italian village was transformed into a concrete wonderland. Today, it’s a cemetery for the avant garde",
+      "link": "https://harpers.org/archive/2027/01/the-great-crack-jordan-kisner-utopian-experiments-italy",
+      "date": "2026-12-22T19:55:41.000Z",
+      "excerpt": "After a devastating earthquake, an Italian village was transformed into a concrete wonderland. Today, it’s a cemetery for the avant garde"
+    },
+    {
+      "id": "gce7r7",
+      "blogId": "aldaily",
+      "title": "Current attempts to enthrone close reading is backwards-looking — a last-ditch academic effort to shore up an exhausted paradigm",
+      "link": "https://www.lrb.co.uk/the-paper/v48/n23/toril-moi/reading-lessons",
+      "date": "2026-12-22T19:54:41.000Z",
+      "excerpt": "Current attempts to enthrone close reading is backwards-looking — a last-ditch academic effort to shore up an exhausted paradigm"
+    },
+    {
+      "id": "vl51rm",
+      "blogId": "aldaily",
+      "title": "As Mark Twain's fame grew, his tongue sharpened. Yet his angriest pages went into a drawer",
+      "link": "https://www.wsj.com/arts-culture/books/the-lightning-bug-and-the-lightning-review-great-american-novelist-997018ad?st=MPQE6J&reflink=desktopwebshare_permalink",
+      "date": "2026-12-22T19:53:41.000Z",
+      "excerpt": "As Mark Twain's fame grew, his tongue sharpened. Yet his angriest pages went into a drawer"
+    },
+    {
+      "id": "vbbbvg",
+      "blogId": "aldaily",
+      "title": "College students are struggling to comprehend Dickens. But what does it mean to understand what you read?",
+      "link": "https://www.chronicle.com/article/what-does-it-mean-to-understand-what-you-read",
+      "date": "2026-12-22T19:52:41.000Z",
+      "excerpt": "College students are struggling to comprehend Dickens. But what does it mean to understand what you read?"
+    },
+    {
+      "id": "lizii9",
+      "blogId": "aldaily",
+      "title": "How does disenchantment function in the secular world of ideas? It roots out would be iconoclasts and heretics",
+      "link": "https://firstthings.com/after-disenchantment",
+      "date": "2026-12-22T19:51:41.000Z",
+      "excerpt": "How does disenchantment function in the secular world of ideas? It roots out would be iconoclasts and heretics"
+    },
+    {
+      "id": "t8xlgq",
+      "blogId": "aldaily",
+      "title": "If everyday life provides us with the norms and practices to break with social injustice and capitalist ideology, why do we need critical theory?",
+      "link": "https://www.chronicle.com/article/is-an-everyday-humanities-enough",
+      "date": "2026-12-22T19:50:41.000Z",
+      "excerpt": "If everyday life provides us with the norms and practices to break with social injustice and capitalist ideology, why do we need critical theory?"
+    },
+    {
+      "id": "tg7fmh",
+      "blogId": "aldaily",
+      "title": "The novella that came in from the cold: A lost George Smiley story turns up in Oxford, tucked among forgotten TV scripts",
+      "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "date": "2026-12-22T19:49:41.000Z",
+      "excerpt": "The novella that came in from the cold: A lost George Smiley story turns up in Oxford, tucked among forgotten TV scripts"
+    },
+    {
+      "id": "veh57d",
+      "blogId": "aldaily",
+      "title": "My mother, the Foucauldian. Leigh Claire La Berge on a relationship shaped by of the bald, café-sitting Parisian gay philosopher",
+      "link": "https://www.nplusonemag.com/issue-54/essays/michel-and-mom",
+      "date": "2026-12-22T19:48:41.000Z",
+      "excerpt": "My mother, the Foucauldian. Leigh Claire La Berge on a relationship shaped by of the bald, café-sitting Parisian gay philosopher"
+    },
+    {
+      "id": "otjhwx",
+      "blogId": "aldaily",
+      "title": "Great bookshops maintain enormous stock that barely moves. As commerce, they make little sense, which is part of their magic",
+      "link": "https://freebeacon.com/culture/shelf-life-how-books-became-a-business",
+      "date": "2026-12-22T19:47:41.000Z",
+      "excerpt": "Great bookshops maintain enormous stock that barely moves. As commerce, they make little sense, which is part of their magic"
+    },
+    {
+      "id": "wrm79b",
+      "blogId": "persuasion",
+      "title": "“It’s Some Kind of Madhouse”",
+      "link": "https://www.persuasion.community/p/its-some-kind-of-madhouse",
+      "date": "2026-12-22T19:40:28.000Z",
+      "excerpt": "Ukrainians are trying to live a normal life. But the drones just keep coming."
+    },
+    {
+      "id": "7gzp7v",
+      "blogId": "slackwire",
+      "title": "But Who Will Stock the Toothpaste?",
+      "link": "https://jwmason.org/slackwire/but-who-will-stock-the-toothpaste",
+      "date": "2026-12-22T19:12:29.000Z",
+      "excerpt": "(I have a review of The Blueprint in the current issue of Dissent. I will post the full text here in a month or two, but in the meantime, you can read it there. The authors had a lengthy and rather agitated reply to the review at Jacobin, which I expect to reply to at some … Continue reading But Who..."
+    },
+    {
+      "id": "ef16kl",
+      "blogId": "marginalrevolution",
+      "title": "A Theory of Complexity Aversion",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html",
+      "date": "2026-12-22T19:07:54.000Z",
+      "excerpt": "New work from Xavier Gabaix, one of my favorite economists: This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread—a utility loss proport..."
+    },
+    {
+      "id": "84zg41",
+      "blogId": "kottke",
+      "title": "Not a Chick Flick - A Ski Movie With The Next Generation...",
+      "link": "https://kottke.org/26/12/0050209-not-a-chick-flick---a-ski",
+      "date": "2026-12-22T18:55:00.000Z",
+      "excerpt": "Not a Chick Flick - A Ski Movie With The Next Generation of Freeride Women in Jackson Hole. My kids have skied w/ these young women & girls for many years…great to see them in this film! (PS. Freeride is set to debut at the Olympics in 2030 — you may see some of these women there!)"
+    },
+    {
+      "id": "c799sa",
+      "blogId": "abnormalreturns",
+      "title": "Tuesday links: the cost of creativity",
+      "link": "https://abnormalreturns.com/2026/12/22/tuesday-links-the-cost-of-creativity",
+      "date": "2026-12-22T18:41:22.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "3kxvk2",
+      "blogId": "kottke",
+      "title": "DJ Shadow Performs Entroducing… With the BBC Symphony Orchestra",
+      "link": "https://kottke.org/26/12/dj-shadow-performs-entroducing-with-the-bbc-symphony-orchestra",
+      "date": "2026-12-22T17:49:00.000Z",
+      "excerpt": "This is just so so so great: for one of his stops on his 30th anniversary tour for Entroducing…, DJ Shadow performed the album live with the BBC Symphony Orchestra. They posted a clip of the show, a performance of Organ Donor — oh man, I would have loved to have seen this in person. Here are two mor..."
+    },
+    {
+      "id": "er160d",
+      "blogId": "flowingdata",
+      "title": "Income parade",
+      "link": "https://flowingdata.com/2026/12/22/income-parade",
+      "date": "2026-12-22T17:31:42.000Z",
+      "excerpt": "For NYT Opinion, Gus Wezerek illustrated income inequality with a parade of people.… Tags: Gus Wezerek, income, Jan Pen, New York Times, parade, scale"
+    },
+    {
+      "id": "7d9nn8",
+      "blogId": "benthamsbulldog",
+      "title": "I’m Not Assuming Utilitarianism ",
+      "link": "https://benthams.substack.com/p/im-not-assuming-utilitarianism",
+      "date": "2026-12-22T17:30:56.000Z",
+      "excerpt": "Your comprehensive guide to figuring out when something assumes utilitarianism"
+    },
+    {
+      "id": "fuoy8j",
+      "blogId": "kottke",
+      "title": "The CDC announced “a plan to regain the country’s measles...",
+      "link": "https://kottke.org/26/12/0050208-announced",
+      "date": "2026-12-22T17:16:00.000Z",
+      "excerpt": "The CDC announced “a plan to regain the country’s measles elimination status, a long-term, five-part strategy that includes boosting vaccination rates and rebuilding community trust in public health”. That noise? Me smashing my head against my desk over & over until the end of time."
+    },
     {
       "id": "2vaw7t",
       "blogId": "marginalrevolution",
@@ -98,52 +354,12 @@
       "excerpt": "Don't call it a social network, but Meta has a new network that's social..."
     },
     {
-      "id": "vl51rm",
-      "blogId": "aldaily",
-      "title": "As Mark Twain's fame grew, his tongue sharpened. Yet his angriest pages went into a drawer",
-      "link": "https://www.wsj.com/arts-culture/books/the-lightning-bug-and-the-lightning-review-great-american-novelist-997018ad?st=MPQE6J&reflink=desktopwebshare_permalink",
-      "date": "2026-12-22T11:54:31.000Z",
-      "excerpt": "As Mark Twain's fame grew, his tongue sharpened. Yet his angriest pages went into a drawer"
-    },
-    {
-      "id": "vbbbvg",
-      "blogId": "aldaily",
-      "title": "College students are struggling to comprehend Dickens. But what does it mean to understand what you read?",
-      "link": "https://www.chronicle.com/article/what-does-it-mean-to-understand-what-you-read",
-      "date": "2026-12-22T11:53:31.000Z",
-      "excerpt": "College students are struggling to comprehend Dickens. But what does it mean to understand what you read?"
-    },
-    {
-      "id": "lizii9",
-      "blogId": "aldaily",
-      "title": "How does disenchantment function in the secular world of ideas? It roots out would be iconoclasts and heretics",
-      "link": "https://firstthings.com/after-disenchantment",
-      "date": "2026-12-22T11:52:31.000Z",
-      "excerpt": "How does disenchantment function in the secular world of ideas? It roots out would be iconoclasts and heretics"
-    },
-    {
-      "id": "t8xlgq",
-      "blogId": "aldaily",
-      "title": "If everyday life provides us with the norms and practices we need to break with social injustice and capitalist ideology, why do we need critical theory?",
-      "link": "https://www.chronicle.com/article/is-an-everyday-humanities-enough",
-      "date": "2026-12-22T11:51:31.000Z",
-      "excerpt": "If everyday life provides us with the norms and practices we need to break with social injustice and capitalist ideology, why do we need critical theory?"
-    },
-    {
-      "id": "tg7fmh",
-      "blogId": "aldaily",
-      "title": "The novella that came in from the cold: A lost George Smiley story turns up in Oxford, tucked among forgotten TV scripts",
-      "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-      "date": "2026-12-22T11:50:31.000Z",
-      "excerpt": "The novella that came in from the cold: A lost George Smiley story turns up in Oxford, tucked among forgotten TV scripts"
-    },
-    {
-      "id": "veh57d",
-      "blogId": "aldaily",
-      "title": "My mother, the Foucauldian. Leigh Claire La Berge on a relationship shaped by of the bald, café-sitting Parisian gay philosopher",
-      "link": "https://www.nplusonemag.com/issue-54/essays/michel-and-mom",
-      "date": "2026-12-22T11:49:31.000Z",
-      "excerpt": "My mother, the Foucauldian. Leigh Claire La Berge on a relationship shaped by of the bald, café-sitting Parisian gay philosopher"
+      "id": "iy4yjl",
+      "blogId": "frantic",
+      "title": "John Is on Vacation",
+      "link": "https://frantic.im/sales",
+      "date": "2026-12-22T12:00:00.000Z",
+      "excerpt": "I ran my own startup for 2 years. Here’s what I learned about enterprise sales, mostly by doing it wrong. We built a consumer product. Upload your pictures, get a professional headshot back. This was back when AI was still very bad at realistic pictures. We built technology to greatly improve result..."
     },
     {
       "id": "me48ag",
@@ -152,14 +368,6 @@
       "link": "https://klementoninvesting.substack.com/p/why-ai-models-threaten-to-make-sheep",
       "date": "2026-12-22T11:48:40.000Z",
       "excerpt": "One last Reuters column from me before the end of this year."
-    },
-    {
-      "id": "otjhwx",
-      "blogId": "aldaily",
-      "title": "Great bookshops maintain enormous stock that barely moves. As commerce, they make little sense, which is part of their magic",
-      "link": "https://freebeacon.com/culture/shelf-life-how-books-became-a-business",
-      "date": "2026-12-22T11:48:31.000Z",
-      "excerpt": "Great bookshops maintain enormous stock that barely moves. As commerce, they make little sense, which is part of their magic"
     },
     {
       "id": "t5nbhp",
@@ -264,6 +472,14 @@
       "link": "https://seangoedecke.com/2026-wrapup",
       "date": "2026-12-22T00:00:00.000Z",
       "excerpt": ""
+    },
+    {
+      "id": "9nw82i",
+      "blogId": "scottsmitelli",
+      "title": "If You Can't Say Something Nice About \"Happy Xmas (War Is Over),\" Don't Say Anything at All",
+      "link": "https://www.scottsmitelli.com/articles/john-lennon-happy-xmas",
+      "date": "2026-12-22T00:00:00.000Z",
+      "excerpt": "Another year, another taken-way-too-far analysis and critique of a piece of Christmas music. This year it’s John Lennon’s “Happy Xmas (War Is Over),” a mildly baffling mixture of political activism and holiday cheer. More »"
     },
     {
       "id": "4mhi2p",
@@ -610,6 +826,14 @@
       "excerpt": "On an interview by Dmitri Trenin"
     },
     {
+      "id": "vrgviu",
+      "blogId": "simonwillison",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation",
+      "date": "2026-12-21T04:55:00.000Z",
+      "excerpt": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery, where an attacker uses your server to proxy access to something they c..."
+    },
+    {
       "id": "6uqe5c",
       "blogId": "bignewsletter",
       "title": "Monopoly Round-Up: The Democrats of Yesterday Are Waging War on the Democrats of Tomorrow",
@@ -880,6 +1104,14 @@
       "link": "https://publicpolicy.substack.com/p/372-sensemaking",
       "date": "2026-12-20T00:34:31.000Z",
       "excerpt": "Cybersecurity Rises up the Agenda, QCOs get More Absurd, Three New Trade Announcements, and a Truckfull of Chips is Lost and Found"
+    },
+    {
+      "id": "8fp2t6",
+      "blogId": "susam",
+      "title": "RSS Club",
+      "link": "https://susam.net/rss-club.html",
+      "date": "2026-12-20T00:00:00.000Z",
+      "excerpt": "RSS Club Dave Rupert. Read on website | #meta"
     },
     {
       "id": "xh7p4f",
