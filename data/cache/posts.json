@@ -1,6 +1,238 @@
 {
-  "lastUpdated": "2026-12-23T17:09:06.214Z",
+  "lastUpdated": "2026-12-24T01:06:12.098Z",
   "posts": [
+    {
+      "id": "6htp18",
+      "blogId": "simonwillison",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "link": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+      "date": "2026-12-23T23:55:15.000Z",
+      "excerpt": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with..."
+    },
+    {
+      "id": "hpq9p0",
+      "blogId": "kottke",
+      "title": "Some Recent Links From the Inbox",
+      "link": "https://kottke.org/26/12/some-recent-links-from-the-inbox",
+      "date": "2026-12-23T23:30:00.000Z",
+      "excerpt": "I have not gotten my inbox under control and at this point am pretty much treating it as just another feed in my life that I do not have time to get to. I’m getting 30+ emails a day about new apps & sites a day from people’s bots who found a related post on my site from last week, last year, last de..."
+    },
+    {
+      "id": "94ytdm",
+      "blogId": "kottke",
+      "title": "According to Japanese folklore, Jesus was replaced on the...",
+      "link": "https://kottke.org/26/12/0050213-according-to-japanese-fol",
+      "date": "2026-12-23T22:50:00.000Z",
+      "excerpt": "According to Japanese folklore, Jesus was replaced on the cross by his brother Isukiri, escaped to Japan via Siberia, fathered three children, and died at the age of 106. You can visit the alleged grave in northern Japan."
+    },
+    {
+      "id": "tuuzmd",
+      "blogId": "kottke",
+      "title": "There’s a live-action The Legend of Zelda movie coming...",
+      "link": "https://kottke.org/26/12/0050220-heres-the-trailer",
+      "date": "2026-12-23T22:16:00.000Z",
+      "excerpt": "There’s a live-action The Legend of Zelda movie coming out in the spring; here’s the trailer. (I’m gonna wait for the Rad Racer or Kid Icarus adaptations…)"
+    },
+    {
+      "id": "gfm72z",
+      "blogId": "thezvi",
+      "title": "How Not To Torture Minds",
+      "link": "https://thezvi.substack.com/p/how-not-to-torture-minds",
+      "date": "2026-12-23T22:02:59.000Z",
+      "excerpt": "There are many debates going on about how to approach alignment, in various senses."
+    },
+    {
+      "id": "dd88az",
+      "blogId": "kottke",
+      "title": "Archaeologists Keep Finding Women Where Men Were Supposed...",
+      "link": "https://kottke.org/26/12/0050215-archaeologists-keep-findi",
+      "date": "2026-12-23T21:30:25.000Z",
+      "excerpt": "Archaeologists Keep Finding Women Where Men Were Supposed To Be. “History has a funny way of becoming decidedly less male-dominated the moment we stop assuming it always was.”"
+    },
+    {
+      "id": "yidtel",
+      "blogId": "astralcodexten",
+      "title": "The Hard Problem Of Consciousness Doesn’t Correlate With Anything",
+      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "date": "2026-12-23T21:17:16.000Z",
+      "excerpt": "..."
+    },
+    {
+      "id": "7o71ro",
+      "blogId": "freddiedeboer",
+      "title": "You Can Call the Pebble Death",
+      "link": "https://freddiedeboer.substack.com/p/you-can-call-the-pebble-death",
+      "date": "2026-12-23T21:16:21.000Z",
+      "excerpt": "I recently did an episode of the Community Connections podcast."
+    },
+    {
+      "id": "frszp0",
+      "blogId": "bloodinthemachine",
+      "title": "The best TV, films, and books about tech in 2026",
+      "link": "https://www.bloodinthemachine.com/p/the-best-tv-films-and-books-about",
+      "date": "2026-12-23T19:55:42.000Z",
+      "excerpt": "The Blood in the Machine guide to all critical tech media"
+    },
+    {
+      "id": "e3ink",
+      "blogId": "marginalrevolution",
+      "title": "The market is pricing AI for drug discovery",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html",
+      "date": "2026-12-23T19:54:09.000Z",
+      "excerpt": "Life sciences equipment companies added almost $270bn to their valuations in 2026, as investors bet on the makers of genetic sequencers and lab supplies becoming the picks and shovels of an AI drug discovery boom. A basket of 115 global life sciences technology companies added 33 per cent to their m..."
+    },
+    {
+      "id": "ksxuet",
+      "blogId": "aldaily",
+      "title": "Bronislaw Malinowski the scholar was cool, empathetic, methodical. Malinowski the diarist was all daydreams and drugs",
+      "link": "https://thereader.mitpress.mit.edu/the-anthropologist-who-unraveled-in-melanesia",
+      "date": "2026-12-23T19:48:28.000Z",
+      "excerpt": "Bronislaw Malinowski the scholar was cool, empathetic, methodical. Malinowski the diarist was all daydreams and drugs"
+    },
+    {
+      "id": "4hgean",
+      "blogId": "aldaily",
+      "title": "After a devastating earthquake, an Italian village was transformed into a concrete wonderland. Today, it’s a cemetery for the avant garde",
+      "link": "https://harpers.org/archive/2027/01/the-great-crack-jordan-kisner-utopian-experiments-italy",
+      "date": "2026-12-23T19:47:28.000Z",
+      "excerpt": "After a devastating earthquake, an Italian village was transformed into a concrete wonderland. Today, it’s a cemetery for the avant garde"
+    },
+    {
+      "id": "7sd3il",
+      "blogId": "bignewsletter",
+      "title": "The Monopoly Software Driving the Collapse of Community Banks",
+      "link": "https://www.thebignewsletter.com/p/the-rotting-cores-of-the-us-banking",
+      "date": "2026-12-23T19:46:35.000Z",
+      "excerpt": "Core processors are the software that makes banks function. Consolidation and centralization among core processors has coincided with the collapse of community banks."
+    },
+    {
+      "id": "gce7r7",
+      "blogId": "aldaily",
+      "title": "Current attempts to enthrone close reading are backwards-looking — a last-ditch academic effort to shore up an exhausted paradigm",
+      "link": "https://www.lrb.co.uk/the-paper/v48/n23/toril-moi/reading-lessons",
+      "date": "2026-12-23T19:46:28.000Z",
+      "excerpt": "Current attempts to enthrone close reading are backwards-looking — a last-ditch academic effort to shore up an exhausted paradigm"
+    },
+    {
+      "id": "vl51rm",
+      "blogId": "aldaily",
+      "title": "As Mark Twain's fame grew, his tongue sharpened. But his angriest pages went into a drawer",
+      "link": "https://www.wsj.com/arts-culture/books/the-lightning-bug-and-the-lightning-review-great-american-novelist-997018ad?st=MPQE6J&reflink=desktopwebshare_permalink",
+      "date": "2026-12-23T19:45:28.000Z",
+      "excerpt": "As Mark Twain's fame grew, his tongue sharpened. But his angriest pages went into a drawer"
+    },
+    {
+      "id": "vbbbvg",
+      "blogId": "aldaily",
+      "title": "College students struggle to comprehend Dickens. But what does it mean to understand what you read?",
+      "link": "https://www.chronicle.com/article/what-does-it-mean-to-understand-what-you-read",
+      "date": "2026-12-23T19:44:28.000Z",
+      "excerpt": "College students struggle to comprehend Dickens. But what does it mean to understand what you read?"
+    },
+    {
+      "id": "lizii9",
+      "blogId": "aldaily",
+      "title": "How does disenchantment function in the secular world of ideas? It roots out would-be iconoclasts and heretics",
+      "link": "https://firstthings.com/after-disenchantment",
+      "date": "2026-12-23T19:43:28.000Z",
+      "excerpt": "How does disenchantment function in the secular world of ideas? It roots out would-be iconoclasts and heretics"
+    },
+    {
+      "id": "t8xlgq",
+      "blogId": "aldaily",
+      "title": "If everyday life provides us with the norms and practices to break with social injustice and capitalist ideology, why do we need critical theory?",
+      "link": "https://www.chronicle.com/article/is-an-everyday-humanities-enough",
+      "date": "2026-12-23T19:42:28.000Z",
+      "excerpt": "If everyday life provides us with the norms and practices to break with social injustice and capitalist ideology, why do we need critical theory?"
+    },
+    {
+      "id": "tg7fmh",
+      "blogId": "aldaily",
+      "title": "The novella that came in from the cold: A lost George Smiley story turns up in Oxford, tucked among forgotten TV scripts",
+      "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "date": "2026-12-23T19:41:28.000Z",
+      "excerpt": "The novella that came in from the cold: A lost George Smiley story turns up in Oxford, tucked among forgotten TV scripts"
+    },
+    {
+      "id": "veh57d",
+      "blogId": "aldaily",
+      "title": "My mother, the Foucauldian. Leigh Claire La Berge on a relationship shaped by of the bald, café-sitting Parisian gay philosopher",
+      "link": "https://www.nplusonemag.com/issue-54/essays/michel-and-mom",
+      "date": "2026-12-23T19:40:28.000Z",
+      "excerpt": "My mother, the Foucauldian. Leigh Claire La Berge on a relationship shaped by of the bald, café-sitting Parisian gay philosopher"
+    },
+    {
+      "id": "otjhwx",
+      "blogId": "aldaily",
+      "title": "Great bookshops maintain enormous stock that barely moves. As commerce, they make little sense, which is part of their magic",
+      "link": "https://freebeacon.com/culture/shelf-life-how-books-became-a-business",
+      "date": "2026-12-23T19:39:28.000Z",
+      "excerpt": "Great bookshops maintain enormous stock that barely moves. As commerce, they make little sense, which is part of their magic"
+    },
+    {
+      "id": "lri1x5",
+      "blogId": "kottke",
+      "title": "As an em-dash (and parenthetical and footnoting and...",
+      "link": "https://kottke.org/26/12/0050217-this-tracks",
+      "date": "2026-12-23T18:36:00.000Z",
+      "excerpt": "As an em-dash (and parenthetical and footnoting and ellipsis) person, this tracks: “non-em dash people write to be read, while em dash people write to be heard (i.e., to be read the way they speak)”."
+    },
+    {
+      "id": "k3nqlg",
+      "blogId": "conspicuouscognition",
+      "title": "Was 2026 The Year That AI Cope Died?",
+      "link": "https://www.conspicuouscognition.com/p/was-2026-the-year-that-ai-cope-died",
+      "date": "2026-12-23T18:13:55.000Z",
+      "excerpt": "Henry Shevlin and I discuss intelligence explosions, AI consciousness, the prospects for automating our own jobs, and whether we’ve both succumbed to corporate hype."
+    },
+    {
+      "id": "gzi1cn",
+      "blogId": "dataforindia",
+      "title": "India's middle class",
+      "link": "https://www.dataforindia.com/middle-class",
+      "date": "2026-12-23T17:59:30.000Z",
+      "excerpt": "By defining the middle class as the middle 60% of the country - neither rich, nor poor - we look at how the middle class in India lives, what they spend on, and what jobs they do."
+    },
+    {
+      "id": "9kjvrg",
+      "blogId": "abnormalreturns",
+      "title": "Wednesday links: limits and expectations",
+      "link": "https://abnormalreturns.com/2026/12/23/wednesday-links-limits-and-expectations",
+      "date": "2026-12-23T17:56:09.000Z",
+      "excerpt": ""
+    },
+    {
+      "id": "1485lu",
+      "blogId": "flowingdata",
+      "title": "Sensitive information stored in ChatGPT memory",
+      "link": "https://flowingdata.com/2026/12/23/sensitive-information-stored-in-chatgpt-memory",
+      "date": "2026-12-23T17:41:07.000Z",
+      "excerpt": "Bloomberg reports on how OpenAI stores information about you and the sensitive data… Tags: Bloomberg, ChatGPT, memory, privacy"
+    },
+    {
+      "id": "p36eiw",
+      "blogId": "benthamsbulldog",
+      "title": "AI Sentience Debate: David Baker vs. Simon Goldstein ",
+      "link": "https://benthams.substack.com/p/ai-sentience-debate-david-baker-vs",
+      "date": "2026-12-23T17:30:56.000Z",
+      "excerpt": "Might LLMs be conscious?"
+    },
+    {
+      "id": "33g54b",
+      "blogId": "paulkrugman",
+      "title": "The Chips Have Hit the Fan",
+      "link": "https://paulkrugman.substack.com/p/the-chips-have-hit-the-fan",
+      "date": "2026-12-23T17:27:03.000Z",
+      "excerpt": "Lutnick and Trump left Congress no choice on export controls"
+    },
+    {
+      "id": "g08kla",
+      "blogId": "kottke",
+      "title": "All’ve It by Matt Moberg",
+      "link": "https://kottke.org/26/12/allve-it-by-matt-moberg",
+      "date": "2026-12-23T17:18:00.000Z",
+      "excerpt": "Earlier this year, artist Matt Moberg published a poem called All’ve It (mirror). Here’s how it starts: I think every human being eventually has a moment where they are standing outside in sweatpants that have lost the will to be pants, holding a trash bag, a divorce, a parking ticket, or some other..."
+    },
     {
       "id": "ulgejb",
       "blogId": "sivers",
@@ -96,86 +328,6 @@
       "link": "https://default.blog/p/because-i-want-my-werewolf-themed",
       "date": "2026-12-23T12:01:51.000Z",
       "excerpt": "The reasons for the rise of AI pornography"
-    },
-    {
-      "id": "ksxuet",
-      "blogId": "aldaily",
-      "title": "Bronislaw Malinowski the scholar was cool, empathetic, methodical. Malinowski the diarist was all daydreams and drugs",
-      "link": "https://thereader.mitpress.mit.edu/the-anthropologist-who-unraveled-in-melanesia",
-      "date": "2026-12-23T12:00:32.000Z",
-      "excerpt": "Bronislaw Malinowski the scholar was cool, empathetic, methodical. Malinowski the diarist was all daydreams and drugs"
-    },
-    {
-      "id": "4hgean",
-      "blogId": "aldaily",
-      "title": "After a devastating earthquake, an Italian village was transformed into a concrete wonderland. Today, it’s a cemetery for the avant garde",
-      "link": "https://harpers.org/archive/2027/01/the-great-crack-jordan-kisner-utopian-experiments-italy",
-      "date": "2026-12-23T11:59:32.000Z",
-      "excerpt": "After a devastating earthquake, an Italian village was transformed into a concrete wonderland. Today, it’s a cemetery for the avant garde"
-    },
-    {
-      "id": "gce7r7",
-      "blogId": "aldaily",
-      "title": "Current attempts to enthrone close reading are backwards-looking — a last-ditch academic effort to shore up an exhausted paradigm",
-      "link": "https://www.lrb.co.uk/the-paper/v48/n23/toril-moi/reading-lessons",
-      "date": "2026-12-23T11:58:32.000Z",
-      "excerpt": "Current attempts to enthrone close reading are backwards-looking — a last-ditch academic effort to shore up an exhausted paradigm"
-    },
-    {
-      "id": "vl51rm",
-      "blogId": "aldaily",
-      "title": "As Mark Twain's fame grew, his tongue sharpened. But his angriest pages went into a drawer",
-      "link": "https://www.wsj.com/arts-culture/books/the-lightning-bug-and-the-lightning-review-great-american-novelist-997018ad?st=MPQE6J&reflink=desktopwebshare_permalink",
-      "date": "2026-12-23T11:57:32.000Z",
-      "excerpt": "As Mark Twain's fame grew, his tongue sharpened. But his angriest pages went into a drawer"
-    },
-    {
-      "id": "vbbbvg",
-      "blogId": "aldaily",
-      "title": "College students struggle to comprehend Dickens. But what does it mean to understand what you read?",
-      "link": "https://www.chronicle.com/article/what-does-it-mean-to-understand-what-you-read",
-      "date": "2026-12-23T11:56:32.000Z",
-      "excerpt": "College students struggle to comprehend Dickens. But what does it mean to understand what you read?"
-    },
-    {
-      "id": "lizii9",
-      "blogId": "aldaily",
-      "title": "How does disenchantment function in the secular world of ideas? It roots out would-be iconoclasts and heretics",
-      "link": "https://firstthings.com/after-disenchantment",
-      "date": "2026-12-23T11:55:32.000Z",
-      "excerpt": "How does disenchantment function in the secular world of ideas? It roots out would-be iconoclasts and heretics"
-    },
-    {
-      "id": "t8xlgq",
-      "blogId": "aldaily",
-      "title": "If everyday life provides us with the norms and practices to break with social injustice and capitalist ideology, why do we need critical theory?",
-      "link": "https://www.chronicle.com/article/is-an-everyday-humanities-enough",
-      "date": "2026-12-23T11:54:32.000Z",
-      "excerpt": "If everyday life provides us with the norms and practices to break with social injustice and capitalist ideology, why do we need critical theory?"
-    },
-    {
-      "id": "tg7fmh",
-      "blogId": "aldaily",
-      "title": "The novella that came in from the cold: A lost George Smiley story turns up in Oxford, tucked among forgotten TV scripts",
-      "link": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-      "date": "2026-12-23T11:53:32.000Z",
-      "excerpt": "The novella that came in from the cold: A lost George Smiley story turns up in Oxford, tucked among forgotten TV scripts"
-    },
-    {
-      "id": "veh57d",
-      "blogId": "aldaily",
-      "title": "My mother, the Foucauldian. Leigh Claire La Berge on a relationship shaped by of the bald, café-sitting Parisian gay philosopher",
-      "link": "https://www.nplusonemag.com/issue-54/essays/michel-and-mom",
-      "date": "2026-12-23T11:52:32.000Z",
-      "excerpt": "My mother, the Foucauldian. Leigh Claire La Berge on a relationship shaped by of the bald, café-sitting Parisian gay philosopher"
-    },
-    {
-      "id": "otjhwx",
-      "blogId": "aldaily",
-      "title": "Great bookshops maintain enormous stock that barely moves. As commerce, they make little sense, which is part of their magic",
-      "link": "https://freebeacon.com/culture/shelf-life-how-books-became-a-business",
-      "date": "2026-12-23T11:51:32.000Z",
-      "excerpt": "Great bookshops maintain enormous stock that barely moves. As commerce, they make little sense, which is part of their magic"
     },
     {
       "id": "13fked",
